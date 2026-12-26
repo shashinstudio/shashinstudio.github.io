@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shashin Studio LLC — Systems Architecture, DCC Tooling &amp; Documentary Production</title>
+  <meta name="description" content="Shashin Studio LLC — Montana-based R&amp;D studio specializing in zero-RCE Rust automation bridges for Houdini 21 and TouchDesigner, Vulkan GPU compute, and geospatial documentary production." />
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --surface: #12161c;
+      --border: #1f2630;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #6fb6a6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+      padding: 4rem 1.5rem;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 2rem; margin-bottom: 2.5rem; }
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    h1 { font-size: 2.25rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1.05rem; max-width: 640px; }
+    h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-bottom: 1.25rem;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.5rem;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--text); }
+    .card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 1rem; }
+    .meta { font-size: 0.8rem; color: var(--accent); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cta-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 1.5rem;
+      margin-bottom: 3rem;
+    }
+    .cta-box h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+    .cta-box p { font-size: 0.92rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="tag">Shashin Studio LLC · Montana, USA</div>
+      <h1>Systems Architecture, DCC Tooling &amp; Geospatial Production</h1>
+      <p class="subtitle">
+        Independent R&amp;D studio building deterministic, zero-RCE Rust automation gateways for VFX/real-time pipelines, cross-vendor Vulkan GPU compute tools, and scientific documentary media.
+      </p>
+    </header>
+
+    <h2>Core Technology &amp; Licensable IP</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Houdini 21 Rust Automation Bridge</h3>
+        <p>
+          Memory-safe Rust MCP gateway exposing 1,467 typed, schema-validated operations across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, and KineFX—with zero arbitrary code execution, bounded safe-VEX validation, USGS/Copernicus DEM terrain pipelines, and restored AMD Radeon ProRender (hdRpr) support.
+        </p>
+        <div class="meta">Rust · Zero-RCE · H21 / USD 25 · <a href="https://github.com">Source &amp; Docs →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>TouchDesigner Real-Time Bridge</h3>
+        <p>
+          Deterministic, schema-enforced Rust automation bridge for real-time interactive installations, projection-mapping workflows, and live-event node graph control without exposing raw script execution surfaces.
+        </p>
+        <div class="meta">Rust · Real-Time DCC · Zero-RCE · <a href="https://github.com">Source &amp; Docs →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Vulkan Audio &amp; Media Transcription Engine</h3>
+        <p>
+          Hardware-agnostic Vulkan GPU transcription server for Windows (AMD, NVIDIA, Intel) featuring persistent VRAM model hosting, batch directory processing, and strict local-first privacy controls.
+        </p>
+        <div class="meta">C++ / Vulkan · TypeScript · Dual-Licensed · <a href="https://github.com">Source &amp; Docs →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Ice Age Floods Documentary Series</h3>
+        <p>
+          Nine years of primary geospatial research, hand-traced high-resolution KML/DEM terrain reconstructions, and scientific visualization covering the Pleistocene Missoula Floods across the Pacific Northwest.
+        </p>
+        <div class="meta">Geospatial Visualization · Documentary Production · IAFI Collaborator</div>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <h3>IP Acquisitions &amp; Enterprise Pipeline Licensing</h3>
+      <p>
+        Shashin Studio LLC is open to outright IP buyouts and enterprise licensing of our Houdini 21 and TouchDesigner automation gateways for studio R&amp;D and post-production pipelines. For technical walkthroughs or acquisition inquiries, contact <a href="mailto:contact@shashin.studio">contact@shashin.studio</a>.
+      </p>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Shashin Studio LLC. All rights reserved.</span>
+      <span><a href="https://github.com">GitHub</a> · <a href="mailto:contact@shashin.studio">contact@shashin.studio</a></span>
+    </footer>
+  </div>
+</body>
+</html>
