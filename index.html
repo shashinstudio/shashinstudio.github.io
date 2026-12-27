@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shashin Studio LLC — Systems Architecture, DCC Tooling &amp; Documentary Production</title>
-  <meta name="description" content="Shashin Studio LLC — Montana-based R&amp;D studio specializing in zero-RCE Rust automation bridges for Houdini 21 and TouchDesigner, Vulkan GPU compute, and geospatial documentary production." />
+  <title>Houdini MCP &amp; TouchDesigner MCP Servers | Shashin Studio</title>
+  <meta name="description" content="Rust MCP servers for SideFX Houdini and TouchDesigner that drive them from AI chat with no arbitrary code execution, plus Whisper transcription for Windows." />
+  <link rel="canonical" href="https://shashin.studio/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shashin.studio/" />
+  <meta property="og:title" content="Houdini MCP &amp; TouchDesigner MCP Servers | Shashin Studio" />
+  <meta property="og:description" content="Rust MCP servers for SideFX Houdini and TouchDesigner that drive them from AI chat with no arbitrary code execution, plus Whisper transcription for Windows." />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Shashin Studio LLC", "url": "https://shashin.studio/", "email": "contact@shashin.studio", "sameAs": ["https://github.com/eviscerations", "https://eviscerations.github.io/"]}</script>
   <style>
     :root {
       --bg: #0b0d10;
@@ -41,7 +47,7 @@
       color: var(--muted);
       margin-bottom: 1.25rem;
     }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -63,6 +69,12 @@
     }
     .cta-box h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
     .cta-box p { font-size: 0.92rem; color: var(--muted); }
+    .card, .cta-box { overflow-wrap: anywhere; }
+    @media (max-width: 600px) {
+      body { padding: 2rem 1rem; }
+      h1 { font-size: 1.65rem; line-height: 1.25; }
+      .card, .cta-box { padding: 1.15rem; }
+    }
     footer {
       border-top: 1px solid var(--border);
       padding-top: 1.5rem;
@@ -79,7 +91,7 @@
   <div class="wrap">
     <header>
       <div class="tag">Shashin Studio LLC · Montana, USA</div>
-      <h1>Systems Architecture, DCC Tooling &amp; Geospatial Production</h1>
+      <h1>Houdini and TouchDesigner MCP Servers, GPU Tools &amp; Geospatial Production</h1>
       <p class="subtitle">
         Independent R&amp;D studio building deterministic, zero-RCE Rust automation gateways for VFX/real-time pipelines, cross-vendor Vulkan GPU compute tools, and scientific documentary media.
       </p>
@@ -88,27 +100,27 @@
     <h2>Core Technology &amp; Licensable IP</h2>
     <div class="grid">
       <div class="card">
-        <h3>Houdini 21 Rust Automation Bridge</h3>
+        <h3>Houdini MCP Server (houdini-bridge-mcp)</h3>
         <p>
-          Memory-safe Rust MCP gateway exposing 1,467 typed, schema-validated operations across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, and KineFX—with zero arbitrary code execution, bounded safe-VEX validation, USGS/Copernicus DEM terrain pipelines, and restored AMD Radeon ProRender (hdRpr) support.
+          Drive SideFX Houdini from Claude or another AI client. Memory-safe Rust MCP gateway exposing 1,467 typed, schema-validated operations across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, and KineFX—with zero arbitrary code execution, bounded safe-VEX validation, USGS/Copernicus DEM terrain pipelines, and restored AMD Radeon ProRender (hdRpr) support.
         </p>
-        <div class="meta">Rust · Zero-RCE · H21 / USD 25 · <a href="https://github.com/eviscerations/houdini-bridge-mcp">Source &amp; Docs →</a></div>
+        <div class="meta">Rust · Zero-RCE · H21 / USD 25 · <a href="https://eviscerations.github.io/houdini-bridge-mcp/">houdini-bridge-mcp docs</a> · <a href="https://github.com/eviscerations/houdini-bridge-mcp">source</a></div>
       </div>
 
       <div class="card">
-        <h3>TouchDesigner Real-Time Bridge</h3>
+        <h3>TouchDesigner MCP Server (touchdesigner-bridge-mcp)</h3>
         <p>
-          Deterministic, schema-enforced Rust automation bridge for real-time interactive installations, projection-mapping workflows, and live-event node graph control without exposing raw script execution surfaces.
+          Drive TouchDesigner from an AI chat. Deterministic, schema-enforced Rust MCP server for real-time interactive installations, projection-mapping workflows, and live-event node graph control without exposing raw script execution surfaces.
         </p>
-        <div class="meta">Rust · Real-Time DCC · Zero-RCE · <a href="https://github.com/eviscerations/touchdesigner-bridge-mcp">Source &amp; Docs →</a></div>
+        <div class="meta">Rust · Real-Time DCC · Zero-RCE · <a href="https://eviscerations.github.io/touchdesigner-bridge-mcp/">touchdesigner-bridge-mcp docs</a> · <a href="https://github.com/eviscerations/touchdesigner-bridge-mcp">source</a></div>
       </div>
 
       <div class="card">
-        <h3>Vulkan Audio &amp; Media Transcription Engine</h3>
+        <h3>Whisper MCP Server for Windows (whisper-windows-mcp)</h3>
         <p>
-          Hardware-agnostic Vulkan GPU transcription server for Windows (AMD, NVIDIA, Intel) featuring persistent VRAM model hosting, batch directory processing, and strict local-first privacy controls.
+          Local Whisper audio and video transcription for Claude Desktop. Hardware-agnostic Vulkan GPU server for Windows (AMD, NVIDIA, Intel) featuring persistent VRAM model hosting, batch directory processing, and strict local-first privacy controls.
         </p>
-        <div class="meta">C++ / Vulkan · TypeScript · Dual-Licensed · <a href="https://github.com/eviscerations/whisper-windows-mcp">Source &amp; Docs →</a></div>
+        <div class="meta">C++ / Vulkan · TypeScript · Dual-Licensed · <a href="https://eviscerations.github.io/whisper-windows-mcp/">whisper-windows-mcp docs</a> · <a href="https://github.com/eviscerations/whisper-windows-mcp">source</a></div>
       </div>
 
       <div class="card">
