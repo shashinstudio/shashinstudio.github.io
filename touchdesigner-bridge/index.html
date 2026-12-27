@@ -1,0 +1,172 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TouchDesigner Rust Automation Bridge — Zero-RCE Real-Time MCP | Shashin Studio LLC</title>
+  <meta name="description" content="Technical and licensing brief for touchdesigner-bridge-mcp: deterministic, schema-validated Rust MCP gateway for TouchDesigner real-time installations and projection mapping." />
+  <link rel="canonical" href="https://shashin.studio" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "touchdesigner-bridge-mcp",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, macOS",
+    "programmingLanguage": "Rust",
+    "author": { "@type": "Organization", "name": "Shashin Studio LLC" },
+    "codeRepository": "https://github.com",
+    "license": "https://polyformproject.org",
+    "description": "Zero-RCE Rust MCP gateway for deterministic TouchDesigner operator graph control, real-time installations, and live-event projection mapping."
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/" class="brand">SHASHIN STUDIO <span>LLC</span></a>
+      <div class="nav-links">
+        <a href="/">Overview</a>
+        <a href="/houdini-bridge/">Houdini Bridge</a>
+        <a href="/touchdesigner-bridge/" class="active">TouchDesigner Bridge</a>
+        <a href="https://github.io">Docs ↗</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="eyebrow">Technical &amp; Licensing Brief</div>
+      <h1>TouchDesigner Rust Automation Bridge (<code>touchdesigner-bridge-mcp</code>)</h1>
+      <p class="lead">
+        A sole-authored, memory-safe Rust MCP gateway for deterministic TouchDesigner network authoring, parameter control, and live-event projection workflows—built with zero arbitrary script execution.
+      </p>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <div class="spec-label">Gateway Architecture</div>
+          <div class="spec-val">Compiled Rust</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Execution Model</div>
+          <div class="spec-val">Zero-RCE / Typed</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Target Workflows</div>
+          <div class="spec-val">Live Events &amp; Install</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Commercial License</div>
+          <div class="spec-val">PolyForm NC + Enterprise</div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. What It Does</h2>
+      <p>
+        <strong><code>touchdesigner-bridge-mcp</code> connects AI assistants directly to live TouchDesigner operator networks through strictly typed tool calls</strong>, enabling rapid show-control setup, TOP/CHOP/SOP/DAT graph wiring, and real-time parameter iteration without risking live show stability.
+      </p>
+      <ul class="clean-list">
+        <li><strong>Deterministic Operator Graph Control:</strong> Create, wire, inspect, and parameterize TOP, CHOP, SOP, DAT, MAT, and COMP networks through validated schemas rather than brittle LLM-generated Python snippets.</li>
+        <li><strong>Built for Live-Event &amp; Projection Environments:</strong> Designed specifically for experiential studios, architectural projection mapping, and multi-server show control where predictable execution and zero cloud latency are mandatory.</li>
+        <li><strong>Cross-DCC Companion to <code>houdini-bridge-mcp</code>:</strong> Shares the same Rust security philosophy and typed boundary design as Shashin Studio's Houdini 21 bridge for studios running hybrid offline-3D + real-time pipelines.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. The Security Model</h2>
+      <p>
+        Live production machines and show-control networks cannot safely run AI bridges that pass arbitrary Python strings into TouchDesigner's interpreter. <strong><code>touchdesigner-bridge-mcp</code> enforces a strict data-only boundary.</strong>
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Security Control</th>
+              <th><code>touchdesigner-bridge-mcp</code></th>
+              <th>Generic Script-Exec Bridges</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Command Boundary</strong></td>
+              <td><strong>Typed, schema-checked operations only.</strong> No arbitrary Python <code>exec()</code> or OS command spawning.</td>
+              <td>Raw Python execution inside TouchDesigner with full OS user privileges.</td>
+            </tr>
+            <tr>
+              <td><strong>Filesystem Scope</strong></td>
+              <td><strong>Strict path confinement</strong> preventing unauthorized reads/writes outside the active show workspace.</td>
+              <td>Unrestricted filesystem access across media servers and show drives.</td>
+            </tr>
+            <tr>
+              <td><strong>Parameter Validation</strong></td>
+              <td><strong>Compile-time Rust type enforcement</strong> and range bounds before any operator mutation reaches TD.</td>
+              <td>Runtime script crashes or malformed expressions during live sessions.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Demo &amp; Workflow Proof</h2>
+      <p>
+        Engineered and tested on local Windows production hardware for real-time node graph synthesis, shader/TOP compositing chains, and projection-mapping asset integration.
+      </p>
+      <!-- Replace this placeholder block with a network screenshot or YouTube demo embed when ready -->
+      <div class="media-slot">
+        [ Demo Capture / Network Walkthrough Slot — drop screenshots into <code>/touchdesigner-bridge/media/</code> or embed a walkthrough video here ]
+      </div>
+      <p>
+        Full source code and documentation are available on <a href="https://github.com">GitHub ↗</a> and <a href="https://github.io">GitHub Pages ↗</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. What a Buyer or Enterprise Licensee Gets</h2>
+      <ul class="clean-list">
+        <li><strong>Complete Rust Gateway &amp; TouchDesigner Bridge Source:</strong> Sole-authored codebase with clean provenance and zero viral-copyleft dependencies.</li>
+        <li><strong>Typed Operator Catalog &amp; Validation Layer:</strong> Full Rust tool definitions, schema guards, and documentation.</li>
+        <li><strong>Bundle Option With <code>houdini-bridge-mcp</code>:</strong> Available standalone or bundled alongside Shashin Studio's 1,467-tool Houdini 21 bridge for unified offline + real-time DCC automation.</li>
+        <li><strong>Custom Integration Support (Optional):</strong> Direct author support for custom operator extensions or studio deployment.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Licensing &amp; Acquisition Options</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-tags">EVALUATION &amp; RESEARCH</div>
+            <h3>PolyForm Noncommercial 1.0.0</h3>
+            <p>
+              Free for personal learning, academic research, and noncommercial experimentation from GitHub. Commercial production, client work, and live-event deployment require a commercial license.
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com">View LICENSE ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tags">COMMERCIAL &amp; STRATEGIC</div>
+            <h3>Studio License, Pilot, or IP Buyout</h3>
+            <p>
+              Available for commercial studio licensing, paid production pilots, or outright IP acquisition (individually or bundled with <code>houdini-bridge-mcp</code>).
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="mailto:contact@shashin.studio?subject=TouchDesigner%20Bridge%20Licensing%20%2F%20Acquisition%20Inquiry">Inquire via Email →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Shashin Studio LLC · Montana, USA</span>
+      <span><a href="/">← Back to Shashin Studio</a> · <a href="mailto:contact@shashin.studio">contact@shashin.studio</a></span>
+    </footer>
+  </div>
+</body>
+</html>
