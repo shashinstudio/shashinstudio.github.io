@@ -1,0 +1,178 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Houdini 21 Rust Automation Bridge — Zero-RCE MCP Gateway | Shashin Studio LLC</title>
+  <meta name="description" content="Technical and licensing brief for houdini-bridge-mcp: 1,467 typed Houdini 21 operations, zero arbitrary code execution, safe-VEX validation, DEM terrain pipeline, and AMD Radeon ProRender H21 support." />
+  <link rel="canonical" href="https://shashin.studio" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "houdini-bridge-mcp",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, Linux",
+    "programmingLanguage": "Rust",
+    "author": { "@type": "Organization", "name": "Shashin Studio LLC" },
+    "codeRepository": "https://github.com",
+    "license": "https://polyformproject.org",
+    "description": "Zero-RCE Rust MCP gateway exposing 1,467 typed, schema-validated operations across Houdini 21 and Solaris/USD."
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/" class="brand">SHASHIN STUDIO <span>LLC</span></a>
+      <div class="nav-links">
+        <a href="/">Overview</a>
+        <a href="/houdini-bridge/" class="active">Houdini Bridge</a>
+        <a href="/touchdesigner-bridge/">TouchDesigner Bridge</a>
+        <a href="https://github.io">Docs ↗</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="eyebrow">Technical &amp; Licensing Brief · v0.1.0</div>
+      <h1>Houdini 21 Rust Automation Bridge (<code>houdini-bridge-mcp</code>)</h1>
+      <p class="lead">
+        A sole-authored, memory-safe Rust MCP gateway that drives SideFX Houdini 21 and Solaris/USD through <strong>1,467 strictly typed, schema-validated operations</strong>—eliminating arbitrary code execution by construction.
+      </p>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <div class="spec-label">Tool Surface</div>
+          <div class="spec-val">1,467 Typed Tools</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Execution Model</div>
+          <div class="spec-val">Zero-RCE / Data-Only</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Target Release</div>
+          <div class="spec-val">Houdini 21.0 · USD 25</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Commercial License</div>
+          <div class="spec-val">PolyForm NC + Enterprise</div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. What It Does</h2>
+      <p>
+        <strong><code>houdini-bridge-mcp</code> enables any MCP-compatible AI client (Claude, Codex, local LLMs) to construct, inspect, simulate, shade, and render complete Houdini 21 projects from scratch</strong> without writing fragile boilerplate or exposing an unrestricted Python shell.
+      </p>
+      <ul class="clean-list">
+        <li><strong>Full Operator Surface Coverage:</strong> 1,467 dedicated tools spanning SOP geometry modeling, DOP simulations (FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD stage authoring, Copernicus COP image/texture networks, VOP/MaterialX shading, KineFX rigging, Crowd, Muscle, CHOP, TOP/PDG, and SideFX Labs.</li>
+        <li><strong>True-Scale Geospatial Terrain Pipeline:</strong> Integrated, allowlisted real-world terrain acquisition (USGS 3DEP and Copernicus DEM) that builds metric heightfields and meshes at true world scale.</li>
+        <li><strong>Restored AMD Radeon ProRender (<code>hdRpr</code>) Support:</strong> Bundles a from-source port and workstation setup tool (<code>setup_prorender</code>) restoring Radeon ProRender compatibility on Houdini 21 / USD 25 hardware.</li>
+        <li><strong>Offline Grounding Corpora:</strong> Ships with live-probed Houdini 21.0.671 node parameter schemas, VEX function signatures, and multi-node recipe catalogs so agents query exact parameter tokens without trial-and-error guessing.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. The Security Model</h2>
+      <p>
+        Virtually every existing DCC MCP wrapper exposes raw Python <code>exec()</code> or <code>hou</code> script evaluation as a feature—making them non-starters for studio information security. <strong><code>houdini-bridge-mcp</code> removes arbitrary code execution at the architecture boundary.</strong>
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Security Control</th>
+              <th><code>houdini-bridge-mcp</code></th>
+              <th>Typical Python <code>exec()</code> Wrappers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Code Execution Boundary</strong></td>
+              <td><strong>Zero RCE by construction.</strong> 1,467 fixed Rust <code>ToolDef</code> schemas; no <code>eval()</code> or raw Python strings.</td>
+              <td>Unrestricted <code>exec()</code> / <code>hou</code> shell; prompt injection yields full user-level OS access.</td>
+            </tr>
+            <tr>
+              <td><strong>Attribute Expressions (VEX)</strong></td>
+              <td><strong>Provably total safe-VEX validator</strong> (<code>set_attrib_expr</code>) with strict allowlisted functions and bounded syntax.</td>
+              <td>Arbitrary VEX/Python file I/O, network calls, or unbounded loops.</td>
+            </tr>
+            <tr>
+              <td><strong>Filesystem Confinement</strong></td>
+              <td><strong>Canonical <code>realpath</code> confinement</strong> locking all reads/writes to one operator-designated working directory.</td>
+              <td>Full read/write traversal across studio network shares and local drives.</td>
+            </tr>
+            <tr>
+              <td><strong>Render &amp; Cache Safety</strong></td>
+              <td><strong>Wire-only execution gates</strong> preventing unauthorized farm triggers or runaway disk caching, plus a live <code>egui</code> operator console.</td>
+              <td>Unthrottled ROP execution and silent background disk writes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Demo &amp; Workflow Proof</h2>
+      <p>
+        Every operator family in the catalog was validated against live Houdini 21.0.671 sessions with deterministic cook-proof verification, parameter clamping tests, and end-to-end network assembly scripts.
+      </p>
+      <!-- Replace this placeholder block with a viewport/node-graph image or YouTube embed when ready -->
+      <div class="media-slot">
+        [ Demo Capture / Architecture Walkthrough Slot — drop screenshots into <code>/houdini-bridge/media/</code> or embed a walkthrough video here ]
+      </div>
+      <p>
+        Full source code, live-probed reference files, and English/Japanese security documentation are available for inspection on <a href="https://github.com">GitHub ↗</a> and <a href="https://github.io">GitHub Pages ↗</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. What a Buyer or Enterprise Licensee Gets</h2>
+      <ul class="clean-list">
+        <li><strong>Complete Rust Gateway &amp; Houdini Bridge Source:</strong> Clean, dependency-audited Rust codebase with zero viral-copyleft dependencies, ready for Windows workstations or straightforward compilation on Linux / Rocky Linux studio render farms.</li>
+        <li><strong>1,467-Tool Schema &amp; Live-Probed H21 Reference Corpus:</strong> Complete JSON/Markdown parameter catalogs, VEX signatures, and multi-node procedural recipes.</li>
+        <li><strong>AMD Radeon ProRender H21 Integration:</strong> Full build documentation and integration tooling for AMD GPU workstations.</li>
+        <li><strong>Direct Engineering Transition (Optional):</strong> Integration support from the sole author to wire the gateway into internal USD, Rez, or studio authentication infrastructure.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Licensing &amp; Acquisition Options</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <div class="card-tags">EVALUATION &amp; RESEARCH</div>
+            <h3>PolyForm Noncommercial 1.0.0</h3>
+            <p>
+              Free for personal study, academic research, and noncommercial testing directly from the public GitHub repository. Commercial studio and production pipeline use is excluded.
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="https://github.com">View LICENSE ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div>
+            <div class="card-tags">COMMERCIAL &amp; STRATEGIC</div>
+            <h3>Studio License, Pilot, or IP Buyout</h3>
+            <p>
+              Available for enterprise studio site licenses, paid production pilots, or an outright IP asset purchase (with a standard internal-use grant-back to Shashin Studio LLC).
+            </p>
+          </div>
+          <div class="card-footer">
+            <a href="mailto:contact@shashin.studio?subject=Houdini%20Bridge%20Licensing%20%2F%20Acquisition%20Inquiry">Inquire via Email →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Shashin Studio LLC · Montana, USA</span>
+      <span><a href="/">← Back to Shashin Studio</a> · <a href="mailto:contact@shashin.studio">contact@shashin.studio</a></span>
+    </footer>
+  </div>
+</body>
+</html>
