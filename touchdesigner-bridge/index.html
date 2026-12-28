@@ -93,26 +93,46 @@
         <table>
           <thead>
             <tr>
-              <th>Security Control</th>
+              <th>Architecture &amp; Safety Control</th>
               <th><code>touchdesigner-bridge-mcp</code></th>
-              <th>Generic Script-Exec Bridges</th>
+              <th>Typical Python / Node TD Wrappers</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>Command Boundary</strong></td>
-              <td><strong>Typed, schema-checked operations only.</strong> No arbitrary Python <code>exec()</code> or OS command spawning.</td>
-              <td>Raw Python execution inside TouchDesigner with full OS user privileges.</td>
+              <td><strong>Zero RCE by construction.</strong> 544 strictly typed Rust schemas; zero arbitrary Python <code>exec()</code> or OS command spawning.</td>
+              <td>Exposes raw <code>execute_python</code> strings directly to TD's interpreter with full OS user privileges.</td>
+            </tr>
+            <tr>
+              <td><strong>Operator Coverage</strong></td>
+              <td><strong>509 dedicated operator tools</strong> across TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51), and POP (96) + 35 utilities.</td>
+              <td>10–30 generic CRUD wrappers; forces raw Python scripting for most operator families.</td>
+            </tr>
+            <tr>
+              <td><strong>Projection-Mapping Library</strong></td>
+              <td><strong>66 built-in projection-mapping workflow recipes</strong> for multi-projector warping, edge blending, and show setups.</td>
+              <td>Zero domain-specific projection recipes; LLMs must guess operator chains from scratch.</td>
+            </tr>
+            <tr>
+              <td><strong>Live Show &amp; Output Safety</strong></td>
+              <td><strong>Wire-only output gates</strong> keep movie/HAP recording, NDI, Spout, and Art-Net/DMX send switches off until operator-triggered.</td>
+              <td>Unthrottled live output triggers capable of disrupting active shows or filling show-server storage.</td>
+            </tr>
+            <tr>
+              <td><strong>GLSL &amp; Expression Controls</strong></td>
+              <td><strong><code>set_glsl</code> and <code>set_expr</code> ship default-OFF</strong> behind human-gated consent switches stored outside the writable workspace.</td>
+              <td>Unrestricted shader injection and arbitrary Python parameter expressions by default.</td>
             </tr>
             <tr>
               <td><strong>Filesystem Scope</strong></td>
-              <td><strong>Strict path confinement</strong> preventing unauthorized reads/writes outside the active show workspace.</td>
-              <td>Unrestricted filesystem access across media servers and show drives.</td>
+              <td><strong>Canonical <code>realpath</code> confinement</strong> locking all reads and writes to one operator-designated show directory.</td>
+              <td>Unrestricted filesystem traversal across media servers and show drives.</td>
             </tr>
             <tr>
-              <td><strong>Parameter Validation</strong></td>
-              <td><strong>Compile-time Rust type enforcement</strong> and range bounds before any operator mutation reaches TD.</td>
-              <td>Runtime script crashes or malformed expressions during live sessions.</td>
+              <td><strong>Gateway Runtime &amp; Integrity</strong></td>
+              <td><strong>Compiled Rust binary + SHA-256 integrity-pinned Python executor</strong> with a live <code>egui</code> operator audit console.</td>
+              <td>Interpreted Node/Python scripts with unverified runtime files and unmonitored sockets.</td>
             </tr>
           </tbody>
         </table>
