@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Photography &amp; 360° Aerial Surveys | Shashin Studio LLC</title>
+  <meta name="description" content="Interactive 360° aerial panoramas and field cinematography across the Pacific Northwest and American Southwest by Shashin Studio LLC." />
+  <link rel="canonical" href="https://shashin.studio/photography" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
 
+  <!-- Open Graph / Link Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shashin Studio LLC" />
+  <meta property="og:title" content="Field Photography &amp; 360° Aerial Surveys | Shashin Studio LLC" />
+  <meta property="og:description" content="Interactive 360° equirectangular aerial surveys and field photography from Dry Falls, Mount Hood, Meteor Crater, and Montana." />
+  <meta property="og:url" content="https://shashin.studio/photography" />
+  <meta property="og:image" content="https://shashin.studio/assets/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Pannellum 360° WebGL Viewer -->
+  <link rel="stylesheet" href="https://jsdelivr.net" />
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/" class="brand">
+        <img src="/assets/logo.png" alt="Shashin Studio LLC" style="height: 26px; width: auto; vertical-align: middle; margin-right: 0.55rem; filter: drop-shadow(0 0 8px rgba(167, 139, 250, 0.28));" />
+        SHASHIN STUDIO <span>LLC</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Overview</a>
+        <a href="/houdini-bridge/">Houdini Bridge</a>
+        <a href="/touchdesigner-bridge/">TouchDesigner Bridge</a>
+        <a href="/photography/" class="active">Photography</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="eyebrow">Field Cinematography · Aerial Survey · Stills</div>
+      <h1>Photography &amp; 360° Aerial Panoramas</h1>
+      <p class="lead">
+        Ground and aerial location photography captured across Montana, the Channeled Scablands, the Cascade Range, and the Colorado Plateau—supporting documentary production and real-world photogrammetry research.
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Interactive 360° Aerial Panoramas</h2>
+      <p>
+        Click any panorama below to initialize the WebGL spherical viewer, then click and drag to look around or scroll to zoom.
+      </p>
+
+      <div style="display: grid; gap: 1.75rem; margin-top: 1.25rem;">
+        <div>
+          <div id="pano-dry-falls" style="width: 100%; height: 440px; border-radius: 8px; border: 1px solid var(--border); overflow: hidden;"></div>
+          <p style="font-family: var(--mono); font-size: 0.78rem; color: var(--muted); margin-top: 0.5rem;">
+            <strong>Dry Falls, Washington</strong> — Pleistocene Channeled Scablands cataract &amp; plunge pools (Missoula Floods survey).
+          </p>
+        </div>
+
+        <div>
+          <div id="pano-mt-hood" style="width: 100%; height: 440px; border-radius: 8px; border: 1px solid var(--border); overflow: hidden;"></div>
+          <p style="font-family: var(--mono); font-size: 0.78rem; color: var(--muted); margin-top: 0.5rem;">
+            <strong>Mount Hood, Oregon</strong> — Cascade stratovolcano glacial ridges &amp; moraine terrain.
+          </p>
+        </div>
+
+        <div>
+          <div id="pano-meteor-crater" style="width: 100%; height: 440px; border-radius: 8px; border: 1px solid var(--border); overflow: hidden;"></div>
+          <p style="font-family: var(--mono); font-size: 0.78rem; color: var(--muted); margin-top: 0.5rem;">
+            <strong>Meteor Crater (Barringer Crater), Arizona</strong> — Impact structure aerial survey &amp; photogrammetry reference.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Selected Field Stills</h2>
+      <p>
+        Click any frame to expand full resolution. (Drop your JPEG stills into <code>/photography/media/</code> and duplicate a card below as you add new shots.)
+      </p>
+
+      <div class="grid" style="margin-top: 1.25rem;">
+        <figure style="margin: 0;">
+          <a href="#photo-1" style="display: block; cursor: zoom-in;" title="Click to expand">
+            <img src="/photography/media/still-01.jpg" alt="Location still 1" style="width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); display: block;" />
+          </a>
+          <figcaption style="font-family: var(--mono); font-size: 0.76rem; color: var(--muted); margin-top: 0.5rem;">
+            Location / Subject — Camera &amp; Lens notes
+          </figcaption>
+        </figure>
+
+        <figure style="margin: 0;">
+          <a href="#photo-2" style="display: block; cursor: zoom-in;" title="Click to expand">
+            <img src="/photography/media/still-02.jpg" alt="Location still 2" style="width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); display: block;" />
+          </a>
+          <figcaption style="font-family: var(--mono); font-size: 0.76rem; color: var(--muted); margin-top: 0.5rem;">
+            Location / Subject — Camera &amp; Lens notes
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Lightbox Overlays -->
+      <a href="#_" id="photo-1" class="lightbox" aria-label="Close expanded photo">
+        <img src="/photography/media/still-01.jpg" alt="Expanded location still 1" />
+      </a>
+      <a href="#_" id="photo-2" class="lightbox" aria-label="Close expanded photo">
+        <img src="/photography/media/still-02.jpg" alt="Expanded location still 2" />
+      </a>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Shashin Studio LLC · Montana, USA</span>
+      <span><a href="/">← Back to Shashin Studio</a> · <a href="mailto:contact@shashin.studio">contact@shashin.studio</a></span>
+    </footer>
+  </div>
+
+  <script>
+    pannellum.viewer('pano-dry-falls', {
+      type: 'equirectangular',
+      panorama: '/assets/panos/dryfalls.JPG',
+      preview: '/assets/panos/dryfalls.JPG',
+      autoLoad: false,
+      pitch: -8,
+      yaw: 15,
+      hfov: 105
+    });
+
+    pannellum.viewer('pano-mt-hood', {
+      type: 'equirectangular',
+      panorama: '/assets/panos/mthood.JPG',
+      preview: '/assets/panos/mthood.JPG',
+      autoLoad: false,
+      pitch: -5,
+      yaw: 0,
+      hfov: 105
+    });
+
+    pannellum.viewer('pano-meteor-crater', {
+      type: 'equirectangular',
+      panorama: '/assets/panos/meteorcrater.JPG',
+      preview: '/assets/panos/meteorcrater.JPG',
+      autoLoad: false,
+      pitch: -12,
+      yaw: 0,
+      hfov: 105
+    });
+  </script>
+</body>
+</html>
