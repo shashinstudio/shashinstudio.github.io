@@ -129,8 +129,15 @@
         Every operator family in the catalog was validated against live Houdini 21.0.671 sessions with deterministic cook-proof verification, parameter clamping tests, and end-to-end network assembly scripts.
       </p>
       <!-- Replace this placeholder block with a viewport/node-graph image or YouTube embed when ready -->
-      <div class="media-slot">
-        [ Demo Capture / Architecture Walkthrough Slot — drop screenshots into <code>/houdini-bridge/media/</code> or embed a walkthrough video here ]
+      <div class="grid" style="margin: 1.25rem 0;">
+        <figure style="margin:0;">
+          <img src="/houdini-bridge/media/console.JPG" alt="houdini-bridge-mcp native egui security console showing human-gated VEX toggles, loopback firewall hardening, and 1,467 typed tools ready" style="width:100%; border-radius:8px; border:1px solid var(--border); display:block;" />
+          <figcaption style="font-family:var(--mono); font-size:0.76rem; color:var(--muted); margin-top:0.5rem;">Native egui security console: loopback-pinned executor, human-gated VEX switches, and 1,467 typed tools.</figcaption>
+        </figure>
+        <figure style="margin:0;">
+          <img src="/houdini-bridge/media/houdini.JPG" alt="Houdini 21.0.671 viewport and SOP network driven by houdini-bridge-mcp with restored AMD Radeon ProRender menu and working-directory confinement" style="width:100%; border-radius:8px; border:1px solid var(--border); display:block;" />
+          <figcaption style="font-family:var(--mono); font-size:0.76rem; color:var(--muted); margin-top:0.5rem;">Live Houdini 21.0.671 session: procedural architectural network, restored RPR menu, and realpath-confined workspace.</figcaption>
+        </figure>
       </div>
       <p>
         Full source code, live-probed reference files, and English/Japanese security documentation are available for inspection on <a href="https://github.com">GitHub ↗</a> and <a href="https://github.io">GitHub Pages ↗</a>.
