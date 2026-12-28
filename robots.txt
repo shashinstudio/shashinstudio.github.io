@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shashin.studio
+Sitemap: https://shashin.studio/sitemap.xml
