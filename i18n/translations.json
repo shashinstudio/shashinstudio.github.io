@@ -826,6 +826,15 @@
       "es": "Ficha técnica y de licencias de touchdesigner-bridge-mcp: pasarela MCP en Rust, determinista y validada por esquema, para instalaciones en tiempo real y projection mapping con TouchDesigner. 544 herramientas tipadas (509 operadores de TouchDesigner + 66 recetas de projection mapping)"
     },
     {
+      "en": "Technical and licensing brief for touchdesigner-bridge-mcp: deterministic, schema-validated Rust MCP gateway for TouchDesigner real-time installations and projection mapping. 544 typed tools (509 TouchDesigner operators + 35 utility tools) and 66 projection-mapping recipes",
+      "ja": "touchdesigner-bridge-mcpの技術・ライセンス概要: TouchDesignerのリアルタイムインスタレーションとプロジェクションマッピングに向けた、決定論的でスキーマ検証済みのRust製MCPゲートウェイ。544の型付きツール（TouchDesignerオペレーター509 + ユーティリティツール35）と66のプロジェクションマッピングレシピ",
+      "zh-CN": "touchdesigner-bridge-mcp 技术与授权简介：面向 TouchDesigner 实时装置和投影映射的确定性、经过模式校验的 Rust MCP 网关。544 个类型化工具（509 个 TouchDesigner 操作符 + 35 个实用工具）以及 66 个投影映射配方",
+      "ko": "touchdesigner-bridge-mcp 기술 및 라이선스 개요: TouchDesigner 실시간 설치 작품과 프로젝션 매핑을 위한 결정론적 스키마 검증 Rust MCP 게이트웨이. 타입 지정 도구 544개(TouchDesigner 오퍼레이터 509개 + 유틸리티 도구 35개) 및 프로젝션 매핑 레시피 66개",
+      "fr": "Fiche technique et licence de touchdesigner-bridge-mcp : passerelle MCP en Rust, déterministe et validée par schéma, pour les installations temps réel et le projection mapping sous TouchDesigner. 544 outils typés (509 opérateurs TouchDesigner + 35 outils utilitaires) et 66 recettes de projection mapping",
+      "de": "Technik- und Lizenzübersicht zu touchdesigner-bridge-mcp: deterministisches, schema-validiertes MCP-Gateway in Rust für Echtzeit-Installationen und Projection Mapping mit TouchDesigner. 544 typisierte Tools (509 TouchDesigner-Operatoren + 35 Utility-Tools) und 66 Projection-Mapping-Rezepte",
+      "es": "Ficha técnica y de licencias de touchdesigner-bridge-mcp: pasarela MCP en Rust, determinista y validada por esquema, para instalaciones en tiempo real y projection mapping con TouchDesigner. 544 herramientas tipadas (509 operadores de TouchDesigner + 35 herramientas utilitarias) y 66 recetas de projection mapping"
+    },
+    {
       "en": "Technical &amp; Licensing Brief",
       "ja": "技術・ライセンス概要",
       "zh-CN": "技术与授权简介",
