@@ -68,7 +68,7 @@
         </div>
         <div class="spec-box">
           <div class="spec-label">Documentation</div>
-          <div class="spec-val">11 Languages</div>
+          <div class="spec-val">10 Languages</div>
         </div>
         <div class="spec-box">
           <div class="spec-label">License</div>
@@ -86,14 +86,14 @@
         <li><strong>Cross-Vendor Vulkan GPU Acceleration:</strong> Runs natively on AMD Radeon, NVIDIA GeForce/RTX, and Intel Arc/integrated GPUs via <code>whisper.cpp</code> Vulkan compute—no proprietary CUDA toolkit required.</li>
         <li><strong>Persistent VRAM Model Hosting:</strong> Keeps loaded GGML/Whisper models resident in GPU memory across consecutive tool calls for rapid back-to-back transcription without repeated model reload overhead.</li>
         <li><strong>Batch Media &amp; Subtitle Workflows:</strong> Transcribes standalone audio or extracts audio tracks from video containers into plain text, timestamped segments, SRT, and VTT subtitle files.</li>
-        <li><strong>Full Documentation in 11 Languages:</strong> Ships with complete translated reference guides across English, Japanese, Chinese, Korean, French, German, Spanish, Portuguese, Ukrainian, Hindi, and Arabic.</li>
+        <li><strong>Full Documentation in 10 Languages:</strong> Ships with complete translated reference guides across English, Spanish, Indonesian, Japanese, Korean, Polish, Brazilian Portuguese, Romanian, Ukrainian, and Vietnamese.</li>
       </ul>
     </section>
 
     <section>
       <h2>2. Architecture &amp; Privacy Boundaries</h2>
       <p>
-        Raw media ingestion and speech inference happen strictly on local Windows hardware. Where transcripts flow into an external LLM client's context window, <code>whisper-windows-mcp</code> enforces explicit path confinement and client-side data-minimization gates.
+        Raw media ingestion and speech inference happen strictly on local Windows hardware. Where transcripts flow into an external LLM client's context window, <code>whisper-windows-mcp</code> enforces input path validation and client-side data-minimization gates.
       </p>
       <div class="table-wrap">
         <table>
@@ -127,8 +127,8 @@
             </tr>
             <tr>
               <td><strong>Filesystem Scope</strong></td>
-              <td><strong>Fail-closed path confinement</strong> restricting media reads and subtitle exports to approved directories.</td>
-              <td>Unrestricted filesystem traversal across local and network drives.</td>
+              <td><strong>Path checks on every file and folder input:</strong> network (UNC) paths and <code>..</code> paths are rejected. No sandboxing, by design: it runs locally with your own Windows permissions.</td>
+              <td>No path checks, so network shares and <code>..</code> paths are accepted.</td>
             </tr>
             <tr>
               <td><strong>Transcript Egress Control</strong></td>
@@ -137,7 +137,7 @@
             </tr>
             <tr>
               <td><strong>International Documentation</strong></td>
-              <td><strong>Complete translated documentation across 11 languages</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).</td>
+              <td><strong>Complete translated documentation across 10 languages</strong> (EN, ES, ID, JA, KO, PL, PT-BR, RO, UK, VI).</td>
               <td>English-only READMEs with sparse troubleshooting guides.</td>
             </tr>
           </tbody>
@@ -148,7 +148,7 @@
     <section>
       <h2>3. Documentation &amp; Source Repository</h2>
       <p>
-        Prebuilt releases, installation instructions, Vulkan device diagnostics, and complete documentation in all 11 languages are available directly on <a href="https://github.com/eviscerations/whisper-windows-mcp">GitHub ↗</a> and <a href="https://eviscerations.github.io/whisper-windows-mcp/">GitHub Pages ↗</a>.
+        Prebuilt releases, installation instructions, Vulkan device diagnostics, and complete documentation in all 10 languages are available directly on <a href="https://github.com/eviscerations/whisper-windows-mcp">GitHub ↗</a> and <a href="https://eviscerations.github.io/whisper-windows-mcp/">GitHub Pages ↗</a>.
       </p>
     </section>
 
