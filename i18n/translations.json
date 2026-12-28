@@ -817,15 +817,6 @@
       "es": "Puente de automatización en Rust para TouchDesigner — MCP en tiempo real sin RCE | Shashin Studio LLC"
     },
     {
-      "en": "Technical and licensing brief for touchdesigner-bridge-mcp: deterministic, schema-validated Rust MCP gateway for TouchDesigner real-time installations and projection mapping. 544 typed tools (509 TouchDesigner operators + 66 projection-mapping recipes)",
-      "ja": "touchdesigner-bridge-mcpの技術・ライセンス概要: TouchDesignerのリアルタイムインスタレーションとプロジェクションマッピングに向けた、決定論的でスキーマ検証済みのRust製MCPゲートウェイ。544の型付きツール（TouchDesignerオペレーター509 + プロジェクションマッピングレシピ66）",
-      "zh-CN": "touchdesigner-bridge-mcp 技术与授权简介：面向 TouchDesigner 实时装置和投影映射的确定性、经过模式校验的 Rust MCP 网关。544 个类型化工具（509 个 TouchDesigner 操作符 + 66 个投影映射配方）",
-      "ko": "touchdesigner-bridge-mcp 기술 및 라이선스 개요: TouchDesigner 실시간 설치 작품과 프로젝션 매핑을 위한 결정론적 스키마 검증 Rust MCP 게이트웨이. 타입 지정 도구 544개(TouchDesigner 오퍼레이터 509개 + 프로젝션 매핑 레시피 66개)",
-      "fr": "Fiche technique et licence de touchdesigner-bridge-mcp : passerelle MCP en Rust, déterministe et validée par schéma, pour les installations temps réel et le projection mapping sous TouchDesigner. 544 outils typés (509 opérateurs TouchDesigner + 66 recettes de projection mapping)",
-      "de": "Technik- und Lizenzübersicht zu touchdesigner-bridge-mcp: deterministisches, schema-validiertes MCP-Gateway in Rust für Echtzeit-Installationen und Projection Mapping mit TouchDesigner. 544 typisierte Tools (509 TouchDesigner-Operatoren + 66 Projection-Mapping-Rezepte)",
-      "es": "Ficha técnica y de licencias de touchdesigner-bridge-mcp: pasarela MCP en Rust, determinista y validada por esquema, para instalaciones en tiempo real y projection mapping con TouchDesigner. 544 herramientas tipadas (509 operadores de TouchDesigner + 66 recetas de projection mapping)"
-    },
-    {
       "en": "Technical and licensing brief for touchdesigner-bridge-mcp: deterministic, schema-validated Rust MCP gateway for TouchDesigner real-time installations and projection mapping. 544 typed tools (509 TouchDesigner operators + 35 utility tools) and 66 projection-mapping recipes",
       "ja": "touchdesigner-bridge-mcpの技術・ライセンス概要: TouchDesignerのリアルタイムインスタレーションとプロジェクションマッピングに向けた、決定論的でスキーマ検証済みのRust製MCPゲートウェイ。544の型付きツール（TouchDesignerオペレーター509 + ユーティリティツール35）と66のプロジェクションマッピングレシピ",
       "zh-CN": "touchdesigner-bridge-mcp 技术与授权简介：面向 TouchDesigner 实时装置和投影映射的确定性、经过模式校验的 Rust MCP 网关。544 个类型化工具（509 个 TouchDesigner 操作符 + 35 个实用工具）以及 66 个投影映射配方",
@@ -1888,15 +1879,6 @@
       "es": "Licencia"
     },
     {
-      "en": "MIT (Open Source)",
-      "ja": "MIT（オープンソース）",
-      "zh-CN": "MIT（开源）",
-      "ko": "MIT(오픈 소스)",
-      "fr": "MIT (code source ouvert)",
-      "de": "MIT (quelloffen)",
-      "es": "MIT (código abierto)"
-    },
-    {
       "en": "<strong><code>whisper-windows-mcp</code> gives MCP-compatible AI clients fast, local-first speech-to-text, batch media transcription, subtitle generation, and audio extraction on Windows</strong> without uploading multi-gigabyte raw media files to external cloud APIs.",
       "ja": "<strong><code>whisper-windows-mcp</code>は、MCP対応のAIクライアントに、ローカル優先の高速な音声テキスト変換、メディアの一括文字起こし、字幕生成、音声抽出をWindows上で提供します</strong>。数ギガバイトの未加工メディアファイルを外部のクラウドAPIにアップロードする必要はありません。",
       "zh-CN": "<strong><code>whisper-windows-mcp</code> 让兼容 MCP 的 AI 客户端在 Windows 上获得快速、本地优先的语音转文字、媒体批量转录、字幕生成和音频提取功能</strong>，无需将数 GB 的原始媒体文件上传到外部云 API。",
@@ -2039,15 +2021,6 @@
       "fr": "Intégrations audio sur mesure : Windows Vulkan et environnements isolés",
       "de": "Individuelle Audiointegrationen für Windows Vulkan und Air-Gap-Umgebungen",
       "es": "Integraciones de audio a medida para Windows Vulkan y entornos aislados"
-    },
-    {
-      "en": "<code>whisper-windows-mcp</code> is freely available under the <strong>MIT License</strong>. For custom enterprise Windows deployments, air-gapped local LLM pipeline integrations, or companion DCC tooling, contact <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
-      "ja": "<code>whisper-windows-mcp</code>は<strong>MIT License</strong>のもとで自由に利用できます。企業向けのカスタムWindows導入、エアギャップ環境でのローカルLLMパイプライン統合、DCC連携ツールについては、<a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>までご連絡ください。",
-      "zh-CN": "<code>whisper-windows-mcp</code> 依据 <strong>MIT License</strong> 免费提供。如需定制企业 Windows 部署、物理隔离的本地 LLM 管线集成或配套 DCC 工具，请联系 <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>。",
-      "ko": "<code>whisper-windows-mcp</code>는 <strong>MIT License</strong>에 따라 자유롭게 사용할 수 있습니다. 맞춤형 기업 Windows 배포, 에어갭 로컬 LLM 파이프라인 통합 또는 연동 DCC 도구에 관한 문의는 <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>로 연락해 주세요.",
-      "fr": "<code>whisper-windows-mcp</code> est disponible librement sous <strong>MIT License</strong>. Pour un déploiement Windows d'entreprise sur mesure, l'intégration de pipelines LLM locaux isolés du réseau ou des outils DCC complémentaires, écrivez à <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
-      "de": "<code>whisper-windows-mcp</code> ist unter der <strong>MIT License</strong> frei verfügbar. Für individuelle Windows-Bereitstellungen in Unternehmen, lokale LLM-Pipelines in Air-Gap-Umgebungen oder ergänzende DCC-Tools wenden Sie sich an <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
-      "es": "<code>whisper-windows-mcp</code> está disponible libremente bajo la <strong>MIT License</strong>. Para despliegues empresariales de Windows a medida, integraciones de pipelines con LLM locales aislados de la red o herramientas DCC complementarias, escribe a <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>."
     },
     {
       "en": "Technical overview for whisper-windows-mcp: hardware-agnostic local audio and video transcription on Windows via whisper.cpp and Vulkan GPU acceleration across AMD, NVIDIA, and Intel GPUs.",
@@ -2282,6 +2255,24 @@
       "fr": "README uniquement en anglais et guides de dépannage sommaires.",
       "de": "READMEs nur auf Englisch mit spärlichen Anleitungen zur Fehlerbehebung.",
       "es": "README solo en inglés con guías de resolución de problemas escasas."
+    },
+    {
+      "en": "Free for Noncommercial Use",
+      "ja": "非商用利用は無料",
+      "zh-CN": "非商业用途免费",
+      "ko": "비상업적 용도 무료",
+      "fr": "Gratuit pour un usage non commercial",
+      "de": "Kostenlos für nichtkommerzielle Nutzung",
+      "es": "Gratis para uso no comercial"
+    },
+    {
+      "en": "<code>whisper-windows-mcp</code> is free for personal, educational, and noncommercial use. Commercial use requires a paid <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">commercial license ↗</a> from <strong>Shashin Studio LLC</strong>. For custom enterprise Windows deployments, air-gapped local LLM pipeline integrations, or companion DCC tooling, contact <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
+      "ja": "<code>whisper-windows-mcp</code>は、個人利用、教育目的、非商用利用であれば無料です。商用利用には、<strong>Shashin Studio LLC</strong>の有償<a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">商用ライセンス ↗</a>が必要です。企業向けのカスタムWindows導入、エアギャップ環境でのローカルLLMパイプライン統合、DCC連携ツールについては、<a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>までご連絡ください。",
+      "zh-CN": "<code>whisper-windows-mcp</code> 可免费用于个人、教育和非商业用途。商业用途需要向 <strong>Shashin Studio LLC</strong> 购买付费的<a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">商业授权 ↗</a>。如需定制企业 Windows 部署、物理隔离的本地 LLM 管线集成或配套 DCC 工具，请联系 <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>。",
+      "ko": "<code>whisper-windows-mcp</code>는 개인, 교육 및 비상업적 용도로 무료로 사용할 수 있습니다. 상업적으로 사용하려면 <strong>Shashin Studio LLC</strong>의 유료 <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">상업용 라이선스 ↗</a>가 필요합니다. 맞춤형 기업 Windows 배포, 에어갭 로컬 LLM 파이프라인 통합 또는 연동 DCC 도구에 관한 문의는 <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>로 연락해 주세요.",
+      "fr": "<code>whisper-windows-mcp</code> est gratuit pour un usage personnel, éducatif et non commercial. Tout usage commercial exige une <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">licence commerciale ↗</a> payante auprès de <strong>Shashin Studio LLC</strong>. Pour un déploiement Windows d'entreprise sur mesure, l'intégration de pipelines LLM locaux isolés du réseau ou des outils DCC complémentaires, écrivez à <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
+      "de": "<code>whisper-windows-mcp</code> ist für private, schulische und akademische sowie nichtkommerzielle Zwecke kostenlos. Für die kommerzielle Nutzung ist eine kostenpflichtige <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">kommerzielle Lizenz ↗</a> von <strong>Shashin Studio LLC</strong> erforderlich. Für individuelle Windows-Bereitstellungen in Unternehmen, lokale LLM-Pipelines in Air-Gap-Umgebungen oder ergänzende DCC-Tools wenden Sie sich an <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
+      "es": "<code>whisper-windows-mcp</code> es gratis para uso personal, educativo y no comercial. El uso comercial requiere una <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">licencia comercial ↗</a> de pago de <strong>Shashin Studio LLC</strong>. Para despliegues empresariales de Windows a medida, integraciones de pipelines con LLM locales aislados de la red o herramientas DCC complementarias, escribe a <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>."
     }
   ]
 }
