@@ -108,23 +108,38 @@
           <tbody>
             <tr>
               <td><strong>GPU Hardware Support</strong></td>
-              <td><strong>Vendor-agnostic Vulkan compute</strong> across AMD, NVIDIA, and Intel GPUs on Windows 10/11.</td>
+              <td><strong>Vendor-agnostic Vulkan compute</strong> across AMD, NVIDIA, and Intel GPUs on Windows 10/11 (zero CUDA lock-in).</td>
               <td>Cloud-only API fees or NVIDIA CUDA-only Python environments.</td>
             </tr>
             <tr>
-              <td><strong>Media Ingestion</strong></td>
-              <td><strong>100% local file processing.</strong> Raw audio and video files never leave the workstation.</td>
-              <td>Uploads full raw audio/video files to third-party servers.</td>
+              <td><strong>Model Lifecycle &amp; Latency</strong></td>
+              <td><strong>Persistent VRAM model hosting</strong> keeping loaded GGML models resident across consecutive tool calls.</td>
+              <td>Reloads multi-gigabyte weights from disk on every single invocation.</td>
+            </tr>
+            <tr>
+              <td><strong>Media &amp; Video Ingestion</strong></td>
+              <td><strong>100% local file processing</strong> with native audio-track extraction from video containers and batch directory runs.</td>
+              <td>Uploads raw multi-gigabyte media to external servers or requires manual pre-splitting.</td>
+            </tr>
+            <tr>
+              <td><strong>Output &amp; Subtitle Formats</strong></td>
+              <td><strong>Plain text, timestamped segments, SRT, and VTT</strong> generated deterministically in one workflow.</td>
+              <td>Raw unstructured text dumps requiring post-processing scripts.</td>
             </tr>
             <tr>
               <td><strong>Filesystem Scope</strong></td>
-              <td><strong>Fail-closed path confinement</strong> restricting reads and subtitle exports to approved directories.</td>
+              <td><strong>Fail-closed path confinement</strong> restricting media reads and subtitle exports to approved directories.</td>
               <td>Unrestricted filesystem traversal across local and network drives.</td>
             </tr>
             <tr>
               <td><strong>Transcript Egress Control</strong></td>
-              <td><strong>Metadata-only privacy mode &amp; client consent gates</strong> (pairable with local Ollama/LM Studio clients for full air-gapped operation).</td>
+              <td><strong>Metadata-only privacy mode &amp; client consent gates</strong> (pairable with local Ollama/LM Studio for air-gapped use).</td>
               <td>Unfiltered transcript text returned automatically on every call.</td>
+            </tr>
+            <tr>
+              <td><strong>International Documentation</strong></td>
+              <td><strong>Complete translated documentation across 11 languages</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, RU, HI, AR).</td>
+              <td>English-only READMEs with sparse troubleshooting guides.</td>
             </tr>
           </tbody>
         </table>
