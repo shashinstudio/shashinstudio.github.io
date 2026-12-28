@@ -94,31 +94,46 @@
         <table>
           <thead>
             <tr>
-              <th>Security Control</th>
+              <th>Architecture &amp; Safety Control</th>
               <th><code>houdini-bridge-mcp</code></th>
-              <th>Typical Python <code>exec()</code> Wrappers</th>
+              <th>Typical Python / Node Houdini Wrappers</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>Code Execution Boundary</strong></td>
-              <td><strong>Zero RCE by construction.</strong> 1,467 fixed Rust <code>ToolDef</code> schemas; no <code>eval()</code> or raw Python strings.</td>
+              <td><strong>Zero RCE by construction.</strong> 1,467 fixed Rust <code>ToolDef</code> schemas; zero <code>eval()</code>, <code>exec()</code>, or raw Python/HScript strings.</td>
               <td>Unrestricted <code>exec()</code> / <code>hou</code> shell; prompt injection yields full user-level OS access.</td>
             </tr>
             <tr>
+              <td><strong>Operator Coverage</strong></td>
+              <td><strong>1,467 dedicated typed tools</strong> across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP, and SideFX Labs.</td>
+              <td>10–40 generic CRUD wrappers; forces raw Python scripting for complex simulations and USD graphs.</td>
+            </tr>
+            <tr>
               <td><strong>Attribute Expressions (VEX)</strong></td>
-              <td><strong>Provably total safe-VEX validator</strong> (<code>set_attrib_expr</code>) with strict allowlisted functions and bounded syntax.</td>
+              <td><strong>Provably total safe-VEX validator</strong> (<code>set_attrib_expr</code>, default-OFF) with strict allowlisted functions and bounded syntax.</td>
               <td>Arbitrary VEX/Python file I/O, network calls, or unbounded loops.</td>
             </tr>
             <tr>
+              <td><strong>Offline Schema &amp; VEX Grounding</strong></td>
+              <td><strong>Live-probed Houdini 21.0.671 parameter schemas, VEX signatures, and multi-node recipes</strong> bundled locally.</td>
+              <td>Zero offline parameter grounding; LLMs hallucinate invalid parameter tokens and node types.</td>
+            </tr>
+            <tr>
+              <td><strong>Geospatial &amp; Renderer Tooling</strong></td>
+              <td><strong>Allowlisted USGS 3DEP / Copernicus DEM terrain pipeline + restored AMD Radeon ProRender (<code>hdRpr</code>)</strong> for Houdini 21 / USD 25.</td>
+              <td>No geospatial terrain pipeline and no third-party renderer integration.</td>
+            </tr>
+            <tr>
               <td><strong>Filesystem Confinement</strong></td>
-              <td><strong>Canonical <code>realpath</code> confinement</strong> locking all reads/writes to one operator-designated working directory.</td>
+              <td><strong>Canonical <code>realpath</code> confinement</strong> locking all reads and writes to one operator-designated working directory.</td>
               <td>Full read/write traversal across studio network shares and local drives.</td>
             </tr>
             <tr>
-              <td><strong>Render &amp; Cache Safety</strong></td>
-              <td><strong>Wire-only execution gates</strong> preventing unauthorized farm triggers or runaway disk caching, plus a live <code>egui</code> operator console.</td>
-              <td>Unthrottled ROP execution and silent background disk writes.</td>
+              <td><strong>Render, Cache &amp; Runtime Integrity</strong></td>
+              <td><strong>Compiled Rust binary + loopback-pinned executor</strong> with wire-only render gates and a live <code>egui</code> operator audit console.</td>
+              <td>Interpreted Python/Node scripts with unthrottled ROP execution and unmonitored sockets.</td>
             </tr>
           </tbody>
         </table>
