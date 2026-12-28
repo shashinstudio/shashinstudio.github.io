@@ -75,7 +75,8 @@
     "<code>touchdesigner-bridge-mcp</code>",
     "Whisper MCP",
     "Vulkan (AMD/NV/Intel)",
-    "<code>whisper-windows-mcp</code>"
+    "<code>whisper-windows-mcp</code>",
+    "WINDOWS ROCM · RDNA2 · WAN 2.2 SVI"
   ],
   "strings": [
     {
@@ -2273,6 +2274,69 @@
       "fr": "<code>whisper-windows-mcp</code> est gratuit pour un usage personnel, éducatif et non commercial, selon la <strong>PolyForm Noncommercial License 1.0.0</strong>. Tout usage commercial exige une <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">licence commerciale ↗</a> payante auprès de <strong>Shashin Studio LLC</strong>. Pour un déploiement Windows d'entreprise sur mesure, l'intégration de pipelines LLM locaux isolés du réseau ou des outils DCC complémentaires, écrivez à <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
       "de": "<code>whisper-windows-mcp</code> ist für private, schulische und akademische sowie nichtkommerzielle Zwecke gemäß der <strong>PolyForm Noncommercial License 1.0.0</strong> kostenlos. Für die kommerzielle Nutzung ist eine kostenpflichtige <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">kommerzielle Lizenz ↗</a> von <strong>Shashin Studio LLC</strong> erforderlich. Für individuelle Windows-Bereitstellungen in Unternehmen, lokale LLM-Pipelines in Air-Gap-Umgebungen oder ergänzende DCC-Tools wenden Sie sich an <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
       "es": "<code>whisper-windows-mcp</code> es gratis para uso personal, educativo y no comercial según la <strong>PolyForm Noncommercial License 1.0.0</strong>. El uso comercial requiere una <a href=\"https://github.com/eviscerations/whisper-windows-mcp/blob/main/COMMERCIAL-LICENSE.md\">licencia comercial ↗</a> de pago de <strong>Shashin Studio LLC</strong>. Para despliegues empresariales de Windows a medida, integraciones de pipelines con LLM locales aislados de la red o herramientas DCC complementarias, escribe a <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>."
+    },
+    {
+      "en": "ComfyUI Rinsei (<code>comfyui-rinsei</code>)",
+      "ja": "ComfyUI Rinsei（<code>comfyui-rinsei</code>）",
+      "zh-CN": "ComfyUI Rinsei（<code>comfyui-rinsei</code>）",
+      "ko": "ComfyUI Rinsei(<code>comfyui-rinsei</code>)",
+      "fr": "ComfyUI Rinsei (<code>comfyui-rinsei</code>)",
+      "de": "ComfyUI Rinsei (<code>comfyui-rinsei</code>)",
+      "es": "ComfyUI Rinsei (<code>comfyui-rinsei</code>)"
+    },
+    {
+      "en": "Native AMD GPU acceleration for ComfyUI on unsupported RDNA2 hardware (<code>gfx1031</code> / RX 6700 XT)—enabling 12-section Wan 2.2 SVI long-video generation under Windows ROCm with a de-clouded local frontend.",
+      "ja": "公式にはサポートされていないRDNA2ハードウェア（<code>gfx1031</code> / RX 6700 XT）で、ComfyUIのネイティブAMD GPUアクセラレーションを実現。クラウド機能を取り除いたローカルフロントエンドとWindows ROCmにより、12セクション構成のWan 2.2 SVI長尺動画を生成できます。",
+      "zh-CN": "在官方不支持的 RDNA2 硬件（<code>gfx1031</code> / RX 6700 XT）上为 ComfyUI 提供原生 AMD GPU 加速，配合去除云端功能的本地前端，可在 Windows ROCm 下生成 12 段式 Wan 2.2 SVI 长视频。",
+      "ko": "공식 지원되지 않는 RDNA2 하드웨어(<code>gfx1031</code> / RX 6700 XT)에서 ComfyUI의 네이티브 AMD GPU 가속을 제공합니다. 클라우드 기능을 제거한 로컬 프런트엔드와 함께 Windows ROCm에서 12개 섹션으로 구성된 Wan 2.2 SVI 장편 비디오를 생성할 수 있습니다.",
+      "fr": "Accélération GPU AMD native pour ComfyUI sur du matériel RDNA2 non pris en charge officiellement (<code>gfx1031</code> / RX 6700 XT) : génération de vidéos longues Wan 2.2 SVI en 12 sections sous Windows ROCm, avec une interface locale débarrassée des fonctions cloud.",
+      "de": "Native AMD-GPU-Beschleunigung für ComfyUI auf offiziell nicht unterstützter RDNA2-Hardware (<code>gfx1031</code> / RX 6700 XT): lange Wan-2.2-SVI-Videos mit 12 Abschnitten unter Windows ROCm, mit einer lokalen Oberfläche ohne Cloud-Funktionen.",
+      "es": "Aceleración nativa por GPU AMD para ComfyUI en hardware RDNA2 sin soporte oficial (<code>gfx1031</code> / RX 6700 XT): permite generar vídeos largos Wan 2.2 SVI de 12 secciones en Windows ROCm, con una interfaz local sin funciones en la nube."
+    },
+    {
+      "en": "Repository ↗",
+      "ja": "リポジトリ ↗",
+      "zh-CN": "代码仓库 ↗",
+      "ko": "저장소 ↗",
+      "fr": "Dépôt ↗",
+      "de": "Repository ansehen ↗",
+      "es": "Repositorio ↗"
+    },
+    {
+      "en": "360° PANORAMAS · CINEMATOGRAPHY",
+      "ja": "360°パノラマ · 映像撮影",
+      "zh-CN": "360° 全景 · 电影摄影",
+      "ko": "360° 파노라마 · 영상 촬영",
+      "fr": "PANORAMAS À 360° · PRISE DE VUES",
+      "de": "360°-PANORAMEN · KAMERAARBEIT",
+      "es": "PANORÁMICAS DE 360° · CINEMATOGRAFÍA"
+    },
+    {
+      "en": "Field Photography &amp; Aerial Surveys",
+      "ja": "フィールド写真 &amp; 空撮調査",
+      "zh-CN": "实地摄影与航拍勘测",
+      "ko": "현장 사진 &amp; 항공 측량",
+      "fr": "Photographie de terrain &amp; relevés aériens",
+      "de": "Feldfotografie &amp; Luftaufnahmen",
+      "es": "Fotografía de campo y levantamientos aéreos"
+    },
+    {
+      "en": "Interactive 360° spherical aerial captures and location stills across the Channeled Scablands, Cascade Range, Colorado Plateau, and Japan supporting documentary and photogrammetry work.",
+      "ja": "チャネルド・スキャブランド、カスケード山脈、コロラド高原、日本で撮影した、操作できる360°球面空撮とロケーション写真。ドキュメンタリー制作とフォトグラメトリに活用しています。",
+      "zh-CN": "在疤地（Channeled Scablands）、喀斯喀特山脉、科罗拉多高原和日本拍摄的可交互 360° 球面航拍与实景照片，用于支持纪录片制作和摄影测量工作。",
+      "ko": "채널드 스캐블랜드, 캐스케이드산맥, 콜로라도고원, 일본에서 촬영한 인터랙티브 360° 구면 항공 사진과 현장 사진으로, 다큐멘터리 제작과 사진측량 작업을 뒷받침합니다.",
+      "fr": "Prises de vues aériennes sphériques interactives à 360° et photographies de lieux dans les Channeled Scablands, la chaîne des Cascades, le plateau du Colorado et au Japon, au service du documentaire et de la photogrammétrie.",
+      "de": "Interaktive sphärische 360°-Luftaufnahmen und Standbilder aus den Channeled Scablands, der Kaskadenkette, vom Colorado-Plateau und aus Japan, für Dokumentar- und Photogrammetrieprojekte.",
+      "es": "Tomas aéreas esféricas interactivas de 360° y fotografías de localizaciones en los Channeled Scablands, la cordillera de las Cascadas, la meseta del Colorado y Japón, como apoyo al trabajo documental y fotogramétrico."
+    },
+    {
+      "en": "Explore Gallery →",
+      "ja": "ギャラリーを見る →",
+      "zh-CN": "浏览图库 →",
+      "ko": "갤러리 보기 →",
+      "fr": "Explorer la galerie →",
+      "de": "Galerie ansehen →",
+      "es": "Explorar la galería →"
     }
   ]
 }
