@@ -1,0 +1,40 @@
+/* Language menu */
+.languages { position: relative; }
+.languages summary { color: var(--muted); cursor: pointer; list-style: none; white-space: nowrap; }
+.languages summary::-webkit-details-marker { display: none; }
+.languages summary::after { content: " \25BE"; }
+.languages summary:hover, .languages[open] summary { color: var(--accent); }
+.languages summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.languages > div {
+  position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 50;
+  display: grid; min-width: 9rem; padding: 0.35rem 0;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 6px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+.languages > div a { padding: 0.35rem 0.9rem; white-space: nowrap; }
+.languages > div a[aria-current] { color: var(--accent); }
+@media (max-width: 1000px) { /* the menu button can be anywhere in the row, so the list spans the row */
+  .nav-links { position: relative; }
+  .languages { position: static; }
+  .languages > div { left: 0; right: 0; top: auto; margin-top: 0.5rem; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); }
+}
+
+/* Fonts and line breaks for Japanese, Chinese and Korean */
+html[lang="ja"] {
+  --sans: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Noto Sans JP", Meiryo, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Hiragino Sans", "Yu Gothic UI", "Noto Sans JP", Meiryo, monospace;
+}
+html[lang="zh-CN"] {
+  --sans: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", monospace;
+}
+html[lang="ko"] {
+  --sans: -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", monospace;
+}
+html:is([lang="ja"], [lang="zh-CN"], [lang="ko"]) :is(h1, h2, .eyebrow) { letter-spacing: 0.02em; }
+html:is([lang="ja"], [lang="zh-CN"], [lang="ko"]) h1 { line-height: 1.35; }
+html[lang="ja"] body { line-break: strict; }
+html[lang="ja"] :is(h1, h2, h3) { word-break: auto-phrase; }
+html[lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
+html:is([lang="fr"], [lang="de"], [lang="es"]) :is(h1, h3, th, td) { overflow-wrap: break-word; }

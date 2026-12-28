@@ -1,0 +1,2287 @@
+{
+  "about": {
+    "what": "Translations of every page of https://shashin.studio.",
+    "how_it_works": "English stays in the HTML pages. After every change to main, GitHub runs i18n/build.py, which makes a real page for each language, such as /ja/about/. Each block of text whose English matches an entry in 'strings' is replaced. Text with no match stays in English, so nothing breaks when a page changes.",
+    "review_status": "Machine translation by Claude, checked by script for tags, code, numbers and product names. Not yet read by native speakers. Have one read the licensing and security text before relying on it. The English text is the reference."
+  },
+  "maintain": {
+    "find_untranslated": "python3 i18n/build.py --check lists the English text that has no translation yet. The Publish site run on GitHub lists it too.",
+    "changing_english_text": "Change the HTML, then add an entry for the new English with its translations. 'en' is the content of the element with spaces and line breaks collapsed to one space (so & is written &amp;). For alt, title, aria-label and meta text it is the plain value.",
+    "changing_links": "Links can be changed freely in the HTML. Matching ignores everything inside an <a> tag, and the translated text uses the page's own links. Keep the links of a translation in the same order as in the English.",
+    "adding_a_page": "Add the English page as usual. Its language pages, sitemap entries and language menu are made automatically.",
+    "adding_a_language": "Add it to 'languages', and add its code to every entry in 'strings'.",
+    "do_not_translate": [
+      "Text inside <code>",
+      "Product and operator names (SOP, DOP, LOP, COP, TOP, CHOP, VEX, Solaris, Copernicus, Pyro, Vellum and so on)",
+      "The license name PolyForm Noncommercial License 1.0.0",
+      "Email addresses and URLs"
+    ],
+    "wire_only": "'Wire-only' means the AI builds and wires the node, but a person has to run it. Keep that meaning in every language."
+  },
+  "languages": [
+    {
+      "code": "en",
+      "label": "English",
+      "folder": "",
+      "locale": "en_US"
+    },
+    {
+      "code": "ja",
+      "label": "日本語",
+      "folder": "ja",
+      "locale": "ja_JP"
+    },
+    {
+      "code": "zh-CN",
+      "label": "简体中文",
+      "folder": "zh-cn",
+      "locale": "zh_CN"
+    },
+    {
+      "code": "ko",
+      "label": "한국어",
+      "folder": "ko",
+      "locale": "ko_KR"
+    },
+    {
+      "code": "fr",
+      "label": "Français",
+      "folder": "fr",
+      "locale": "fr_FR"
+    },
+    {
+      "code": "de",
+      "label": "Deutsch",
+      "folder": "de",
+      "locale": "de_DE"
+    },
+    {
+      "code": "es",
+      "label": "Español",
+      "folder": "es",
+      "locale": "es_ES"
+    }
+  ],
+  "kept_in_english": [
+    "Shashin Studio LLC",
+    "写真スタジオ — Shashin Studio LLC",
+    "GitHub ↗",
+    "C++ / VULKAN · TYPESCRIPT · WINDOWS",
+    "Whisper Windows Vulkan MCP",
+    "contact@shashin.studio",
+    "Houdini 21.0 · USD 25",
+    "<code>houdini-bridge-mcp</code>",
+    "PolyForm Noncommercial 1.0.0",
+    "<code>touchdesigner-bridge-mcp</code>",
+    "Whisper MCP",
+    "Vulkan (AMD/NV/Intel)",
+    "<code>whisper-windows-mcp</code>"
+  ],
+  "strings": [
+    {
+      "en": "Shashin Studio LLC — Zero-RCE Houdini &amp; TouchDesigner MCP Servers",
+      "ja": "Shashin Studio LLC — ゼロRCEのHoudini &amp; TouchDesigner向けMCPサーバー",
+      "zh-CN": "Shashin Studio LLC — 零 RCE 的 Houdini 与 TouchDesigner MCP 服务器",
+      "ko": "Shashin Studio LLC — 제로 RCE Houdini &amp; TouchDesigner MCP 서버",
+      "fr": "Shashin Studio LLC — Serveurs MCP zéro RCE pour Houdini &amp; TouchDesigner",
+      "de": "Shashin Studio LLC — Zero-RCE-MCP-Server für Houdini &amp; TouchDesigner",
+      "es": "Shashin Studio LLC — Servidores MCP sin RCE para Houdini y TouchDesigner"
+    },
+    {
+      "en": "Shashin Studio LLC builds deterministic, zero-RCE Rust MCP gateways for Houdini 21 and TouchDesigner, cross-vendor Vulkan GPU tools, and scientific documentary media.",
+      "ja": "Shashin Studio LLCは、Houdini 21とTouchDesigner向けの決定論的なゼロRCE Rust製MCPゲートウェイ、ベンダーを問わないVulkan GPUツール、科学ドキュメンタリー映像を制作しています。",
+      "zh-CN": "Shashin Studio LLC 开发面向 Houdini 21 和 TouchDesigner 的确定性、零 RCE Rust MCP 网关，跨厂商 Vulkan GPU 工具，以及科学纪录片内容。",
+      "ko": "Shashin Studio LLC는 Houdini 21과 TouchDesigner를 위한 결정론적 제로 RCE Rust MCP 게이트웨이, 여러 제조사를 지원하는 Vulkan GPU 도구, 과학 다큐멘터리 영상을 만듭니다.",
+      "fr": "Shashin Studio LLC conçoit des passerelles MCP déterministes et zéro RCE en Rust pour Houdini 21 et TouchDesigner, des outils GPU Vulkan multi-constructeurs et des documentaires scientifiques.",
+      "de": "Shashin Studio LLC entwickelt deterministische Zero-RCE-MCP-Gateways in Rust für Houdini 21 und TouchDesigner, herstellerübergreifende Vulkan-GPU-Tools und wissenschaftliche Dokumentarfilme.",
+      "es": "Shashin Studio LLC desarrolla pasarelas MCP deterministas y sin RCE en Rust para Houdini 21 y TouchDesigner, herramientas GPU Vulkan compatibles con varios fabricantes y documentales científicos."
+    },
+    {
+      "en": "Overview",
+      "ja": "概要",
+      "zh-CN": "概览",
+      "ko": "개요",
+      "fr": "Présentation",
+      "de": "Übersicht",
+      "es": "Inicio"
+    },
+    {
+      "en": "Houdini Bridge",
+      "ja": "Houdini Bridge",
+      "zh-CN": "Houdini Bridge",
+      "ko": "Houdini Bridge",
+      "fr": "Houdini Bridge",
+      "de": "Houdini Bridge",
+      "es": "Houdini Bridge"
+    },
+    {
+      "en": "TouchDesigner Bridge",
+      "ja": "TouchDesigner Bridge",
+      "zh-CN": "TouchDesigner Bridge",
+      "ko": "TouchDesigner Bridge",
+      "fr": "TouchDesigner Bridge",
+      "de": "TouchDesigner Bridge",
+      "es": "TouchDesigner Bridge"
+    },
+    {
+      "en": "Photography",
+      "ja": "写真",
+      "zh-CN": "摄影",
+      "ko": "사진",
+      "fr": "Photographie",
+      "de": "Fotografie",
+      "es": "Fotografía"
+    },
+    {
+      "en": "About",
+      "ja": "スタジオについて",
+      "zh-CN": "关于",
+      "ko": "소개",
+      "fr": "À propos",
+      "de": "Über uns",
+      "es": "Acerca de"
+    },
+    {
+      "en": "Montana, USA · R&amp;D &amp; Production Studio",
+      "ja": "米国モンタナ州 · 研究開発 &amp; 制作スタジオ",
+      "zh-CN": "美国蒙大拿州 · 研发与制作工作室",
+      "ko": "미국 몬태나주 · 연구개발 &amp; 제작 스튜디오",
+      "fr": "Montana, États-Unis · Studio de R&amp;D &amp; de production",
+      "de": "Montana, USA · Studio für F&amp;E &amp; Produktion",
+      "es": "Montana, EE. UU. · Estudio de I+D y producción"
+    },
+    {
+      "en": "Zero-RCE Houdini &amp; TouchDesigner MCP Servers",
+      "ja": "ゼロRCEのHoudini &amp; TouchDesigner向けMCPサーバー",
+      "zh-CN": "零 RCE 的 Houdini 与 TouchDesigner MCP 服务器",
+      "ko": "제로 RCE Houdini &amp; TouchDesigner MCP 서버",
+      "fr": "Serveurs MCP zéro RCE pour Houdini &amp; TouchDesigner",
+      "de": "Zero-RCE-MCP-Server für Houdini &amp; TouchDesigner",
+      "es": "Servidores MCP sin RCE para Houdini y TouchDesigner"
+    },
+    {
+      "en": "Shashin Studio LLC builds memory-safe Rust MCP servers that let AI clients drive SideFX Houdini 21 and TouchDesigner without arbitrary code execution—alongside hardware-agnostic Vulkan GPU tools and geospatial documentary media.",
+      "ja": "Shashin Studio LLCは、AIクライアントからSideFX Houdini 21とTouchDesignerを任意コード実行なしで操作できる、メモリ安全なRust製MCPサーバーを開発しています。あわせて、ハードウェアを問わないVulkan GPUツールと、地理空間ドキュメンタリー映像も手がけています。",
+      "zh-CN": "Shashin Studio LLC 开发内存安全的 Rust MCP 服务器，让 AI 客户端无需执行任意代码即可操控 SideFX Houdini 21 和 TouchDesigner，同时提供不限硬件厂商的 Vulkan GPU 工具和地理空间纪录片内容。",
+      "ko": "Shashin Studio LLC는 AI 클라이언트가 임의 코드 실행 없이 SideFX Houdini 21과 TouchDesigner를 제어할 수 있게 하는 메모리 안전 Rust MCP 서버를 개발합니다. 하드웨어에 종속되지 않는 Vulkan GPU 도구와 지리공간 다큐멘터리 영상도 함께 만듭니다.",
+      "fr": "Shashin Studio LLC développe des serveurs MCP en Rust, sûrs en mémoire, qui permettent aux clients IA de piloter SideFX Houdini 21 et TouchDesigner sans exécution de code arbitraire. Le studio crée aussi des outils GPU Vulkan indépendants du matériel et des documentaires géospatiaux.",
+      "de": "Shashin Studio LLC entwickelt speichersichere MCP-Server in Rust, mit denen KI-Clients SideFX Houdini 21 und TouchDesigner ohne Ausführung beliebigen Codes steuern können. Dazu kommen hardwareunabhängige Vulkan-GPU-Tools und Dokumentarproduktionen mit Geodaten.",
+      "es": "Shashin Studio LLC desarrolla servidores MCP en Rust, seguros en memoria, que permiten a los clientes de IA controlar SideFX Houdini 21 y TouchDesigner sin ejecución de código arbitrario. También crea herramientas GPU Vulkan independientes del hardware y documentales geoespaciales."
+    },
+    {
+      "en": "Licensable Software &amp; Technical Briefs",
+      "ja": "ライセンス提供ソフトウェア &amp; 技術概要",
+      "zh-CN": "可授权软件与技术简介",
+      "ko": "라이선스 제공 소프트웨어 &amp; 기술 개요",
+      "fr": "Logiciels sous licence &amp; fiches techniques",
+      "de": "Lizenzierbare Software &amp; technische Übersichten",
+      "es": "Software con licencia y fichas técnicas"
+    },
+    {
+      "en": "RUST · HOUDINI 21 / USD 25 · ZERO-RCE",
+      "ja": "RUST · HOUDINI 21 / USD 25 · ゼロRCE",
+      "zh-CN": "RUST · HOUDINI 21 / USD 25 · 零 RCE",
+      "ko": "RUST · HOUDINI 21 / USD 25 · 제로 RCE",
+      "fr": "RUST · HOUDINI 21 / USD 25 · ZÉRO RCE",
+      "de": "RUST · HOUDINI 21 / USD 25 · ZERO-RCE",
+      "es": "RUST · HOUDINI 21 / USD 25 · SIN RCE"
+    },
+    {
+      "en": "Houdini 21 Rust Automation Bridge",
+      "ja": "Houdini 21 Rustオートメーションブリッジ",
+      "zh-CN": "Houdini 21 Rust 自动化桥接",
+      "ko": "Houdini 21 Rust 자동화 브리지",
+      "fr": "Pont d'automatisation Rust pour Houdini 21",
+      "de": "Rust-Automatisierungs-Bridge für Houdini 21",
+      "es": "Puente de automatización en Rust para Houdini 21"
+    },
+    {
+      "en": "Schema-validated Rust MCP gateway exposing <strong>1,467 typed operations</strong> across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, and KineFX—featuring zero arbitrary Python execution, bounded safe-VEX validation, USGS/Copernicus DEM terrain tools, and restored AMD Radeon ProRender (hdRpr) support.",
+      "ja": "SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFXにわたる<strong>1,467の型付きオペレーション</strong>を公開する、スキーマ検証済みのRust製MCPゲートウェイ。任意のPython実行は一切なく、境界付きのsafe-VEX検証、USGS/Copernicus DEM地形ツール、復活したAMD Radeon ProRender（hdRpr）対応を備えています。",
+      "zh-CN": "经过模式（schema）校验的 Rust MCP 网关，提供覆盖 SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX 和 KineFX 的 <strong>1,467 个类型化操作</strong>。完全不执行任意 Python，具备有界的 safe-VEX 校验、USGS/Copernicus DEM 地形工具，并恢复了对 AMD Radeon ProRender (hdRpr) 的支持。",
+      "ko": "SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX 전반에 걸쳐 <strong>1,467개의 타입 지정 작업</strong>을 제공하는 스키마 검증 Rust MCP 게이트웨이입니다. 임의 Python 실행이 전혀 없으며, 범위가 제한된 safe-VEX 검증, USGS/Copernicus DEM 지형 도구, 복원된 AMD Radeon ProRender(hdRpr) 지원을 갖추고 있습니다.",
+      "fr": "Passerelle MCP en Rust, validée par schéma, offrant <strong>1 467 opérations typées</strong> pour SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX et KineFX : aucune exécution Python arbitraire, validation safe-VEX bornée, outils de terrain DEM USGS/Copernicus et prise en charge rétablie d'AMD Radeon ProRender (hdRpr).",
+      "de": "Schema-validiertes MCP-Gateway in Rust mit <strong>1.467 typisierten Operationen</strong> für SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX und KineFX: keinerlei Ausführung von beliebigem Python, begrenzte safe-VEX-Validierung, DEM-Geländetools für USGS/Copernicus und wiederhergestellte Unterstützung für AMD Radeon ProRender (hdRpr).",
+      "es": "Pasarela MCP en Rust, validada por esquema, que ofrece <strong>1467 operaciones tipadas</strong> para SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX y KineFX: sin ejecución de Python arbitrario, con validación safe-VEX acotada, herramientas de terreno DEM de USGS/Copernicus y compatibilidad restaurada con AMD Radeon ProRender (hdRpr)."
+    },
+    {
+      "en": "Read Technical &amp; Licensing Brief →",
+      "ja": "技術・ライセンス概要を読む →",
+      "zh-CN": "阅读技术与授权简介 →",
+      "ko": "기술 및 라이선스 개요 보기 →",
+      "fr": "Lire la fiche technique &amp; licence →",
+      "de": "Technik- &amp; Lizenzübersicht lesen →",
+      "es": "Leer la ficha técnica y de licencias →"
+    },
+    {
+      "en": "RUST · REAL-TIME DCC · ZERO-RCE",
+      "ja": "RUST · リアルタイムDCC · ゼロRCE",
+      "zh-CN": "RUST · 实时 DCC · 零 RCE",
+      "ko": "RUST · 실시간 DCC · 제로 RCE",
+      "fr": "RUST · DCC TEMPS RÉEL · ZÉRO RCE",
+      "de": "RUST · ECHTZEIT-DCC · ZERO-RCE",
+      "es": "RUST · DCC EN TIEMPO REAL · SIN RCE"
+    },
+    {
+      "en": "TouchDesigner Real-Time Bridge",
+      "ja": "TouchDesignerリアルタイムブリッジ",
+      "zh-CN": "TouchDesigner 实时桥接",
+      "ko": "TouchDesigner 실시간 브리지",
+      "fr": "Pont temps réel pour TouchDesigner",
+      "de": "Echtzeit-Bridge für TouchDesigner",
+      "es": "Puente en tiempo real para TouchDesigner"
+    },
+    {
+      "en": "Deterministic, schema-enforced Rust automation bridge for real-time interactive installations, projection-mapping workflows, and live-event node graph orchestration without exposing raw script execution surfaces.",
+      "ja": "リアルタイムのインタラクティブインスタレーション、プロジェクションマッピングのワークフロー、ライブイベントのノードグラフ制御に向けた、決定論的でスキーマを強制するRust製オートメーションブリッジ。生のスクリプト実行経路は公開しません。",
+      "zh-CN": "确定性、强制模式校验的 Rust 自动化桥接，适用于实时互动装置、投影映射工作流和现场活动的节点图编排，不暴露任何原始脚本执行入口。",
+      "ko": "실시간 인터랙티브 설치 작품, 프로젝션 매핑 워크플로, 라이브 이벤트 노드 그래프 구성을 위한 결정론적 Rust 자동화 브리지입니다. 스키마를 강제하며, 원시 스크립트 실행 경로를 노출하지 않습니다.",
+      "fr": "Pont d'automatisation Rust, déterministe et contraint par schéma, pour les installations interactives en temps réel, les workflows de projection mapping et l'orchestration de graphes de nœuds en événementiel, sans exposer d'exécution de scripts bruts.",
+      "de": "Deterministische Rust-Automatisierungs-Bridge mit erzwungenem Schema für interaktive Echtzeit-Installationen, Projection-Mapping-Workflows und die Steuerung von Node-Graphen bei Live-Events, ohne direkte Skriptausführung offenzulegen.",
+      "es": "Puente de automatización en Rust, determinista y con esquema obligatorio, para instalaciones interactivas en tiempo real, flujos de trabajo de projection mapping y orquestación de grafos de nodos en eventos en vivo, sin exponer la ejecución directa de scripts."
+    },
+    {
+      "en": "Hardware-agnostic local audio and video transcription server built on <code>whisper.cpp</code> with Vulkan GPU acceleration across AMD, NVIDIA, and Intel hardware, persistent VRAM model hosting, batch processing, and strict local privacy controls.",
+      "ja": "<code>whisper.cpp</code>をベースにした、ハードウェアを問わないローカル音声・動画文字起こしサーバー。AMD、NVIDIA、IntelのハードウェアでのVulkan GPUアクセラレーション、VRAMへのモデル常駐、バッチ処理、厳格なローカルプライバシー制御に対応しています。",
+      "zh-CN": "基于 <code>whisper.cpp</code> 的本地音视频转录服务器，不限硬件厂商，支持在 AMD、NVIDIA 和 Intel 硬件上使用 Vulkan GPU 加速，并提供模型常驻显存、批量处理和严格的本地隐私控制。",
+      "ko": "<code>whisper.cpp</code> 기반의 로컬 오디오·비디오 전사 서버입니다. 하드웨어에 종속되지 않으며, AMD, NVIDIA, Intel 하드웨어에서의 Vulkan GPU 가속, VRAM 모델 상주, 일괄 처리, 엄격한 로컬 개인정보 보호 제어를 지원합니다.",
+      "fr": "Serveur local de transcription audio et vidéo, indépendant du matériel, fondé sur <code>whisper.cpp</code> : accélération GPU Vulkan sur matériel AMD, NVIDIA et Intel, modèles maintenus en VRAM, traitement par lots et contrôle strict de la confidentialité en local.",
+      "de": "Hardwareunabhängiger lokaler Server für Audio- und Videotranskription auf Basis von <code>whisper.cpp</code>, mit Vulkan-GPU-Beschleunigung auf Hardware von AMD, NVIDIA und Intel, dauerhaft im VRAM gehaltenen Modellen, Stapelverarbeitung und strikten lokalen Datenschutzkontrollen.",
+      "es": "Servidor local de transcripción de audio y vídeo, independiente del hardware y basado en <code>whisper.cpp</code>, con aceleración GPU Vulkan en hardware AMD, NVIDIA e Intel, modelos residentes en VRAM, procesamiento por lotes y controles estrictos de privacidad local."
+    },
+    {
+      "en": "Documentation ↗",
+      "ja": "ドキュメント ↗",
+      "zh-CN": "文档 ↗",
+      "ko": "문서 ↗",
+      "fr": "Documentation ↗",
+      "de": "Dokumentation ↗",
+      "es": "Documentación ↗"
+    },
+    {
+      "en": "GEOSPATIAL · DOCUMENTARY · IAFI",
+      "ja": "地理空間 · ドキュメンタリー · IAFI",
+      "zh-CN": "地理空间 · 纪录片 · IAFI",
+      "ko": "지리공간 · 다큐멘터리 · IAFI",
+      "fr": "GÉOSPATIAL · DOCUMENTAIRE · IAFI",
+      "de": "GEODATEN · DOKUMENTARFILM · IAFI",
+      "es": "GEOESPACIAL · DOCUMENTAL · IAFI"
+    },
+    {
+      "en": "Missoula Floods Documentary Production",
+      "ja": "ミズーラ洪水ドキュメンタリー制作",
+      "zh-CN": "米苏拉大洪水纪录片制作",
+      "ko": "미줄라 홍수 다큐멘터리 제작",
+      "fr": "Production documentaire sur les inondations de Missoula",
+      "de": "Dokumentarproduktion zu den Missoula-Fluten",
+      "es": "Producción documental sobre las inundaciones de Missoula"
+    },
+    {
+      "en": "Nine years of primary geospatial research, hand-traced high-resolution KML/DEM terrain reconstructions, and scientific visualization covering the Pleistocene Ice Age Floods across the Pacific Northwest.",
+      "ja": "太平洋岸北西部で起きた更新世の氷河期洪水を題材に、9年にわたる一次的な地理空間調査、手作業でトレースした高解像度KML/DEM地形復元、科学的ビジュアライゼーションをまとめたプロジェクトです。",
+      "zh-CN": "历时九年的第一手地理空间研究、手工描绘的高分辨率 KML/DEM 地形重建，以及科学可视化，呈现美国太平洋西北地区的更新世冰河时代大洪水。",
+      "ko": "태평양 북서부에서 일어난 플라이스토세 빙하기 홍수를 다루는 프로젝트로, 9년에 걸친 1차 지리공간 연구, 손으로 직접 트레이싱한 고해상도 KML/DEM 지형 복원, 과학 시각화를 담았습니다.",
+      "fr": "Neuf ans de recherche géospatiale de première main, des reconstructions de terrain KML/DEM haute résolution tracées à la main et des visualisations scientifiques consacrées aux inondations glaciaires du Pléistocène dans le Nord-Ouest Pacifique.",
+      "de": "Neun Jahre eigene Geodatenforschung, von Hand nachgezeichnete hochauflösende KML/DEM-Geländerekonstruktionen und wissenschaftliche Visualisierung zu den Eiszeitfluten des Pleistozäns im pazifischen Nordwesten.",
+      "es": "Nueve años de investigación geoespacial de primera mano, reconstrucciones de terreno KML/DEM de alta resolución trazadas a mano y visualización científica de las inundaciones de la Edad de Hielo del Pleistoceno en el Noroeste del Pacífico."
+    },
+    {
+      "en": "Shashin Studio Production",
+      "ja": "Shashin Studio制作",
+      "zh-CN": "Shashin Studio 出品",
+      "ko": "Shashin Studio 제작",
+      "fr": "Production Shashin Studio",
+      "de": "Eine Produktion von Shashin Studio",
+      "es": "Producción de Shashin Studio"
+    },
+    {
+      "en": "Enterprise Studio Licensing, Pilots &amp; IP Acquisitions",
+      "ja": "企業スタジオ向けライセンス、パイロット導入 &amp; 知的財産の譲渡",
+      "zh-CN": "企业工作室授权、试点与知识产权收购",
+      "ko": "기업 스튜디오 라이선스, 파일럿 &amp; IP 인수",
+      "fr": "Licences studio entreprise, projets pilotes &amp; acquisition de PI",
+      "de": "Enterprise-Studiolizenzen, Pilotprojekte &amp; IP-Erwerb",
+      "es": "Licencias empresariales para estudios, proyectos piloto y adquisición de PI"
+    },
+    {
+      "en": "All bridges are dual-licensed under the <strong>PolyForm Noncommercial License 1.0.0</strong> for personal and academic research, with commercial studio licenses, paid pipeline pilots, custom Linux/Rocky Linux farm hardening, and outright IP buyouts available through <strong>Shashin Studio LLC</strong>. Contact <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>.",
+      "ja": "すべてのブリッジはデュアルライセンスです。個人および学術研究には<strong>PolyForm Noncommercial License 1.0.0</strong>が適用され、商用スタジオライセンス、有償パイプラインパイロット、Linux/Rocky Linuxファーム向けのカスタム堅牢化、知的財産の完全買い取りは<strong>Shashin Studio LLC</strong>が承ります。お問い合わせ: <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>",
+      "zh-CN": "所有桥接均采用双重授权：个人和学术研究适用 <strong>PolyForm Noncommercial License 1.0.0</strong>；商业工作室授权、付费管线试点、定制 Linux/Rocky Linux 农场加固以及知识产权整体买断，均可通过 <strong>Shashin Studio LLC</strong> 办理。联系方式：<a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>",
+      "ko": "모든 브리지는 이중 라이선스로 제공됩니다. 개인 및 학술 연구에는 <strong>PolyForm Noncommercial License 1.0.0</strong>이 적용되며, 상업용 스튜디오 라이선스, 유료 파이프라인 파일럿, 맞춤형 Linux/Rocky Linux 팜 보안 강화, IP 완전 인수는 <strong>Shashin Studio LLC</strong>를 통해 진행할 수 있습니다. 문의: <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>",
+      "fr": "Tous les ponts sont proposés sous double licence : <strong>PolyForm Noncommercial License 1.0.0</strong> pour la recherche personnelle et universitaire, et, auprès de <strong>Shashin Studio LLC</strong>, licences commerciales pour studios, projets pilotes de pipeline rémunérés, durcissement sur mesure de fermes Linux/Rocky Linux et rachat intégral de la propriété intellectuelle. Contact : <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>.",
+      "de": "Alle Bridges sind doppelt lizenziert: unter der <strong>PolyForm Noncommercial License 1.0.0</strong> für private und akademische Forschung sowie über <strong>Shashin Studio LLC</strong> mit kommerziellen Studiolizenzen, bezahlten Pipeline-Pilotprojekten, individueller Härtung von Linux/Rocky-Linux-Farmen und vollständigem Erwerb der IP. Kontakt: <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>.",
+      "es": "Todos los puentes tienen doble licencia: <strong>PolyForm Noncommercial License 1.0.0</strong> para la investigación personal y académica y, a través de <strong>Shashin Studio LLC</strong>, licencias comerciales para estudios, proyectos piloto de pipeline remunerados, refuerzo de seguridad a medida para granjas Linux/Rocky Linux y compra total de la propiedad intelectual. Contacto: <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>."
+    },
+    {
+      "en": "© 2026 Shashin Studio LLC · Montana, USA",
+      "ja": "© 2026 Shashin Studio LLC · 米国モンタナ州",
+      "zh-CN": "© 2026 Shashin Studio LLC · 美国蒙大拿州",
+      "ko": "© 2026 Shashin Studio LLC · 미국 몬태나주",
+      "fr": "© 2026 Shashin Studio LLC · Montana, États-Unis",
+      "de": "© 2026 Shashin Studio LLC · Montana, USA",
+      "es": "© 2026 Shashin Studio LLC · Montana, EE. UU."
+    },
+    {
+      "en": "GitHub Org",
+      "ja": "GitHub組織",
+      "zh-CN": "GitHub 组织",
+      "ko": "GitHub 조직",
+      "fr": "Organisation GitHub",
+      "de": "GitHub-Organisation",
+      "es": "Organización en GitHub"
+    },
+    {
+      "en": "Author Repos",
+      "ja": "作者のリポジトリ",
+      "zh-CN": "作者仓库",
+      "ko": "제작자 저장소",
+      "fr": "Dépôts de l'auteur",
+      "de": "Repositorys des Autors",
+      "es": "Repositorios del autor"
+    },
+    {
+      "en": "Houdini 21 Rust Automation Bridge — Zero-RCE MCP Gateway | Shashin Studio LLC",
+      "ja": "Houdini 21 Rustオートメーションブリッジ — ゼロRCE MCPゲートウェイ | Shashin Studio LLC",
+      "zh-CN": "Houdini 21 Rust 自动化桥接 — 零 RCE MCP 网关 | Shashin Studio LLC",
+      "ko": "Houdini 21 Rust 자동화 브리지 — 제로 RCE MCP 게이트웨이 | Shashin Studio LLC",
+      "fr": "Pont d'automatisation Rust pour Houdini 21 — Passerelle MCP zéro RCE | Shashin Studio LLC",
+      "de": "Rust-Automatisierungs-Bridge für Houdini 21 — Zero-RCE-MCP-Gateway | Shashin Studio LLC",
+      "es": "Puente de automatización en Rust para Houdini 21 — Pasarela MCP sin RCE | Shashin Studio LLC"
+    },
+    {
+      "en": "Technical and licensing brief for houdini-bridge-mcp: 1,467 typed Houdini 21 operations, zero arbitrary code execution, safe-VEX validation, DEM terrain pipeline, and AMD Radeon ProRender H21 support.",
+      "ja": "houdini-bridge-mcpの技術・ライセンス概要: 1,467の型付きHoudini 21オペレーション、任意コード実行ゼロ、safe-VEX検証、DEM地形パイプライン、AMD Radeon ProRenderのH21対応。",
+      "zh-CN": "houdini-bridge-mcp 技术与授权简介：1,467 个类型化 Houdini 21 操作、零任意代码执行、safe-VEX 校验、DEM 地形管线，以及 AMD Radeon ProRender 的 H21 支持。",
+      "ko": "houdini-bridge-mcp 기술 및 라이선스 개요: 1,467개의 타입 지정 Houdini 21 작업, 임의 코드 실행 제로, safe-VEX 검증, DEM 지형 파이프라인, AMD Radeon ProRender H21 지원.",
+      "fr": "Fiche technique et licence de houdini-bridge-mcp : 1 467 opérations Houdini 21 typées, zéro exécution de code arbitraire, validation safe-VEX, pipeline de terrain DEM et prise en charge d'AMD Radeon ProRender sous H21.",
+      "de": "Technik- und Lizenzübersicht zu houdini-bridge-mcp: 1.467 typisierte Houdini-21-Operationen, keinerlei Ausführung beliebigen Codes, safe-VEX-Validierung, DEM-Geländepipeline und AMD Radeon ProRender für H21.",
+      "es": "Ficha técnica y de licencias de houdini-bridge-mcp: 1467 operaciones tipadas de Houdini 21, cero ejecución de código arbitrario, validación safe-VEX, pipeline de terreno DEM y compatibilidad de AMD Radeon ProRender con H21."
+    },
+    {
+      "en": "Docs ↗",
+      "ja": "ドキュメント ↗",
+      "zh-CN": "文档 ↗",
+      "ko": "문서 ↗",
+      "fr": "Docs ↗",
+      "de": "Doku ↗",
+      "es": "Docs ↗"
+    },
+    {
+      "en": "Technical &amp; Licensing Brief · v0.1.0",
+      "ja": "技術・ライセンス概要 · v0.1.0",
+      "zh-CN": "技术与授权简介 · v0.1.0",
+      "ko": "기술 및 라이선스 개요 · v0.1.0",
+      "fr": "Fiche technique &amp; licence · v0.1.0",
+      "de": "Technik- &amp; Lizenzübersicht · v0.1.0",
+      "es": "Ficha técnica y de licencias · v0.1.0"
+    },
+    {
+      "en": "Houdini 21 Rust Automation Bridge (<code>houdini-bridge-mcp</code>)",
+      "ja": "Houdini 21 Rustオートメーションブリッジ（<code>houdini-bridge-mcp</code>）",
+      "zh-CN": "Houdini 21 Rust 自动化桥接（<code>houdini-bridge-mcp</code>）",
+      "ko": "Houdini 21 Rust 자동화 브리지(<code>houdini-bridge-mcp</code>)",
+      "fr": "Pont d'automatisation Rust pour Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "de": "Rust-Automatisierungs-Bridge für Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "es": "Puente de automatización en Rust para Houdini 21 (<code>houdini-bridge-mcp</code>)"
+    },
+    {
+      "en": "A sole-authored, memory-safe Rust MCP gateway that drives SideFX Houdini 21 and Solaris/USD through <strong>1,467 strictly typed, schema-validated operations</strong>—eliminating arbitrary code execution by construction.",
+      "ja": "単独の作者が開発した、メモリ安全なRust製MCPゲートウェイ。<strong>厳密に型付けされ、スキーマ検証済みの1,467のオペレーション</strong>を通じてSideFX Houdini 21とSolaris/USDを操作し、任意コード実行を構造的に排除します。",
+      "zh-CN": "由单一作者独立开发、内存安全的 Rust MCP 网关，通过 <strong>1,467 个严格类型化、经过模式校验的操作</strong>操控 SideFX Houdini 21 和 Solaris/USD，从构造上杜绝任意代码执行。",
+      "ko": "단독 제작자가 개발한 메모리 안전 Rust MCP 게이트웨이입니다. <strong>엄격하게 타입이 지정되고 스키마로 검증된 1,467개의 작업</strong>을 통해 SideFX Houdini 21과 Solaris/USD를 제어하며, 임의 코드 실행을 구조적으로 차단합니다.",
+      "fr": "Une passerelle MCP en Rust, sûre en mémoire et écrite par un auteur unique, qui pilote SideFX Houdini 21 et Solaris/USD au moyen de <strong>1 467 opérations strictement typées et validées par schéma</strong>, éliminant par construction l'exécution de code arbitraire.",
+      "de": "Ein speichersicheres MCP-Gateway in Rust aus der Hand eines einzigen Autors, das SideFX Houdini 21 und Solaris/USD über <strong>1.467 strikt typisierte, schema-validierte Operationen</strong> steuert und die Ausführung beliebigen Codes konstruktionsbedingt ausschließt.",
+      "es": "Una pasarela MCP en Rust, segura en memoria y escrita por un único autor, que controla SideFX Houdini 21 y Solaris/USD mediante <strong>1467 operaciones estrictamente tipadas y validadas por esquema</strong>, y elimina por construcción la ejecución de código arbitrario."
+    },
+    {
+      "en": "Tool Surface",
+      "ja": "ツールサーフェス",
+      "zh-CN": "工具范围",
+      "ko": "도구 범위",
+      "fr": "Étendue des outils",
+      "de": "Tool-Umfang",
+      "es": "Alcance de herramientas"
+    },
+    {
+      "en": "1,467 Typed Tools",
+      "ja": "1,467の型付きツール",
+      "zh-CN": "1,467 个类型化工具",
+      "ko": "타입 지정 도구 1,467개",
+      "fr": "1 467 outils typés",
+      "de": "1.467 typisierte Tools",
+      "es": "1467 herramientas tipadas"
+    },
+    {
+      "en": "Execution Model",
+      "ja": "実行モデル",
+      "zh-CN": "执行模型",
+      "ko": "실행 모델",
+      "fr": "Modèle d'exécution",
+      "de": "Ausführungsmodell",
+      "es": "Modelo de ejecución"
+    },
+    {
+      "en": "Zero-RCE / Data-Only",
+      "ja": "ゼロRCE / データ専用",
+      "zh-CN": "零 RCE / 仅数据",
+      "ko": "제로 RCE / 데이터 전용",
+      "fr": "Zéro RCE / données seules",
+      "de": "Zero-RCE / nur Daten",
+      "es": "Sin RCE / solo datos"
+    },
+    {
+      "en": "Target Release",
+      "ja": "対象リリース",
+      "zh-CN": "目标版本",
+      "ko": "대상 릴리스",
+      "fr": "Version cible",
+      "de": "Zielversion",
+      "es": "Versión compatible"
+    },
+    {
+      "en": "Commercial License",
+      "ja": "商用ライセンス",
+      "zh-CN": "商业授权",
+      "ko": "상업용 라이선스",
+      "fr": "Licence commerciale",
+      "de": "Kommerzielle Lizenz",
+      "es": "Licencia comercial"
+    },
+    {
+      "en": "PolyForm NC + Enterprise",
+      "ja": "PolyForm NC + エンタープライズ",
+      "zh-CN": "PolyForm NC + 企业授权",
+      "ko": "PolyForm NC + 엔터프라이즈",
+      "fr": "PolyForm NC + Entreprise",
+      "de": "PolyForm NC + Enterprise",
+      "es": "PolyForm NC + Enterprise"
+    },
+    {
+      "en": "1. What It Does",
+      "ja": "1. できること",
+      "zh-CN": "1. 功能介绍",
+      "ko": "1. 주요 기능",
+      "fr": "1. Ce que ça fait",
+      "de": "1. Was die Bridge leistet",
+      "es": "1. Qué hace"
+    },
+    {
+      "en": "<strong><code>houdini-bridge-mcp</code> enables any MCP-compatible AI client (Claude, Codex, local LLMs) to construct, inspect, simulate, shade, and render complete Houdini 21 projects from scratch</strong> without writing fragile boilerplate or exposing an unrestricted Python shell.",
+      "ja": "<strong><code>houdini-bridge-mcp</code>を使えば、MCP対応のAIクライアント（Claude、Codex、ローカルLLM）が、Houdini 21のプロジェクト全体をゼロから構築、検査、シミュレーション、シェーディング、レンダリングできます</strong>。壊れやすい定型コードを書く必要も、無制限のPythonシェルを公開する必要もありません。",
+      "zh-CN": "<strong><code>houdini-bridge-mcp</code> 让任何兼容 MCP 的 AI 客户端（Claude、Codex、本地 LLM）都能从零开始构建、检查、模拟、着色和渲染完整的 Houdini 21 项目</strong>，无需编写脆弱的样板代码，也不会暴露不受限制的 Python shell。",
+      "ko": "<strong><code>houdini-bridge-mcp</code>를 사용하면 MCP를 지원하는 모든 AI 클라이언트(Claude, Codex, 로컬 LLM)가 완전한 Houdini 21 프로젝트를 처음부터 구성, 검사, 시뮬레이션, 셰이딩, 렌더링할 수 있습니다</strong>. 깨지기 쉬운 상용구 코드를 작성하거나 제한 없는 Python 셸을 노출할 필요가 없습니다.",
+      "fr": "<strong><code>houdini-bridge-mcp</code> permet à tout client IA compatible MCP (Claude, Codex, LLM locaux) de construire, inspecter, simuler, shader et rendre des projets Houdini 21 complets en partant de zéro</strong>, sans écrire de code passe-partout fragile ni exposer un shell Python sans restriction.",
+      "de": "<strong>Mit <code>houdini-bridge-mcp</code> kann jeder MCP-kompatible KI-Client (Claude, Codex, lokale LLMs) vollständige Houdini-21-Projekte von Grund auf aufbauen, prüfen, simulieren, shaden und rendern</strong>, ohne fehleranfälligen Boilerplate-Code zu schreiben oder eine uneingeschränkte Python-Shell offenzulegen.",
+      "es": "<strong><code>houdini-bridge-mcp</code> permite que cualquier cliente de IA compatible con MCP (Claude, Codex, LLM locales) construya, inspeccione, simule, sombree y renderice proyectos completos de Houdini 21 desde cero</strong>, sin escribir código repetitivo y frágil ni exponer un shell de Python sin restricciones."
+    },
+    {
+      "en": "<strong>Full Operator Surface Coverage:</strong> 1,467 dedicated tools spanning SOP geometry modeling, DOP simulations (FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD stage authoring, Copernicus COP image/texture networks, VOP/MaterialX shading, KineFX rigging, Crowd, Muscle, CHOP, TOP/PDG, and SideFX Labs.",
+      "ja": "<strong>オペレーターサーフェスを完全に網羅:</strong> SOPジオメトリモデリング、DOPシミュレーション（FLIP、Pyro、Vellum、RBD、MPM）、LOP/SolarisのUSDステージ構築、Copernicus COPの画像・テクスチャネットワーク、VOP/MaterialXシェーディング、KineFXリギング、Crowd、Muscle、CHOP、TOP/PDG、SideFX Labsにわたる1,467の専用ツール。",
+      "zh-CN": "<strong>全面覆盖各类操作符：</strong>1,467 个专用工具，涵盖 SOP 几何建模、DOP 模拟（FLIP、Pyro、Vellum、RBD、MPM）、LOP/Solaris USD 场景搭建、Copernicus COP 图像/纹理网络、VOP/MaterialX 着色、KineFX 绑定、Crowd、Muscle、CHOP、TOP/PDG 以及 SideFX Labs。",
+      "ko": "<strong>오퍼레이터 전 영역 지원:</strong> SOP 지오메트리 모델링, DOP 시뮬레이션(FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD 스테이지 제작, Copernicus COP 이미지/텍스처 네트워크, VOP/MaterialX 셰이딩, KineFX 리깅, Crowd, Muscle, CHOP, TOP/PDG, SideFX Labs를 아우르는 1,467개의 전용 도구.",
+      "fr": "<strong>Couverture complète des opérateurs :</strong> 1 467 outils dédiés couvrant la modélisation géométrique SOP, les simulations DOP (FLIP, Pyro, Vellum, RBD, MPM), la création de stages USD LOP/Solaris, les réseaux d'images/textures Copernicus COP, le shading VOP/MaterialX, le rigging KineFX, Crowd, Muscle, CHOP, TOP/PDG et SideFX Labs.",
+      "de": "<strong>Vollständige Abdeckung der Operatoren:</strong> 1.467 dedizierte Tools für SOP-Geometriemodellierung, DOP-Simulationen (FLIP, Pyro, Vellum, RBD, MPM), USD-Stages in LOP/Solaris, Bild- und Texturnetzwerke in Copernicus COP, VOP/MaterialX-Shading, KineFX-Rigging, Crowd, Muscle, CHOP, TOP/PDG und SideFX Labs.",
+      "es": "<strong>Cobertura completa de operadores:</strong> 1467 herramientas dedicadas que abarcan modelado de geometría SOP, simulaciones DOP (FLIP, Pyro, Vellum, RBD, MPM), creación de escenas USD en LOP/Solaris, redes de imagen y textura Copernicus COP, sombreado VOP/MaterialX, rigging KineFX, Crowd, Muscle, CHOP, TOP/PDG y SideFX Labs."
+    },
+    {
+      "en": "<strong>True-Scale Geospatial Terrain Pipeline:</strong> Integrated, allowlisted real-world terrain acquisition (USGS 3DEP and Copernicus DEM) that builds metric heightfields and meshes at true world scale.",
+      "ja": "<strong>実スケールの地理空間地形パイプライン:</strong> 許可リストで管理された実世界の地形データ取得（USGS 3DEPおよびCopernicus DEM）を統合し、メートル単位のハイトフィールドとメッシュを実寸スケールで構築します。",
+      "zh-CN": "<strong>真实比例的地理空间地形管线：</strong>内置受许可名单管控的真实地形数据获取功能（USGS 3DEP 和 Copernicus DEM），以真实世界比例构建公制高度场和网格。",
+      "ko": "<strong>실제 축척의 지리공간 지형 파이프라인:</strong> 허용 목록으로 관리되는 실제 지형 데이터 수집(USGS 3DEP 및 Copernicus DEM)을 통합하여, 미터 단위 하이트필드와 메시를 실제 축척으로 생성합니다.",
+      "fr": "<strong>Pipeline de terrain géospatial à l'échelle réelle :</strong> acquisition intégrée de terrains réels, limitée par liste d'autorisation (USGS 3DEP et Copernicus DEM), qui génère des heightfields et des maillages métriques à l'échelle réelle.",
+      "de": "<strong>Geodaten-Geländepipeline im realen Maßstab:</strong> Integrierter, per Zulassungsliste beschränkter Abruf realer Geländedaten (USGS 3DEP und Copernicus DEM), der metrische Heightfields und Meshes im tatsächlichen Maßstab erzeugt.",
+      "es": "<strong>Pipeline de terreno geoespacial a escala real:</strong> obtención integrada de terreno real, limitada por lista de permitidos (USGS 3DEP y Copernicus DEM), que genera heightfields y mallas métricas a escala real."
+    },
+    {
+      "en": "<strong>Restored AMD Radeon ProRender (<code>hdRpr</code>) Support:</strong> Bundles a from-source port and workstation setup tool (<code>setup_prorender</code>) restoring Radeon ProRender compatibility on Houdini 21 / USD 25 hardware.",
+      "ja": "<strong>AMD Radeon ProRender（<code>hdRpr</code>）対応の復活:</strong> ソースからの移植版とワークステーション設定ツール（<code>setup_prorender</code>）を同梱し、Houdini 21 / USD 25環境でのRadeon ProRender互換性を取り戻します。",
+      "zh-CN": "<strong>恢复 AMD Radeon ProRender（<code>hdRpr</code>）支持：</strong>附带从源码移植的版本和工作站配置工具（<code>setup_prorender</code>），在 Houdini 21 / USD 25 环境中恢复 Radeon ProRender 的兼容性。",
+      "ko": "<strong>AMD Radeon ProRender(<code>hdRpr</code>) 지원 복원:</strong> 소스에서 포팅한 버전과 워크스테이션 설정 도구(<code>setup_prorender</code>)를 함께 제공하여, Houdini 21 / USD 25 환경에서 Radeon ProRender 호환성을 복원합니다.",
+      "fr": "<strong>Prise en charge rétablie d'AMD Radeon ProRender (<code>hdRpr</code>) :</strong> comprend un portage depuis les sources et un outil de configuration de station de travail (<code>setup_prorender</code>) qui rétablissent la compatibilité de Radeon ProRender sous Houdini 21 / USD 25.",
+      "de": "<strong>Wiederhergestellte Unterstützung für AMD Radeon ProRender (<code>hdRpr</code>):</strong> Enthält eine Portierung aus dem Quellcode und ein Einrichtungstool für Workstations (<code>setup_prorender</code>), die Radeon ProRender unter Houdini 21 / USD 25 wieder lauffähig machen.",
+      "es": "<strong>Compatibilidad restaurada con AMD Radeon ProRender (<code>hdRpr</code>):</strong> incluye una adaptación desde el código fuente y una herramienta de configuración de estaciones de trabajo (<code>setup_prorender</code>) que restauran la compatibilidad de Radeon ProRender en Houdini 21 / USD 25."
+    },
+    {
+      "en": "<strong>Offline Grounding Corpora:</strong> Ships with live-probed Houdini 21.0.671 node parameter schemas, VEX function signatures, and multi-node recipe catalogs so agents query exact parameter tokens without trial-and-error guessing.",
+      "ja": "<strong>オフラインのグラウンディング用コーパス:</strong> 実機のHoudini 21.0.671から取得したノードパラメータスキーマ、VEX関数シグネチャ、複数ノードのレシピカタログを同梱。エージェントは試行錯誤で推測することなく、正確なパラメータトークンを参照できます。",
+      "zh-CN": "<strong>离线参考语料库：</strong>随附从运行中的 Houdini 21.0.671 实测提取的节点参数模式、VEX 函数签名和多节点配方目录，智能体可以直接查询准确的参数名，无需反复试错猜测。",
+      "ko": "<strong>오프라인 그라운딩 코퍼스:</strong> 실행 중인 Houdini 21.0.671에서 직접 추출한 노드 파라미터 스키마, VEX 함수 시그니처, 멀티 노드 레시피 카탈로그를 함께 제공합니다. 에이전트는 시행착오로 추측하지 않고 정확한 파라미터 토큰을 조회할 수 있습니다.",
+      "fr": "<strong>Corpus de référence hors ligne :</strong> livré avec les schémas de paramètres de nœuds relevés sur Houdini 21.0.671 en fonctionnement, les signatures de fonctions VEX et des catalogues de recettes multi-nœuds, afin que les agents consultent les noms de paramètres exacts au lieu de tâtonner.",
+      "de": "<strong>Offline-Referenzkorpora:</strong> Mitgeliefert werden aus dem laufenden Houdini 21.0.671 ausgelesene Node-Parameter-Schemata, VEX-Funktionssignaturen und Rezeptkataloge für mehrere Nodes, damit Agenten exakte Parameternamen nachschlagen, statt durch Ausprobieren zu raten.",
+      "es": "<strong>Corpus de referencia sin conexión:</strong> incluye esquemas de parámetros de nodos extraídos de Houdini 21.0.671 en ejecución, firmas de funciones VEX y catálogos de recetas de varios nodos, para que los agentes consulten los nombres exactos de los parámetros en lugar de adivinarlos por ensayo y error."
+    },
+    {
+      "en": "2. The Security Model",
+      "ja": "2. セキュリティモデル",
+      "zh-CN": "2. 安全模型",
+      "ko": "2. 보안 모델",
+      "fr": "2. Le modèle de sécurité",
+      "de": "2. Das Sicherheitsmodell",
+      "es": "2. El modelo de seguridad"
+    },
+    {
+      "en": "Virtually every existing DCC MCP wrapper exposes raw Python <code>exec()</code> or <code>hou</code> script evaluation as a feature—making them non-starters for studio information security. <strong><code>houdini-bridge-mcp</code> removes arbitrary code execution at the architecture boundary.</strong>",
+      "ja": "既存のDCC向けMCPラッパーのほとんどは、生のPython <code>exec()</code>や<code>hou</code>スクリプトの評価を機能として公開しており、スタジオの情報セキュリティ上、採用の対象になりません。<strong><code>houdini-bridge-mcp</code>は、任意コード実行をアーキテクチャの境界で取り除きます。</strong>",
+      "zh-CN": "几乎所有现有的 DCC MCP 封装都把原始 Python <code>exec()</code> 或 <code>hou</code> 脚本求值当作功能开放出来，因此根本无法通过工作室的信息安全要求。<strong><code>houdini-bridge-mcp</code> 在架构边界上移除了任意代码执行。</strong>",
+      "ko": "기존 DCC MCP 래퍼는 거의 모두 원시 Python <code>exec()</code> 또는 <code>hou</code> 스크립트 평가를 기능으로 노출하므로, 스튜디오 정보 보안 관점에서는 도입 자체가 불가능합니다. <strong><code>houdini-bridge-mcp</code>는 아키텍처 경계에서 임의 코드 실행을 제거합니다.</strong>",
+      "fr": "Presque tous les wrappers MCP existants pour DCC présentent l'évaluation brute de Python via <code>exec()</code> ou de scripts <code>hou</code> comme une fonctionnalité, ce qui les disqualifie d'emblée pour la sécurité informatique d'un studio. <strong><code>houdini-bridge-mcp</code> supprime l'exécution de code arbitraire à la frontière même de l'architecture.</strong>",
+      "de": "Praktisch jeder vorhandene MCP-Wrapper für DCC-Software bietet die direkte Auswertung von Python per <code>exec()</code> oder von <code>hou</code>-Skripten als Feature an und scheidet damit für die Informationssicherheit eines Studios von vornherein aus. <strong><code>houdini-bridge-mcp</code> beseitigt die Ausführung beliebigen Codes an der Architekturgrenze.</strong>",
+      "es": "Casi todos los wrappers MCP existentes para DCC ofrecen como función la evaluación directa de Python con <code>exec()</code> o de scripts <code>hou</code>, lo que los descarta de entrada para la seguridad informática de un estudio. <strong><code>houdini-bridge-mcp</code> elimina la ejecución de código arbitrario en la frontera de la arquitectura.</strong>"
+    },
+    {
+      "en": "<strong>Code Execution Boundary</strong>",
+      "ja": "<strong>コード実行の境界</strong>",
+      "zh-CN": "<strong>代码执行边界</strong>",
+      "ko": "<strong>코드 실행 경계</strong>",
+      "fr": "<strong>Frontière d'exécution du code</strong>",
+      "de": "<strong>Grenze der Codeausführung</strong>",
+      "es": "<strong>Frontera de ejecución de código</strong>"
+    },
+    {
+      "en": "Unrestricted <code>exec()</code> / <code>hou</code> shell; prompt injection yields full user-level OS access.",
+      "ja": "無制限の<code>exec()</code> / <code>hou</code>シェル。プロンプトインジェクションにより、ユーザー権限でOSに全面的にアクセスされます。",
+      "zh-CN": "不受限制的 <code>exec()</code> / <code>hou</code> shell；提示词注入即可获得用户级别的完整操作系统访问权限。",
+      "ko": "제한 없는 <code>exec()</code> / <code>hou</code> 셸. 프롬프트 인젝션으로 사용자 수준의 OS 접근 권한이 전부 넘어갑니다.",
+      "fr": "Shell <code>exec()</code> / <code>hou</code> sans restriction ; une injection de prompt donne un accès complet à l'OS avec les droits de l'utilisateur.",
+      "de": "Uneingeschränkte <code>exec()</code>- / <code>hou</code>-Shell; Prompt Injection verschafft vollen OS-Zugriff mit Benutzerrechten.",
+      "es": "Shell <code>exec()</code> / <code>hou</code> sin restricciones; una inyección de prompt otorga acceso completo al sistema operativo con los permisos del usuario."
+    },
+    {
+      "en": "<strong>Attribute Expressions (VEX)</strong>",
+      "ja": "<strong>アトリビュート式（VEX）</strong>",
+      "zh-CN": "<strong>属性表达式（VEX）</strong>",
+      "ko": "<strong>어트리뷰트 표현식(VEX)</strong>",
+      "fr": "<strong>Expressions d'attributs (VEX)</strong>",
+      "de": "<strong>Attributausdrücke (VEX)</strong>",
+      "es": "<strong>Expresiones de atributos (VEX)</strong>"
+    },
+    {
+      "en": "Arbitrary VEX/Python file I/O, network calls, or unbounded loops.",
+      "ja": "任意のVEX/PythonによるファイルI/O、ネットワーク呼び出し、無制限ループ。",
+      "zh-CN": "任意 VEX/Python 文件读写、网络调用或无界循环。",
+      "ko": "임의의 VEX/Python 파일 I/O, 네트워크 호출 또는 무한 루프.",
+      "fr": "E/S fichiers, appels réseau ou boucles non bornées via du VEX/Python arbitraire.",
+      "de": "Beliebige Dateizugriffe, Netzwerkaufrufe oder unbegrenzte Schleifen über VEX/Python.",
+      "es": "E/S de archivos, llamadas de red o bucles sin límite mediante VEX/Python arbitrario."
+    },
+    {
+      "en": "<strong>Filesystem Confinement</strong>",
+      "ja": "<strong>ファイルシステムの封じ込め</strong>",
+      "zh-CN": "<strong>文件系统限制</strong>",
+      "ko": "<strong>파일 시스템 제한</strong>",
+      "fr": "<strong>Confinement du système de fichiers</strong>",
+      "de": "<strong>Begrenzung des Dateisystems</strong>",
+      "es": "<strong>Confinamiento del sistema de archivos</strong>"
+    },
+    {
+      "en": "Full read/write traversal across studio network shares and local drives.",
+      "ja": "スタジオのネットワーク共有とローカルドライブ全体を自由に読み書きできます。",
+      "zh-CN": "可在工作室网络共享和本地磁盘上任意读写和遍历。",
+      "ko": "스튜디오 네트워크 공유와 로컬 드라이브 전체를 자유롭게 읽고 쓸 수 있습니다.",
+      "fr": "Parcours libre en lecture/écriture des partages réseau du studio et des disques locaux.",
+      "de": "Voller Lese- und Schreibzugriff auf Netzwerkfreigaben des Studios und lokale Laufwerke.",
+      "es": "Recorrido completo de lectura y escritura por los recursos de red del estudio y los discos locales."
+    },
+    {
+      "en": "3. Demo &amp; Workflow Proof",
+      "ja": "3. デモ &amp; ワークフローの実証",
+      "zh-CN": "3. 演示与工作流验证",
+      "ko": "3. 데모 &amp; 워크플로 검증",
+      "fr": "3. Démo &amp; validation du workflow",
+      "de": "3. Demo &amp; Workflow-Nachweis",
+      "es": "3. Demostración y validación del flujo de trabajo"
+    },
+    {
+      "en": "Every operator family in the catalog was validated against live Houdini 21.0.671 sessions with deterministic cook-proof verification, parameter clamping tests, and end-to-end network assembly scripts.",
+      "ja": "カタログ内のすべてのオペレーターファミリーは、稼働中のHoudini 21.0.671セッションで検証済みです。決定論的なクック検証、パラメータのクランプテスト、エンドツーエンドのネットワーク構築スクリプトを用いています。",
+      "zh-CN": "目录中的每个操作符家族都已在运行中的 Houdini 21.0.671 会话中通过验证，方法包括确定性的 cook 验证、参数钳制测试和端到端网络搭建脚本。",
+      "ko": "카탈로그의 모든 오퍼레이터 계열은 실행 중인 Houdini 21.0.671 세션에서 결정론적 쿡 검증, 파라미터 클램핑 테스트, 엔드투엔드 네트워크 구성 스크립트로 검증했습니다.",
+      "fr": "Chaque famille d'opérateurs du catalogue a été validée dans des sessions Houdini 21.0.671 réelles, avec vérification déterministe des cooks, tests de bornage des paramètres et scripts d'assemblage de réseaux de bout en bout.",
+      "de": "Jede Operatorfamilie im Katalog wurde in laufenden Houdini-21.0.671-Sitzungen validiert: mit deterministischer Cook-Prüfung, Tests zur Begrenzung von Parametern und Skripten für den durchgängigen Netzwerkaufbau.",
+      "es": "Todas las familias de operadores del catálogo se validaron en sesiones reales de Houdini 21.0.671, con verificación determinista de los cooks, pruebas de limitación de parámetros y scripts de montaje de redes de principio a fin."
+    },
+    {
+      "en": "Click to expand full resolution",
+      "ja": "クリックでフル解像度に拡大",
+      "zh-CN": "点击查看完整分辨率",
+      "ko": "클릭하면 전체 해상도로 확대됩니다",
+      "fr": "Cliquer pour afficher en pleine résolution",
+      "de": "Klicken für volle Auflösung",
+      "es": "Haz clic para ver a resolución completa"
+    },
+    {
+      "en": "houdini-bridge-mcp native egui security console showing human-gated VEX toggles, loopback firewall hardening, and 1,467 typed tools ready",
+      "ja": "houdini-bridge-mcpのネイティブeguiセキュリティコンソール。人間が承認するVEXトグル、ループバックのファイアウォール強化、準備完了の1,467の型付きツールを表示",
+      "zh-CN": "houdini-bridge-mcp 原生 egui 安全控制台，显示需人工批准的 VEX 开关、环回防火墙加固，以及 1,467 个就绪的类型化工具",
+      "ko": "사람이 승인하는 VEX 토글, 루프백 방화벽 강화, 준비된 타입 지정 도구 1,467개를 보여주는 houdini-bridge-mcp 네이티브 egui 보안 콘솔",
+      "fr": "Console de sécurité egui native de houdini-bridge-mcp montrant les interrupteurs VEX soumis à validation humaine, le durcissement du pare-feu en loopback et 1 467 outils typés prêts à l'emploi",
+      "de": "Native egui-Sicherheitskonsole von houdini-bridge-mcp mit VEX-Schaltern unter menschlicher Freigabe, Loopback-Firewall-Härtung und 1.467 einsatzbereiten typisierten Tools",
+      "es": "Consola de seguridad egui nativa de houdini-bridge-mcp con interruptores VEX sujetos a aprobación humana, refuerzo del firewall en loopback y 1467 herramientas tipadas listas"
+    },
+    {
+      "en": "Native egui security console: loopback-pinned executor, human-gated VEX switches, and 1,467 typed tools. (Click to expand)",
+      "ja": "ネイティブeguiセキュリティコンソール: ループバックに固定されたエグゼキューター、人間が承認するVEXスイッチ、1,467の型付きツール。（クリックで拡大）",
+      "zh-CN": "原生 egui 安全控制台：绑定环回地址的执行器、需人工批准的 VEX 开关，以及 1,467 个类型化工具。（点击放大）",
+      "ko": "네이티브 egui 보안 콘솔: 루프백에 고정된 실행기, 사람이 승인하는 VEX 스위치, 타입 지정 도구 1,467개. (클릭하여 확대)",
+      "fr": "Console de sécurité egui native : exécuteur limité au loopback, interrupteurs VEX soumis à validation humaine et 1 467 outils typés. (Cliquer pour agrandir)",
+      "de": "Native egui-Sicherheitskonsole: auf Loopback beschränkter Executor, VEX-Schalter unter menschlicher Freigabe und 1.467 typisierte Tools. (Zum Vergrößern klicken)",
+      "es": "Consola de seguridad egui nativa: ejecutor limitado a loopback, interruptores VEX sujetos a aprobación humana y 1467 herramientas tipadas. (Haz clic para ampliar)"
+    },
+    {
+      "en": "Houdini 21.0.671 viewport and SOP network driven by houdini-bridge-mcp with restored AMD Radeon ProRender menu and working-directory confinement",
+      "ja": "houdini-bridge-mcpで操作中のHoudini 21.0.671のビューポートとSOPネットワーク。復活したAMD Radeon ProRenderメニューと作業ディレクトリの封じ込めを表示",
+      "zh-CN": "由 houdini-bridge-mcp 操控的 Houdini 21.0.671 视口和 SOP 网络，显示恢复的 AMD Radeon ProRender 菜单和工作目录限制",
+      "ko": "houdini-bridge-mcp로 제어 중인 Houdini 21.0.671 뷰포트와 SOP 네트워크. 복원된 AMD Radeon ProRender 메뉴와 작업 디렉터리 제한이 표시됨",
+      "fr": "Viewport et réseau SOP de Houdini 21.0.671 pilotés par houdini-bridge-mcp, avec le menu AMD Radeon ProRender rétabli et le confinement au répertoire de travail",
+      "de": "Viewport und SOP-Netzwerk von Houdini 21.0.671, gesteuert von houdini-bridge-mcp, mit wiederhergestelltem AMD-Radeon-ProRender-Menü und Begrenzung auf das Arbeitsverzeichnis",
+      "es": "Viewport y red SOP de Houdini 21.0.671 controlados por houdini-bridge-mcp, con el menú de AMD Radeon ProRender restaurado y confinamiento al directorio de trabajo"
+    },
+    {
+      "en": "Live Houdini 21.0.671 session: procedural architectural network, restored RPR menu, and realpath-confined workspace. (Click to expand)",
+      "ja": "稼働中のHoudini 21.0.671セッション: プロシージャルな建築ネットワーク、復活したRPRメニュー、realpathで封じ込めたワークスペース。（クリックで拡大）",
+      "zh-CN": "运行中的 Houdini 21.0.671 会话：程序化建筑网络、恢复的 RPR 菜单，以及受 realpath 限制的工作区。（点击放大）",
+      "ko": "실행 중인 Houdini 21.0.671 세션: 프로시저럴 건축 네트워크, 복원된 RPR 메뉴, realpath로 제한된 작업 공간. (클릭하여 확대)",
+      "fr": "Session Houdini 21.0.671 en direct : réseau architectural procédural, menu RPR rétabli et espace de travail confiné par realpath. (Cliquer pour agrandir)",
+      "de": "Laufende Houdini-21.0.671-Sitzung: prozedurales Architekturnetzwerk, wiederhergestelltes RPR-Menü und per realpath begrenzter Arbeitsbereich. (Zum Vergrößern klicken)",
+      "es": "Sesión en vivo de Houdini 21.0.671: red arquitectónica procedural, menú RPR restaurado y espacio de trabajo confinado con realpath. (Haz clic para ampliar)"
+    },
+    {
+      "en": "Close expanded image",
+      "ja": "拡大画像を閉じる",
+      "zh-CN": "关闭放大图片",
+      "ko": "확대 이미지 닫기",
+      "fr": "Fermer l'image agrandie",
+      "de": "Vergrößertes Bild schließen",
+      "es": "Cerrar la imagen ampliada"
+    },
+    {
+      "en": "Expanded native egui security console",
+      "ja": "拡大表示: ネイティブeguiセキュリティコンソール",
+      "zh-CN": "放大图：原生 egui 安全控制台",
+      "ko": "확대: 네이티브 egui 보안 콘솔",
+      "fr": "Vue agrandie de la console de sécurité egui native",
+      "de": "Vergrößerte native egui-Sicherheitskonsole",
+      "es": "Vista ampliada de la consola de seguridad egui nativa"
+    },
+    {
+      "en": "Expanded live Houdini 21.0.671 session",
+      "ja": "拡大表示: 稼働中のHoudini 21.0.671セッション",
+      "zh-CN": "放大图：运行中的 Houdini 21.0.671 会话",
+      "ko": "확대: 실행 중인 Houdini 21.0.671 세션",
+      "fr": "Vue agrandie de la session Houdini 21.0.671 en direct",
+      "de": "Vergrößerte laufende Houdini-21.0.671-Sitzung",
+      "es": "Vista ampliada de la sesión en vivo de Houdini 21.0.671"
+    },
+    {
+      "en": "Full source code, live-probed reference files, and English/Japanese security documentation are available for inspection on <a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a> and <a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a>.",
+      "ja": "全ソースコード、実機から取得したリファレンスファイル、英語・日本語のセキュリティドキュメントは、<a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a>と<a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a>で確認できます。",
+      "zh-CN": "完整源代码、实测提取的参考文件以及英文/日文安全文档，可在 <a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a> 和 <a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a> 上查阅。",
+      "ko": "전체 소스 코드, 실행 환경에서 추출한 참조 파일, 영어/일본어 보안 문서는 <a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a> 및 <a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a>에서 확인할 수 있습니다.",
+      "fr": "Le code source complet, les fichiers de référence relevés en conditions réelles et la documentation de sécurité en anglais et en japonais sont consultables sur <a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a> et <a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a>.",
+      "de": "Der vollständige Quellcode, die live ausgelesenen Referenzdateien und die englisch-/japanischsprachige Sicherheitsdokumentation sind auf <a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a> und <a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a> einsehbar.",
+      "es": "El código fuente completo, los archivos de referencia extraídos en vivo y la documentación de seguridad en inglés y japonés se pueden consultar en <a href=\"https://github.com/eviscerations/houdini-bridge-mcp/\">GitHub ↗</a> y <a href=\"https://eviscerations.github.io/houdini-bridge-mcp/\">GitHub Pages ↗</a>."
+    },
+    {
+      "en": "4. What a Buyer or Enterprise Licensee Gets",
+      "ja": "4. 購入者・企業ライセンシーに提供されるもの",
+      "zh-CN": "4. 买方或企业被授权方可获得的内容",
+      "ko": "4. 구매자 또는 기업 라이선시에게 제공되는 항목",
+      "fr": "4. Ce que reçoit un acheteur ou un licencié entreprise",
+      "de": "4. Was Käufer oder Enterprise-Lizenznehmer erhalten",
+      "es": "4. Qué recibe un comprador o licenciatario empresarial"
+    },
+    {
+      "en": "<strong>Complete Rust Gateway &amp; Houdini Bridge Source:</strong> Clean, dependency-audited Rust codebase with zero viral-copyleft dependencies, ready for Windows workstations or straightforward compilation on Linux / Rocky Linux studio render farms.",
+      "ja": "<strong>RustゲートウェイとHoudiniブリッジの全ソース:</strong> 依存関係を監査済みのクリーンなRustコードベース。感染性コピーレフトの依存関係はゼロで、Windowsワークステーションですぐに使え、Linux / Rocky Linuxのスタジオレンダーファームでも簡単にコンパイルできます。",
+      "zh-CN": "<strong>完整的 Rust 网关与 Houdini 桥接源代码：</strong>整洁且经过依赖审计的 Rust 代码库，不含任何传染性 copyleft 依赖，可直接用于 Windows 工作站，也可轻松在 Linux / Rocky Linux 工作室渲染农场上编译。",
+      "ko": "<strong>Rust 게이트웨이 및 Houdini 브리지 전체 소스:</strong> 의존성 감사를 마친 깔끔한 Rust 코드베이스로, 전염성 카피레프트 의존성이 전혀 없습니다. Windows 워크스테이션에서 바로 사용할 수 있고, Linux / Rocky Linux 스튜디오 렌더 팜에서도 간단히 컴파일할 수 있습니다.",
+      "fr": "<strong>Sources complètes de la passerelle Rust &amp; du pont Houdini :</strong> base de code Rust propre, aux dépendances auditées et sans aucune dépendance à copyleft contaminant, prête pour les stations Windows ou simple à compiler sur les fermes de rendu Linux / Rocky Linux.",
+      "de": "<strong>Vollständiger Quellcode von Rust-Gateway &amp; Houdini-Bridge:</strong> Saubere Rust-Codebasis mit geprüften Abhängigkeiten und ohne jede virale Copyleft-Abhängigkeit, bereit für Windows-Workstations und unkompliziert kompilierbar für Studio-Renderfarmen unter Linux / Rocky Linux.",
+      "es": "<strong>Código fuente completo de la pasarela en Rust y del puente para Houdini:</strong> base de código Rust limpia, con dependencias auditadas y sin ninguna dependencia de copyleft vírico, lista para estaciones de trabajo Windows o para compilarse fácilmente en granjas de render Linux / Rocky Linux."
+    },
+    {
+      "en": "<strong>1,467-Tool Schema &amp; Live-Probed H21 Reference Corpus:</strong> Complete JSON/Markdown parameter catalogs, VEX signatures, and multi-node procedural recipes.",
+      "ja": "<strong>1,467ツールのスキーマと、実機から取得したH21リファレンスコーパス:</strong> JSON/Markdownの完全なパラメータカタログ、VEXシグネチャ、複数ノードのプロシージャルレシピ。",
+      "zh-CN": "<strong>1,467 个工具的模式与实测提取的 H21 参考语料库：</strong>完整的 JSON/Markdown 参数目录、VEX 签名和多节点程序化配方。",
+      "ko": "<strong>1,467개 도구 스키마 및 실행 환경에서 추출한 H21 참조 코퍼스:</strong> 완전한 JSON/Markdown 파라미터 카탈로그, VEX 시그니처, 멀티 노드 프로시저럴 레시피.",
+      "fr": "<strong>Schémas des 1 467 outils &amp; corpus de référence H21 relevé en conditions réelles :</strong> catalogues complets de paramètres en JSON/Markdown, signatures VEX et recettes procédurales multi-nœuds.",
+      "de": "<strong>Schema mit 1.467 Tools &amp; live ausgelesener H21-Referenzkorpus:</strong> Vollständige Parameterkataloge in JSON/Markdown, VEX-Signaturen und prozedurale Rezepte für mehrere Nodes.",
+      "es": "<strong>Esquema de 1467 herramientas y corpus de referencia de H21 extraído en vivo:</strong> catálogos completos de parámetros en JSON/Markdown, firmas VEX y recetas procedurales de varios nodos."
+    },
+    {
+      "en": "<strong>AMD Radeon ProRender H21 Integration:</strong> Full build documentation and integration tooling for AMD GPU workstations.",
+      "ja": "<strong>AMD Radeon ProRenderのH21統合:</strong> AMD GPUワークステーション向けの完全なビルドドキュメントと統合ツール。",
+      "zh-CN": "<strong>AMD Radeon ProRender H21 集成：</strong>面向 AMD GPU 工作站的完整构建文档和集成工具。",
+      "ko": "<strong>AMD Radeon ProRender H21 통합:</strong> AMD GPU 워크스테이션을 위한 전체 빌드 문서와 통합 도구.",
+      "fr": "<strong>Intégration d'AMD Radeon ProRender sous H21 :</strong> documentation de compilation complète et outils d'intégration pour stations à GPU AMD.",
+      "de": "<strong>AMD Radeon ProRender für H21:</strong> Vollständige Build-Dokumentation und Integrationstools für Workstations mit AMD-GPUs.",
+      "es": "<strong>Integración de AMD Radeon ProRender con H21:</strong> documentación de compilación completa y herramientas de integración para estaciones de trabajo con GPU AMD."
+    },
+    {
+      "en": "<strong>Direct Engineering Transition (Optional):</strong> Integration support from the sole author to wire the gateway into internal USD, Rez, or studio authentication infrastructure.",
+      "ja": "<strong>エンジニアリングの直接引き継ぎ（オプション）:</strong> ゲートウェイを社内のUSD、Rez、スタジオの認証基盤に組み込むための、作者本人による統合サポート。",
+      "zh-CN": "<strong>工程直接交接（可选）：</strong>由唯一作者提供集成支持，将网关接入内部 USD、Rez 或工作室身份验证基础设施。",
+      "ko": "<strong>엔지니어링 직접 인계(선택 사항):</strong> 게이트웨이를 사내 USD, Rez 또는 스튜디오 인증 인프라에 연결할 수 있도록 단독 제작자가 통합을 지원합니다.",
+      "fr": "<strong>Transition technique directe (en option) :</strong> accompagnement par l'auteur unique pour raccorder la passerelle à l'infrastructure interne USD, Rez ou d'authentification du studio.",
+      "de": "<strong>Direkte technische Übergabe (optional):</strong> Integrationsunterstützung durch den alleinigen Autor, um das Gateway an interne USD-, Rez- oder Authentifizierungsinfrastruktur des Studios anzubinden.",
+      "es": "<strong>Transición técnica directa (opcional):</strong> soporte de integración del único autor para conectar la pasarela con la infraestructura interna de USD, Rez o autenticación del estudio."
+    },
+    {
+      "en": "5. Licensing &amp; Acquisition Options",
+      "ja": "5. ライセンス &amp; 取得オプション",
+      "zh-CN": "5. 授权与收购方案",
+      "ko": "5. 라이선스 &amp; 인수 옵션",
+      "fr": "5. Options de licence &amp; d'acquisition",
+      "de": "5. Lizenz- &amp; Erwerbsoptionen",
+      "es": "5. Opciones de licencia y adquisición"
+    },
+    {
+      "en": "EVALUATION &amp; RESEARCH",
+      "ja": "評価 &amp; 研究",
+      "zh-CN": "评估与研究",
+      "ko": "평가 &amp; 연구",
+      "fr": "ÉVALUATION &amp; RECHERCHE",
+      "de": "EVALUIERUNG &amp; FORSCHUNG",
+      "es": "EVALUACIÓN E INVESTIGACIÓN"
+    },
+    {
+      "en": "Free for personal study, academic research, and noncommercial testing directly from the public GitHub repository. Commercial studio and production pipeline use is excluded.",
+      "ja": "個人学習、学術研究、非商用のテストには、公開GitHubリポジトリから無料で利用できます。商用スタジオや制作パイプラインでの使用は対象外です。",
+      "zh-CN": "可直接从公开的 GitHub 仓库免费用于个人学习、学术研究和非商业测试。不包括商业工作室和制作管线用途。",
+      "ko": "개인 학습, 학술 연구, 비상업적 테스트 목적으로는 공개 GitHub 저장소에서 무료로 사용할 수 있습니다. 상업 스튜디오 및 제작 파이프라인에서의 사용은 제외됩니다.",
+      "fr": "Gratuit pour l'étude personnelle, la recherche universitaire et les tests non commerciaux, directement depuis le dépôt GitHub public. L'usage commercial en studio et en pipeline de production est exclu.",
+      "de": "Kostenlos für privates Lernen, akademische Forschung und nichtkommerzielle Tests direkt aus dem öffentlichen GitHub-Repository. Die Nutzung in kommerziellen Studios und Produktionspipelines ist ausgeschlossen.",
+      "es": "Gratis para estudio personal, investigación académica y pruebas no comerciales, directamente desde el repositorio público de GitHub. Queda excluido el uso en estudios comerciales y pipelines de producción."
+    },
+    {
+      "en": "View LICENSE ↗",
+      "ja": "ライセンス全文を見る ↗",
+      "zh-CN": "查看许可证 ↗",
+      "ko": "라이선스 보기 ↗",
+      "fr": "Voir la LICENCE ↗",
+      "de": "LIZENZ ansehen ↗",
+      "es": "Ver la LICENCIA ↗"
+    },
+    {
+      "en": "COMMERCIAL &amp; STRATEGIC",
+      "ja": "商用 &amp; 戦略的提携",
+      "zh-CN": "商业与战略合作",
+      "ko": "상업 &amp; 전략적 제휴",
+      "fr": "COMMERCIAL &amp; STRATÉGIQUE",
+      "de": "KOMMERZIELL &amp; STRATEGISCH",
+      "es": "COMERCIAL Y ESTRATÉGICO"
+    },
+    {
+      "en": "Studio License, Pilot, or IP Buyout",
+      "ja": "スタジオライセンス、パイロット、知的財産の買い取り",
+      "zh-CN": "工作室授权、试点或知识产权买断",
+      "ko": "스튜디오 라이선스, 파일럿 또는 IP 인수",
+      "fr": "Licence studio, projet pilote ou rachat de PI",
+      "de": "Studiolizenz, Pilotprojekt oder IP-Erwerb",
+      "es": "Licencia de estudio, proyecto piloto o compra de PI"
+    },
+    {
+      "en": "Available for enterprise studio site licenses, paid production pilots, or an outright IP asset purchase (with a standard internal-use grant-back to Shashin Studio LLC).",
+      "ja": "企業スタジオ向けサイトライセンス、有償の制作パイロット、知的財産の完全な資産買い取り（Shashin Studio LLCへの標準的な社内利用グラントバック付き）に対応します。",
+      "zh-CN": "提供企业工作室站点授权、付费制作试点，或知识产权资产整体收购（附带授予 Shashin Studio LLC 的标准内部使用回授许可）。",
+      "ko": "기업 스튜디오 사이트 라이선스, 유료 제작 파일럿 또는 IP 자산 완전 매입(Shashin Studio LLC에 대한 표준 내부 사용 그랜트백 포함)이 가능합니다.",
+      "fr": "Disponible sous forme de licence de site entreprise pour studios, de projet pilote de production rémunéré ou de cession complète des actifs de PI (avec rétrocession standard d'un droit d'usage interne à Shashin Studio LLC).",
+      "de": "Verfügbar als Standortlizenz für Enterprise-Studios, als bezahltes Produktions-Pilotprojekt oder als vollständiger Kauf der IP-Rechte (mit üblicher Rücklizenz an Shashin Studio LLC zur internen Nutzung).",
+      "es": "Disponible como licencia de sitio empresarial para estudios, proyecto piloto de producción remunerado o compra total de los activos de PI (con una licencia de retorno estándar para uso interno de Shashin Studio LLC)."
+    },
+    {
+      "en": "Inquire via Email →",
+      "ja": "メールで問い合わせる →",
+      "zh-CN": "通过邮件咨询 →",
+      "ko": "이메일로 문의하기 →",
+      "fr": "Nous écrire par e-mail →",
+      "de": "Per E-Mail anfragen →",
+      "es": "Consultar por correo electrónico →"
+    },
+    {
+      "en": "← Back to Shashin Studio",
+      "ja": "← Shashin Studioに戻る",
+      "zh-CN": "← 返回 Shashin Studio",
+      "ko": "← Shashin Studio로 돌아가기",
+      "fr": "← Retour à Shashin Studio",
+      "de": "← Zurück zu Shashin Studio",
+      "es": "← Volver a Shashin Studio"
+    },
+    {
+      "en": "TouchDesigner Rust Automation Bridge — Zero-RCE Real-Time MCP | Shashin Studio LLC",
+      "ja": "TouchDesigner Rustオートメーションブリッジ — ゼロRCEのリアルタイムMCP | Shashin Studio LLC",
+      "zh-CN": "TouchDesigner Rust 自动化桥接 — 零 RCE 实时 MCP | Shashin Studio LLC",
+      "ko": "TouchDesigner Rust 자동화 브리지 — 제로 RCE 실시간 MCP | Shashin Studio LLC",
+      "fr": "Pont d'automatisation Rust pour TouchDesigner — MCP temps réel zéro RCE | Shashin Studio LLC",
+      "de": "Rust-Automatisierungs-Bridge für TouchDesigner — Zero-RCE-Echtzeit-MCP | Shashin Studio LLC",
+      "es": "Puente de automatización en Rust para TouchDesigner — MCP en tiempo real sin RCE | Shashin Studio LLC"
+    },
+    {
+      "en": "Technical and licensing brief for touchdesigner-bridge-mcp: deterministic, schema-validated Rust MCP gateway for TouchDesigner real-time installations and projection mapping. 544 typed tools (509 TouchDesigner operators + 66 projection-mapping recipes)",
+      "ja": "touchdesigner-bridge-mcpの技術・ライセンス概要: TouchDesignerのリアルタイムインスタレーションとプロジェクションマッピングに向けた、決定論的でスキーマ検証済みのRust製MCPゲートウェイ。544の型付きツール（TouchDesignerオペレーター509 + プロジェクションマッピングレシピ66）",
+      "zh-CN": "touchdesigner-bridge-mcp 技术与授权简介：面向 TouchDesigner 实时装置和投影映射的确定性、经过模式校验的 Rust MCP 网关。544 个类型化工具（509 个 TouchDesigner 操作符 + 66 个投影映射配方）",
+      "ko": "touchdesigner-bridge-mcp 기술 및 라이선스 개요: TouchDesigner 실시간 설치 작품과 프로젝션 매핑을 위한 결정론적 스키마 검증 Rust MCP 게이트웨이. 타입 지정 도구 544개(TouchDesigner 오퍼레이터 509개 + 프로젝션 매핑 레시피 66개)",
+      "fr": "Fiche technique et licence de touchdesigner-bridge-mcp : passerelle MCP en Rust, déterministe et validée par schéma, pour les installations temps réel et le projection mapping sous TouchDesigner. 544 outils typés (509 opérateurs TouchDesigner + 66 recettes de projection mapping)",
+      "de": "Technik- und Lizenzübersicht zu touchdesigner-bridge-mcp: deterministisches, schema-validiertes MCP-Gateway in Rust für Echtzeit-Installationen und Projection Mapping mit TouchDesigner. 544 typisierte Tools (509 TouchDesigner-Operatoren + 66 Projection-Mapping-Rezepte)",
+      "es": "Ficha técnica y de licencias de touchdesigner-bridge-mcp: pasarela MCP en Rust, determinista y validada por esquema, para instalaciones en tiempo real y projection mapping con TouchDesigner. 544 herramientas tipadas (509 operadores de TouchDesigner + 66 recetas de projection mapping)"
+    },
+    {
+      "en": "Technical and licensing brief for touchdesigner-bridge-mcp: deterministic, schema-validated Rust MCP gateway for TouchDesigner real-time installations and projection mapping. 544 typed tools (509 TouchDesigner operators + 35 utility tools) and 66 projection-mapping recipes",
+      "ja": "touchdesigner-bridge-mcpの技術・ライセンス概要: TouchDesignerのリアルタイムインスタレーションとプロジェクションマッピングに向けた、決定論的でスキーマ検証済みのRust製MCPゲートウェイ。544の型付きツール（TouchDesignerオペレーター509 + ユーティリティツール35）と66のプロジェクションマッピングレシピ",
+      "zh-CN": "touchdesigner-bridge-mcp 技术与授权简介：面向 TouchDesigner 实时装置和投影映射的确定性、经过模式校验的 Rust MCP 网关。544 个类型化工具（509 个 TouchDesigner 操作符 + 35 个实用工具）以及 66 个投影映射配方",
+      "ko": "touchdesigner-bridge-mcp 기술 및 라이선스 개요: TouchDesigner 실시간 설치 작품과 프로젝션 매핑을 위한 결정론적 스키마 검증 Rust MCP 게이트웨이. 타입 지정 도구 544개(TouchDesigner 오퍼레이터 509개 + 유틸리티 도구 35개) 및 프로젝션 매핑 레시피 66개",
+      "fr": "Fiche technique et licence de touchdesigner-bridge-mcp : passerelle MCP en Rust, déterministe et validée par schéma, pour les installations temps réel et le projection mapping sous TouchDesigner. 544 outils typés (509 opérateurs TouchDesigner + 35 outils utilitaires) et 66 recettes de projection mapping",
+      "de": "Technik- und Lizenzübersicht zu touchdesigner-bridge-mcp: deterministisches, schema-validiertes MCP-Gateway in Rust für Echtzeit-Installationen und Projection Mapping mit TouchDesigner. 544 typisierte Tools (509 TouchDesigner-Operatoren + 35 Utility-Tools) und 66 Projection-Mapping-Rezepte",
+      "es": "Ficha técnica y de licencias de touchdesigner-bridge-mcp: pasarela MCP en Rust, determinista y validada por esquema, para instalaciones en tiempo real y projection mapping con TouchDesigner. 544 herramientas tipadas (509 operadores de TouchDesigner + 35 herramientas utilitarias) y 66 recetas de projection mapping"
+    },
+    {
+      "en": "Technical &amp; Licensing Brief",
+      "ja": "技術・ライセンス概要",
+      "zh-CN": "技术与授权简介",
+      "ko": "기술 및 라이선스 개요",
+      "fr": "Fiche technique &amp; licence",
+      "de": "Technik- &amp; Lizenzübersicht",
+      "es": "Ficha técnica y de licencias"
+    },
+    {
+      "en": "TouchDesigner Rust Automation Bridge (<code>touchdesigner-bridge-mcp</code>)",
+      "ja": "TouchDesigner Rustオートメーションブリッジ（<code>touchdesigner-bridge-mcp</code>）",
+      "zh-CN": "TouchDesigner Rust 自动化桥接（<code>touchdesigner-bridge-mcp</code>）",
+      "ko": "TouchDesigner Rust 자동화 브리지(<code>touchdesigner-bridge-mcp</code>)",
+      "fr": "Pont d'automatisation Rust pour TouchDesigner (<code>touchdesigner-bridge-mcp</code>)",
+      "de": "Rust-Automatisierungs-Bridge für TouchDesigner (<code>touchdesigner-bridge-mcp</code>)",
+      "es": "Puente de automatización en Rust para TouchDesigner (<code>touchdesigner-bridge-mcp</code>)"
+    },
+    {
+      "en": "A sole-authored, memory-safe Rust MCP gateway exposing 544 strictly typed, schema-validated tools (509 TouchDesigner operators across TOP, CHOP, SOP, COMP, MAT, DAT, and POP + 35 utility tools) and 66 projection-mapping workflow recipes—built with zero arbitrary script execution.",
+      "ja": "単独の作者が開発した、メモリ安全なRust製MCPゲートウェイ。厳密に型付けされ、スキーマ検証済みの544のツール（TOP、CHOP、SOP、COMP、MAT、DAT、POPにわたる509のTouchDesignerオペレーター + 35のユーティリティツール）と、66のプロジェクションマッピング用ワークフローレシピを公開します。任意のスクリプト実行は一切ありません。",
+      "zh-CN": "由单一作者独立开发、内存安全的 Rust MCP 网关，提供 544 个严格类型化、经过模式校验的工具（涵盖 TOP、CHOP、SOP、COMP、MAT、DAT 和 POP 的 509 个 TouchDesigner 操作符 + 35 个实用工具）以及 66 个投影映射工作流配方，完全不执行任意脚本。",
+      "ko": "단독 제작자가 개발한 메모리 안전 Rust MCP 게이트웨이입니다. 엄격하게 타입이 지정되고 스키마로 검증된 도구 544개(TOP, CHOP, SOP, COMP, MAT, DAT, POP에 걸친 TouchDesigner 오퍼레이터 509개 + 유틸리티 도구 35개)와 프로젝션 매핑 워크플로 레시피 66개를 제공하며, 임의 스크립트 실행은 전혀 없습니다.",
+      "fr": "Une passerelle MCP en Rust, sûre en mémoire et écrite par un auteur unique, offrant 544 outils strictement typés et validés par schéma (509 opérateurs TouchDesigner répartis entre TOP, CHOP, SOP, COMP, MAT, DAT et POP + 35 outils utilitaires) et 66 recettes de workflow de projection mapping, sans aucune exécution de script arbitraire.",
+      "de": "Ein speichersicheres MCP-Gateway in Rust aus der Hand eines einzigen Autors, mit 544 strikt typisierten, schema-validierten Tools (509 TouchDesigner-Operatoren aus TOP, CHOP, SOP, COMP, MAT, DAT und POP + 35 Hilfstools) und 66 Workflow-Rezepten für Projection Mapping, ganz ohne Ausführung beliebiger Skripte.",
+      "es": "Una pasarela MCP en Rust, segura en memoria y escrita por un único autor, que ofrece 544 herramientas estrictamente tipadas y validadas por esquema (509 operadores de TouchDesigner entre TOP, CHOP, SOP, COMP, MAT, DAT y POP + 35 herramientas auxiliares) y 66 recetas de flujo de trabajo para projection mapping, sin ninguna ejecución de scripts arbitrarios."
+    },
+    {
+      "en": "544 Typed Tools",
+      "ja": "544の型付きツール",
+      "zh-CN": "544 个类型化工具",
+      "ko": "타입 지정 도구 544개",
+      "fr": "544 outils typés",
+      "de": "544 typisierte Tools",
+      "es": "544 herramientas tipadas"
+    },
+    {
+      "en": "Zero-RCE / Typed",
+      "ja": "ゼロRCE / 型付き",
+      "zh-CN": "零 RCE / 类型化",
+      "ko": "제로 RCE / 타입 지정",
+      "fr": "Zéro RCE / typé",
+      "de": "Zero-RCE / typisiert",
+      "es": "Sin RCE / tipado"
+    },
+    {
+      "en": "Workflow Library",
+      "ja": "ワークフローライブラリ",
+      "zh-CN": "工作流库",
+      "ko": "워크플로 라이브러리",
+      "fr": "Bibliothèque de workflows",
+      "de": "Workflow-Bibliothek",
+      "es": "Biblioteca de flujos de trabajo"
+    },
+    {
+      "en": "66 Mapping Recipes",
+      "ja": "66のマッピングレシピ",
+      "zh-CN": "66 个映射配方",
+      "ko": "매핑 레시피 66개",
+      "fr": "66 recettes de mapping",
+      "de": "66 Mapping-Rezepte",
+      "es": "66 recetas de mapping"
+    },
+    {
+      "en": "<strong><code>touchdesigner-bridge-mcp</code> connects AI assistants directly to live TouchDesigner operator networks through strictly typed tool calls</strong>, enabling rapid show-control setup, TOP/CHOP/SOP/DAT graph wiring, and real-time parameter iteration without risking live show stability.",
+      "ja": "<strong><code>touchdesigner-bridge-mcp</code>は、厳密に型付けされたツール呼び出しを通じて、AIアシスタントを稼働中のTouchDesignerオペレーターネットワークに直接つなぎます</strong>。ライブショーの安定性を損なうことなく、ショーコントロールの迅速なセットアップ、TOP/CHOP/SOP/DATグラフの配線、リアルタイムのパラメータ調整が可能です。",
+      "zh-CN": "<strong><code>touchdesigner-bridge-mcp</code> 通过严格类型化的工具调用，将 AI 助手直接连接到运行中的 TouchDesigner 操作符网络</strong>，可快速搭建演出控制、连接 TOP/CHOP/SOP/DAT 节点图并实时迭代参数，而不影响现场演出的稳定性。",
+      "ko": "<strong><code>touchdesigner-bridge-mcp</code>는 엄격하게 타입이 지정된 도구 호출을 통해 AI 어시스턴트를 실행 중인 TouchDesigner 오퍼레이터 네트워크에 직접 연결합니다</strong>. 라이브 공연의 안정성을 해치지 않으면서 쇼 컨트롤을 빠르게 설정하고, TOP/CHOP/SOP/DAT 그래프를 연결하고, 파라미터를 실시간으로 조정할 수 있습니다.",
+      "fr": "<strong><code>touchdesigner-bridge-mcp</code> relie directement les assistants IA aux réseaux d'opérateurs TouchDesigner en direct par des appels d'outils strictement typés</strong>, pour configurer rapidement la régie, câbler des graphes TOP/CHOP/SOP/DAT et ajuster les paramètres en temps réel sans compromettre la stabilité du spectacle.",
+      "de": "<strong><code>touchdesigner-bridge-mcp</code> verbindet KI-Assistenten über strikt typisierte Tool-Aufrufe direkt mit laufenden TouchDesigner-Operatornetzwerken</strong>. So lassen sich Show-Control-Setups schnell einrichten, TOP/CHOP/SOP/DAT-Graphen verkabeln und Parameter in Echtzeit anpassen, ohne die Stabilität der Live-Show zu gefährden.",
+      "es": "<strong><code>touchdesigner-bridge-mcp</code> conecta a los asistentes de IA directamente con redes de operadores de TouchDesigner en vivo mediante llamadas a herramientas estrictamente tipadas</strong>, lo que permite configurar con rapidez el control del espectáculo, conectar grafos TOP/CHOP/SOP/DAT y ajustar parámetros en tiempo real sin poner en riesgo la estabilidad del directo."
+    },
+    {
+      "en": "<strong>Deterministic Operator Graph Control:</strong> 509 dedicated operator tools across TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51), and POP (96) plus 35 utility tools—lowering every call through validated schemas rather than brittle LLM-generated Python snippets.",
+      "ja": "<strong>決定論的なオペレーターグラフ制御:</strong> TOP (106)、CHOP (137)、SOP (79)、COMP (30)、MAT (10)、DAT (51)、POP (96)にわたる509の専用オペレーターツールと、35のユーティリティツール。すべての呼び出しは、LLMが生成する壊れやすいPythonスニペットではなく、検証済みスキーマを通して処理されます。",
+      "zh-CN": "<strong>确定性的操作符图控制：</strong>509 个专用操作符工具，涵盖 TOP (106)、CHOP (137)、SOP (79)、COMP (30)、MAT (10)、DAT (51) 和 POP (96)，外加 35 个实用工具。每次调用都经由校验过的模式处理，而不是依赖 LLM 生成的脆弱 Python 片段。",
+      "ko": "<strong>결정론적 오퍼레이터 그래프 제어:</strong> TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51), POP (96)에 걸친 전용 오퍼레이터 도구 509개와 유틸리티 도구 35개. 모든 호출은 LLM이 생성한 깨지기 쉬운 Python 스니펫이 아니라 검증된 스키마를 거쳐 처리됩니다.",
+      "fr": "<strong>Contrôle déterministe du graphe d'opérateurs :</strong> 509 outils d'opérateurs dédiés répartis entre TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51) et POP (96), plus 35 outils utilitaires. Chaque appel passe par des schémas validés plutôt que par des extraits Python fragiles générés par un LLM.",
+      "de": "<strong>Deterministische Steuerung des Operatorgraphen:</strong> 509 dedizierte Operator-Tools für TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51) und POP (96) plus 35 Hilfstools. Jeder Aufruf läuft über validierte Schemata statt über fehleranfällige, von LLMs erzeugte Python-Schnipsel.",
+      "es": "<strong>Control determinista del grafo de operadores:</strong> 509 herramientas de operador dedicadas entre TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51) y POP (96), más 35 herramientas auxiliares. Cada llamada pasa por esquemas validados en lugar de fragmentos frágiles de Python generados por un LLM."
+    },
+    {
+      "en": "<strong>Built for Live-Event &amp; Projection Environments:</strong> Designed specifically for experiential studios, architectural projection mapping, and multi-server show control where predictable execution and zero cloud latency are mandatory.",
+      "ja": "<strong>ライブイベントと投影の現場向けに設計:</strong> 予測どおりの実行とクラウド遅延ゼロが必須となる、体験型スタジオ、建築プロジェクションマッピング、複数サーバーのショーコントロールに特化しています。",
+      "zh-CN": "<strong>为现场活动与投影环境打造：</strong>专为沉浸式体验工作室、建筑投影映射和多服务器演出控制设计，这些场景要求执行可预测、云端延迟为零。",
+      "ko": "<strong>라이브 이벤트 및 프로젝션 환경에 맞춘 설계:</strong> 예측 가능한 실행과 클라우드 지연 제로가 필수인 체험형 스튜디오, 건축 프로젝션 매핑, 멀티 서버 쇼 컨트롤을 위해 설계했습니다.",
+      "fr": "<strong>Conçu pour l'événementiel et la projection :</strong> pensé pour les studios d'expériences immersives, le projection mapping architectural et la régie multi-serveurs, là où une exécution prévisible et l'absence de latence cloud sont impératives.",
+      "de": "<strong>Für Live-Events &amp; Projektion gebaut:</strong> Speziell entwickelt für Studios mit Erlebnisinstallationen, architektonisches Projection Mapping und Show Control über mehrere Server, wo vorhersehbare Ausführung und null Cloud-Latenz Pflicht sind.",
+      "es": "<strong>Creado para eventos en vivo y proyección:</strong> diseñado específicamente para estudios de experiencias inmersivas, projection mapping arquitectónico y control de espectáculos con varios servidores, donde la ejecución predecible y la latencia de nube cero son obligatorias."
+    },
+    {
+      "en": "<strong>Cross-DCC Companion to <code>houdini-bridge-mcp</code>:</strong> Shares the same Rust security philosophy and typed boundary design as Shashin Studio's Houdini 21 bridge for studios running hybrid offline-3D + real-time pipelines.",
+      "ja": "<strong><code>houdini-bridge-mcp</code>と対になるDCC横断ツール:</strong> オフライン3Dとリアルタイムを組み合わせたパイプラインを運用するスタジオのために、Shashin StudioのHoudini 21ブリッジと同じRustのセキュリティ思想と型付き境界の設計を共有しています。",
+      "zh-CN": "<strong><code>houdini-bridge-mcp</code> 的跨 DCC 搭档：</strong>与 Shashin Studio 的 Houdini 21 桥接采用相同的 Rust 安全理念和类型化边界设计，适合同时运行离线 3D 与实时混合管线的工作室。",
+      "ko": "<strong><code>houdini-bridge-mcp</code>와 짝을 이루는 크로스 DCC 도구:</strong> 오프라인 3D와 실시간을 결합한 하이브리드 파이프라인을 운영하는 스튜디오를 위해, Shashin Studio의 Houdini 21 브리지와 동일한 Rust 보안 철학과 타입 경계 설계를 공유합니다.",
+      "fr": "<strong>Complément multi-DCC de <code>houdini-bridge-mcp</code> :</strong> partage la philosophie de sécurité Rust et la conception à frontières typées du pont Houdini 21 de Shashin Studio, pour les studios aux pipelines hybrides 3D offline + temps réel.",
+      "de": "<strong>DCC-übergreifendes Gegenstück zu <code>houdini-bridge-mcp</code>:</strong> Teilt die Rust-Sicherheitsphilosophie und das Design typisierter Grenzen mit der Houdini-21-Bridge von Shashin Studio, für Studios mit hybriden Pipelines aus Offline-3D + Echtzeit.",
+      "es": "<strong>Complemento multi-DCC de <code>houdini-bridge-mcp</code>:</strong> comparte la filosofía de seguridad en Rust y el diseño de fronteras tipadas del puente para Houdini 21 de Shashin Studio, para estudios con pipelines híbridos de 3D offline + tiempo real."
+    },
+    {
+      "en": "Live production machines and show-control networks cannot safely run AI bridges that pass arbitrary Python strings into TouchDesigner's interpreter. <strong><code>touchdesigner-bridge-mcp</code> enforces a strict data-only boundary.</strong>",
+      "ja": "本番稼働中のマシンやショーコントロールネットワークでは、任意のPython文字列をTouchDesignerのインタープリターに渡すAIブリッジを安全に動かすことはできません。<strong><code>touchdesigner-bridge-mcp</code>は、厳格なデータ専用の境界を強制します。</strong>",
+      "zh-CN": "现场制作机器和演出控制网络无法安全运行那些把任意 Python 字符串传入 TouchDesigner 解释器的 AI 桥接。<strong><code>touchdesigner-bridge-mcp</code> 强制执行严格的仅数据边界。</strong>",
+      "ko": "라이브 제작 장비와 쇼 컨트롤 네트워크에서는 임의의 Python 문자열을 TouchDesigner 인터프리터로 넘기는 AI 브리지를 안전하게 실행할 수 없습니다. <strong><code>touchdesigner-bridge-mcp</code>는 엄격한 데이터 전용 경계를 강제합니다.</strong>",
+      "fr": "Les machines de production en direct et les réseaux de régie ne peuvent pas exécuter sans risque des ponts IA qui transmettent des chaînes Python arbitraires à l'interpréteur de TouchDesigner. <strong><code>touchdesigner-bridge-mcp</code> impose une frontière stricte limitée aux données.</strong>",
+      "de": "Rechner im Live-Betrieb und Show-Control-Netzwerke können KI-Bridges, die beliebige Python-Strings an den Interpreter von TouchDesigner übergeben, nicht sicher betreiben. <strong><code>touchdesigner-bridge-mcp</code> erzwingt eine strikte Grenze, die nur Daten durchlässt.</strong>",
+      "es": "Las máquinas de producción en vivo y las redes de control de espectáculos no pueden ejecutar de forma segura puentes de IA que pasan cadenas arbitrarias de Python al intérprete de TouchDesigner. <strong><code>touchdesigner-bridge-mcp</code> impone una frontera estricta de solo datos.</strong>"
+    },
+    {
+      "en": "Architecture &amp; Safety Control",
+      "ja": "アーキテクチャと安全対策",
+      "zh-CN": "架构与安全控制",
+      "ko": "아키텍처 및 안전 제어",
+      "fr": "Architecture &amp; contrôle de sécurité",
+      "de": "Architektur &amp; Sicherheitsmaßnahme",
+      "es": "Arquitectura y control de seguridad"
+    },
+    {
+      "en": "Typical Python / Node TD Wrappers",
+      "ja": "一般的なPython / Node製TDラッパー",
+      "zh-CN": "常见的 Python / Node TD 封装",
+      "ko": "일반적인 Python / Node TD 래퍼",
+      "fr": "Wrappers TD Python / Node courants",
+      "de": "Typische TD-Wrapper in Python / Node",
+      "es": "Wrappers típicos de TD en Python / Node"
+    },
+    {
+      "en": "<strong>Command Boundary</strong>",
+      "ja": "<strong>コマンドの境界</strong>",
+      "zh-CN": "<strong>命令边界</strong>",
+      "ko": "<strong>명령 경계</strong>",
+      "fr": "<strong>Frontière des commandes</strong>",
+      "de": "<strong>Befehlsgrenze</strong>",
+      "es": "<strong>Frontera de comandos</strong>"
+    },
+    {
+      "en": "<strong>Zero RCE by construction.</strong> 544 strictly typed Rust schemas; zero arbitrary Python <code>exec()</code> or OS command spawning.",
+      "ja": "<strong>構造的にゼロRCE。</strong>厳密に型付けされた544のRustスキーマ。任意のPython <code>exec()</code>もOSコマンドの起動も一切ありません。",
+      "zh-CN": "<strong>从构造上实现零 RCE。</strong>544 个严格类型化的 Rust 模式；完全没有任意 Python <code>exec()</code>，也不会启动操作系统命令。",
+      "ko": "<strong>구조적으로 제로 RCE.</strong> 엄격하게 타입이 지정된 Rust 스키마 544개. 임의 Python <code>exec()</code>나 OS 명령 실행이 전혀 없습니다.",
+      "fr": "<strong>Zéro RCE par construction.</strong> 544 schémas Rust strictement typés ; aucun <code>exec()</code> Python arbitraire ni lancement de commandes système.",
+      "de": "<strong>Konstruktionsbedingt Zero-RCE.</strong> 544 strikt typisierte Rust-Schemata; kein beliebiges Python-<code>exec()</code> und kein Starten von OS-Befehlen.",
+      "es": "<strong>Sin RCE por construcción.</strong> 544 esquemas Rust estrictamente tipados; sin <code>exec()</code> de Python arbitrario ni lanzamiento de comandos del sistema operativo."
+    },
+    {
+      "en": "Exposes raw <code>execute_python</code> strings directly to TD's interpreter with full OS user privileges.",
+      "ja": "生の<code>execute_python</code>文字列を、OSユーザーの全権限でTDのインタープリターに直接渡します。",
+      "zh-CN": "将原始 <code>execute_python</code> 字符串以操作系统用户的全部权限直接传给 TD 的解释器。",
+      "ko": "원시 <code>execute_python</code> 문자열을 OS 사용자의 전체 권한으로 TD 인터프리터에 직접 전달합니다.",
+      "fr": "Transmet des chaînes <code>execute_python</code> brutes directement à l'interpréteur de TD, avec tous les droits de l'utilisateur système.",
+      "de": "Reicht rohe <code>execute_python</code>-Strings mit vollen OS-Benutzerrechten direkt an den Interpreter von TD weiter.",
+      "es": "Pasa cadenas <code>execute_python</code> en bruto directamente al intérprete de TD con todos los permisos del usuario del sistema operativo."
+    },
+    {
+      "en": "<strong>Operator Coverage</strong>",
+      "ja": "<strong>オペレーターの網羅性</strong>",
+      "zh-CN": "<strong>操作符覆盖范围</strong>",
+      "ko": "<strong>오퍼레이터 지원 범위</strong>",
+      "fr": "<strong>Couverture des opérateurs</strong>",
+      "de": "<strong>Operatorabdeckung</strong>",
+      "es": "<strong>Cobertura de operadores</strong>"
+    },
+    {
+      "en": "<strong>509 dedicated operator tools</strong> across TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51), and POP (96) + 35 utilities.",
+      "ja": "<strong>509の専用オペレーターツール</strong>: TOP (106)、CHOP (137)、SOP (79)、COMP (30)、MAT (10)、DAT (51)、POP (96) + 35のユーティリティ。",
+      "zh-CN": "<strong>509 个专用操作符工具</strong>，涵盖 TOP (106)、CHOP (137)、SOP (79)、COMP (30)、MAT (10)、DAT (51) 和 POP (96) + 35 个实用工具。",
+      "ko": "<strong>전용 오퍼레이터 도구 509개</strong>: TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51), POP (96) + 유틸리티 35개.",
+      "fr": "<strong>509 outils d'opérateurs dédiés</strong> répartis entre TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51) et POP (96) + 35 utilitaires.",
+      "de": "<strong>509 dedizierte Operator-Tools</strong> für TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51) und POP (96) + 35 Hilfstools.",
+      "es": "<strong>509 herramientas de operador dedicadas</strong> entre TOP (106), CHOP (137), SOP (79), COMP (30), MAT (10), DAT (51) y POP (96) + 35 auxiliares."
+    },
+    {
+      "en": "10–30 generic CRUD wrappers; forces raw Python scripting for most operator families.",
+      "ja": "10〜30の汎用CRUDラッパー。ほとんどのオペレーターファミリーで生のPythonスクリプトが必要になります。",
+      "zh-CN": "10–30 个通用 CRUD 封装；大多数操作符家族只能靠编写原始 Python 脚本。",
+      "ko": "범용 CRUD 래퍼 10–30개. 대부분의 오퍼레이터 계열에서 원시 Python 스크립트를 작성해야 합니다.",
+      "fr": "10 à 30 wrappers CRUD génériques ; impose du Python brut pour la plupart des familles d'opérateurs.",
+      "de": "10–30 generische CRUD-Wrapper; für die meisten Operatorfamilien ist rohes Python-Scripting nötig.",
+      "es": "Entre 10 y 30 wrappers CRUD genéricos; obliga a programar en Python directo para la mayoría de las familias de operadores."
+    },
+    {
+      "en": "<strong>Projection-Mapping Library</strong>",
+      "ja": "<strong>プロジェクションマッピングライブラリ</strong>",
+      "zh-CN": "<strong>投影映射库</strong>",
+      "ko": "<strong>프로젝션 매핑 라이브러리</strong>",
+      "fr": "<strong>Bibliothèque de projection mapping</strong>",
+      "de": "<strong>Projection-Mapping-Bibliothek</strong>",
+      "es": "<strong>Biblioteca de projection mapping</strong>"
+    },
+    {
+      "en": "<strong>66 built-in projection-mapping workflow recipes</strong> for multi-projector warping, edge blending, and show setups.",
+      "ja": "<strong>66のプロジェクションマッピング用ワークフローレシピを内蔵</strong>。複数プロジェクターのワーピング、エッジブレンディング、ショーのセットアップに対応します。",
+      "zh-CN": "<strong>66 个内置投影映射工作流配方</strong>，用于多投影仪变形校正、边缘融合和演出搭建。",
+      "ko": "<strong>내장 프로젝션 매핑 워크플로 레시피 66개</strong>: 멀티 프로젝터 워핑, 에지 블렌딩, 쇼 설정을 지원합니다.",
+      "fr": "<strong>66 recettes de workflow de projection mapping intégrées</strong> pour la déformation multi-projecteurs, le fondu de bords (edge blending) et la mise en place de spectacles.",
+      "de": "<strong>66 integrierte Workflow-Rezepte für Projection Mapping</strong>: Warping mit mehreren Projektoren, Edge Blending und Show-Setups.",
+      "es": "<strong>66 recetas integradas de flujo de trabajo para projection mapping</strong>: deformación con varios proyectores, fusión de bordes (edge blending) y montaje de espectáculos."
+    },
+    {
+      "en": "Zero domain-specific projection recipes; LLMs must guess operator chains from scratch.",
+      "ja": "投影に特化したレシピは皆無。LLMはオペレーターの連なりを一から推測するしかありません。",
+      "zh-CN": "没有任何投影领域的专用配方；LLM 只能从零猜测操作符链。",
+      "ko": "프로젝션 전용 레시피가 전혀 없어 LLM이 오퍼레이터 체인을 처음부터 추측해야 합니다.",
+      "fr": "Aucune recette propre à la projection ; les LLM doivent deviner les chaînes d'opérateurs de zéro.",
+      "de": "Keinerlei projektionsspezifische Rezepte; LLMs müssen Operatorketten von Grund auf erraten.",
+      "es": "Ninguna receta específica de proyección; los LLM deben adivinar las cadenas de operadores desde cero."
+    },
+    {
+      "en": "<strong>Live Show &amp; Output Safety</strong>",
+      "ja": "<strong>ライブショーと出力の安全性</strong>",
+      "zh-CN": "<strong>现场演出与输出安全</strong>",
+      "ko": "<strong>라이브 쇼 및 출력 안전성</strong>",
+      "fr": "<strong>Sécurité du direct et des sorties</strong>",
+      "de": "<strong>Sicherheit von Live-Show &amp; Ausgabe</strong>",
+      "es": "<strong>Seguridad del directo y de las salidas</strong>"
+    },
+    {
+      "en": "<strong>Wire-only output gates</strong> keep movie/HAP recording, NDI, Spout, and Art-Net/DMX send switches off until operator-triggered.",
+      "ja": "<strong>ワイヤー接続のみの出力ゲート</strong>が、操作者が起動するまで、ムービー/HAP録画、NDI、Spout、Art-Net/DMXの送信スイッチをオフに保ちます。",
+      "zh-CN": "<strong>“仅连线”输出闸门</strong>让影片/HAP 录制、NDI、Spout 和 Art-Net/DMX 发送开关保持关闭，直到操作人员触发。",
+      "ko": "<strong>연결 전용 출력 게이트</strong>가 운영자가 직접 작동시킬 때까지 무비/HAP 녹화, NDI, Spout, Art-Net/DMX 전송 스위치를 꺼진 상태로 유지합니다.",
+      "fr": "<strong>Verrous de sortie « câblage seul »</strong> : l'enregistrement vidéo/HAP et les envois NDI, Spout et Art-Net/DMX restent désactivés jusqu'au déclenchement par l'opérateur.",
+      "de": "<strong>Ausgabesperren nach dem Prinzip „nur verkabeln“</strong> halten Movie-/HAP-Aufzeichnung sowie die Sendeschalter für NDI, Spout und Art-Net/DMX ausgeschaltet, bis der Bediener sie auslöst.",
+      "es": "<strong>Bloqueos de salida de «solo conexión»</strong>, que mantienen apagados la grabación de vídeo/HAP y los envíos NDI, Spout y Art-Net/DMX hasta que el operador los activa."
+    },
+    {
+      "en": "Unthrottled live output triggers capable of disrupting active shows or filling show-server storage.",
+      "ja": "制限のないライブ出力トリガーが、進行中のショーを妨げたり、ショーサーバーのストレージを埋め尽くしたりするおそれがあります。",
+      "zh-CN": "不受限制的实时输出触发，可能干扰正在进行的演出或占满演出服务器的存储空间。",
+      "ko": "제한 없는 라이브 출력 트리거로 진행 중인 공연이 중단되거나 쇼 서버의 저장 공간이 가득 찰 수 있습니다.",
+      "fr": "Déclenchements de sorties en direct sans limite, susceptibles de perturber un spectacle en cours ou de saturer le stockage des serveurs.",
+      "de": "Ungebremste Auslöser für Live-Ausgaben, die laufende Shows stören oder den Speicher der Show-Server füllen können.",
+      "es": "Disparos de salida en vivo sin límites, capaces de interrumpir espectáculos en curso o llenar el almacenamiento de los servidores."
+    },
+    {
+      "en": "<strong>GLSL &amp; Expression Controls</strong>",
+      "ja": "<strong>GLSLとエクスプレッションの制御</strong>",
+      "zh-CN": "<strong>GLSL 与表达式控制</strong>",
+      "ko": "<strong>GLSL 및 표현식 제어</strong>",
+      "fr": "<strong>Contrôle du GLSL et des expressions</strong>",
+      "de": "<strong>Kontrolle über GLSL &amp; Ausdrücke</strong>",
+      "es": "<strong>Control de GLSL y expresiones</strong>"
+    },
+    {
+      "en": "<strong><code>set_glsl</code> and <code>set_expr</code> ship default-OFF</strong> behind human-gated consent switches stored outside the writable workspace.",
+      "ja": "<strong><code>set_glsl</code>と<code>set_expr</code>は、出荷時にデフォルトでオフ</strong>。書き込み可能なワークスペースの外に保存された、人間が承認する同意スイッチで保護されています。",
+      "zh-CN": "<strong><code>set_glsl</code> 和 <code>set_expr</code> 出厂默认关闭</strong>，由需人工批准的同意开关保护，开关状态存放在可写工作区之外。",
+      "ko": "<strong><code>set_glsl</code>과 <code>set_expr</code>은 기본적으로 꺼진 상태로 제공되며</strong>, 쓰기 가능한 작업 공간 밖에 저장되는 사람 승인 동의 스위치로 보호됩니다.",
+      "fr": "<strong><code>set_glsl</code> et <code>set_expr</code> sont livrés désactivés par défaut</strong>, derrière des interrupteurs de consentement humain stockés hors de l'espace de travail accessible en écriture.",
+      "de": "<strong><code>set_glsl</code> und <code>set_expr</code> sind ab Werk AUS</strong> und hinter Schaltern mit menschlicher Freigabe gesichert, die außerhalb des beschreibbaren Arbeitsbereichs gespeichert sind.",
+      "es": "<strong><code>set_glsl</code> y <code>set_expr</code> vienen desactivados por defecto</strong>, tras interruptores de consentimiento humano guardados fuera del espacio de trabajo con permiso de escritura."
+    },
+    {
+      "en": "Unrestricted shader injection and arbitrary Python parameter expressions by default.",
+      "ja": "無制限のシェーダー注入と任意のPythonパラメータ式が、デフォルトで許可されています。",
+      "zh-CN": "默认允许不受限制的着色器注入和任意 Python 参数表达式。",
+      "ko": "제한 없는 셰이더 주입과 임의의 Python 파라미터 표현식이 기본으로 허용됩니다.",
+      "fr": "Injection de shaders sans restriction et expressions de paramètres Python arbitraires par défaut.",
+      "de": "Uneingeschränkte Shader-Injektion und beliebige Python-Parameterausdrücke als Standard.",
+      "es": "Inyección de shaders sin restricciones y expresiones de parámetros de Python arbitrarias por defecto."
+    },
+    {
+      "en": "<strong>Filesystem Scope</strong>",
+      "ja": "<strong>ファイルシステムの範囲</strong>",
+      "zh-CN": "<strong>文件系统范围</strong>",
+      "ko": "<strong>파일 시스템 범위</strong>",
+      "fr": "<strong>Périmètre du système de fichiers</strong>",
+      "de": "<strong>Reichweite im Dateisystem</strong>",
+      "es": "<strong>Alcance en el sistema de archivos</strong>"
+    },
+    {
+      "en": "<strong>Canonical <code>realpath</code> confinement</strong> locking all reads and writes to one operator-designated show directory.",
+      "ja": "<strong>正規化した<code>realpath</code>による封じ込め</strong>。すべての読み書きを、操作者が指定した1つのショーディレクトリに限定します。",
+      "zh-CN": "<strong>基于规范化 <code>realpath</code> 的路径限制</strong>，将所有读写锁定在操作人员指定的单一演出目录内。",
+      "ko": "<strong>정규화된 <code>realpath</code> 기반 제한</strong>으로 모든 읽기와 쓰기를 운영자가 지정한 하나의 쇼 디렉터리로 한정합니다.",
+      "fr": "<strong>Confinement par <code>realpath</code> canonique</strong>, qui limite toutes les lectures et écritures à un seul répertoire de spectacle désigné par l'opérateur.",
+      "de": "<strong>Kanonische <code>realpath</code>-Begrenzung</strong>, die alle Lese- und Schreibzugriffe auf ein einziges, vom Bediener festgelegtes Show-Verzeichnis beschränkt.",
+      "es": "<strong>Confinamiento con <code>realpath</code> canónico</strong>, que limita todas las lecturas y escrituras a un único directorio del espectáculo designado por el operador."
+    },
+    {
+      "en": "Unrestricted filesystem traversal across media servers and show drives.",
+      "ja": "メディアサーバーやショー用ドライブのファイルシステム全体に無制限にアクセスできます。",
+      "zh-CN": "可在媒体服务器和演出磁盘上不受限制地遍历文件系统。",
+      "ko": "미디어 서버와 쇼 드라이브 전체의 파일 시스템을 제한 없이 탐색할 수 있습니다.",
+      "fr": "Parcours sans restriction du système de fichiers des serveurs média et des disques de spectacle.",
+      "de": "Uneingeschränkter Dateisystemzugriff über Medienserver und Show-Laufwerke hinweg.",
+      "es": "Recorrido sin restricciones del sistema de archivos en servidores multimedia y discos del espectáculo."
+    },
+    {
+      "en": "<strong>Gateway Runtime &amp; Integrity</strong>",
+      "ja": "<strong>ゲートウェイのランタイムと完全性</strong>",
+      "zh-CN": "<strong>网关运行时与完整性</strong>",
+      "ko": "<strong>게이트웨이 런타임 및 무결성</strong>",
+      "fr": "<strong>Exécution et intégrité de la passerelle</strong>",
+      "de": "<strong>Laufzeit &amp; Integrität des Gateways</strong>",
+      "es": "<strong>Ejecución e integridad de la pasarela</strong>"
+    },
+    {
+      "en": "<strong>Compiled Rust binary + SHA-256 integrity-pinned Python executor</strong> with a live <code>egui</code> operator audit console.",
+      "ja": "<strong>コンパイル済みRustバイナリ + SHA-256で完全性を固定したPythonエグゼキューター</strong>。稼働状況を表示する<code>egui</code>オペレーター監査コンソール付き。",
+      "zh-CN": "<strong>编译后的 Rust 二进制文件 + 以 SHA-256 锁定完整性的 Python 执行器</strong>，并配有实时 <code>egui</code> 操作审计控制台。",
+      "ko": "<strong>컴파일된 Rust 바이너리 + SHA-256으로 무결성이 고정된 Python 실행기</strong>와 실시간 <code>egui</code> 운영자 감사 콘솔.",
+      "fr": "<strong>Binaire Rust compilé + exécuteur Python à l'intégrité verrouillée par SHA-256</strong>, avec une console d'audit opérateur <code>egui</code> en direct.",
+      "de": "<strong>Kompilierte Rust-Binärdatei + per SHA-256 auf Integrität fixierter Python-Executor</strong> mit einer <code>egui</code>-Audit-Konsole für Bediener mit Live-Anzeige.",
+      "es": "<strong>Binario Rust compilado + ejecutor de Python con integridad fijada por SHA-256</strong>, con una consola de auditoría <code>egui</code> en vivo para el operador."
+    },
+    {
+      "en": "Interpreted Node/Python scripts with unverified runtime files and unmonitored sockets.",
+      "ja": "未検証のランタイムファイルと監視されないソケットを伴う、インタープリター型のNode/Pythonスクリプト。",
+      "zh-CN": "解释执行的 Node/Python 脚本，运行时文件未经校验，套接字无人监控。",
+      "ko": "검증되지 않은 런타임 파일과 모니터링되지 않는 소켓을 사용하는 인터프리터 방식의 Node/Python 스크립트.",
+      "fr": "Scripts Node/Python interprétés, avec des fichiers d'exécution non vérifiés et des sockets non surveillés.",
+      "de": "Interpretierte Node-/Python-Skripte mit ungeprüften Laufzeitdateien und unüberwachten Sockets.",
+      "es": "Scripts Node/Python interpretados, con archivos de ejecución sin verificar y sockets sin supervisar."
+    },
+    {
+      "en": "Engineered and tested on local Windows production hardware for real-time node graph synthesis, shader/TOP compositing chains, and projection-mapping asset integration.",
+      "ja": "リアルタイムのノードグラフ生成、シェーダー/TOPの合成チェーン、プロジェクションマッピング素材の統合に向けて、ローカルのWindows制作用ハードウェアで開発・テストしています。",
+      "zh-CN": "在本地 Windows 制作硬件上开发和测试，用于实时节点图生成、着色器/TOP 合成链和投影映射素材集成。",
+      "ko": "실시간 노드 그래프 생성, 셰이더/TOP 합성 체인, 프로젝션 매핑 에셋 통합을 위해 로컬 Windows 제작용 하드웨어에서 개발하고 테스트했습니다.",
+      "fr": "Conçu et testé sur du matériel de production Windows local pour la synthèse de graphes de nœuds en temps réel, les chaînes de compositing shader/TOP et l'intégration d'assets de projection mapping.",
+      "de": "Entwickelt und getestet auf lokaler Windows-Produktionshardware für die Synthese von Node-Graphen in Echtzeit, Shader-/TOP-Compositing-Ketten und die Integration von Projection-Mapping-Assets.",
+      "es": "Desarrollado y probado en hardware de producción Windows local para la síntesis de grafos de nodos en tiempo real, cadenas de composición shader/TOP e integración de recursos de projection mapping."
+    },
+    {
+      "en": "touchdesigner-bridge-mcp native egui security console showing human-gated GLSL and expression toggles, loopback-pinned executor, and 544 typed tools ready",
+      "ja": "touchdesigner-bridge-mcpのネイティブeguiセキュリティコンソール。人間が承認するGLSLとエクスプレッションのトグル、ループバックに固定されたエグゼキューター、準備完了の544の型付きツールを表示",
+      "zh-CN": "touchdesigner-bridge-mcp 原生 egui 安全控制台，显示需人工批准的 GLSL 和表达式开关、绑定环回地址的执行器，以及 544 个就绪的类型化工具",
+      "ko": "사람이 승인하는 GLSL 및 표현식 토글, 루프백에 고정된 실행기, 준비된 타입 지정 도구 544개를 보여주는 touchdesigner-bridge-mcp 네이티브 egui 보안 콘솔",
+      "fr": "Console de sécurité egui native de touchdesigner-bridge-mcp montrant les interrupteurs GLSL et d'expressions soumis à validation humaine, l'exécuteur limité au loopback et 544 outils typés prêts à l'emploi",
+      "de": "Native egui-Sicherheitskonsole von touchdesigner-bridge-mcp mit GLSL- und Ausdrucksschaltern unter menschlicher Freigabe, auf Loopback beschränktem Executor und 544 einsatzbereiten typisierten Tools",
+      "es": "Consola de seguridad egui nativa de touchdesigner-bridge-mcp con interruptores de GLSL y expresiones sujetos a aprobación humana, ejecutor limitado a loopback y 544 herramientas tipadas listas"
+    },
+    {
+      "en": "Native egui security console: loopback-pinned executor, human-gated GLSL/expression switches, and 544 typed tools. (Click to expand)",
+      "ja": "ネイティブeguiセキュリティコンソール: ループバックに固定されたエグゼキューター、人間が承認するGLSL/エクスプレッションのスイッチ、544の型付きツール。（クリックで拡大）",
+      "zh-CN": "原生 egui 安全控制台：绑定环回地址的执行器、需人工批准的 GLSL/表达式开关，以及 544 个类型化工具。（点击放大）",
+      "ko": "네이티브 egui 보안 콘솔: 루프백에 고정된 실행기, 사람이 승인하는 GLSL/표현식 스위치, 타입 지정 도구 544개. (클릭하여 확대)",
+      "fr": "Console de sécurité egui native : exécuteur limité au loopback, interrupteurs GLSL/expressions soumis à validation humaine et 544 outils typés. (Cliquer pour agrandir)",
+      "de": "Native egui-Sicherheitskonsole: auf Loopback beschränkter Executor, GLSL-/Ausdrucksschalter unter menschlicher Freigabe und 544 typisierte Tools. (Zum Vergrößern klicken)",
+      "es": "Consola de seguridad egui nativa: ejecutor limitado a loopback, interruptores de GLSL/expresiones sujetos a aprobación humana y 544 herramientas tipadas. (Haz clic para ampliar)"
+    },
+    {
+      "en": "Live TouchDesigner operator network driven by touchdesigner-bridge-mcp with schema-validated TOP, CHOP, and SOP nodes and wire-only output gates",
+      "ja": "touchdesigner-bridge-mcpで操作中のTouchDesignerオペレーターネットワーク。スキーマ検証済みのTOP、CHOP、SOPノードとワイヤー接続のみの出力ゲートを表示",
+      "zh-CN": "由 touchdesigner-bridge-mcp 操控的运行中 TouchDesigner 操作符网络，包含经过模式校验的 TOP、CHOP 和 SOP 节点以及“仅连线”输出闸门",
+      "ko": "touchdesigner-bridge-mcp로 제어 중인 실행 중 TouchDesigner 오퍼레이터 네트워크. 스키마로 검증된 TOP, CHOP, SOP 노드와 연결 전용 출력 게이트가 표시됨",
+      "fr": "Réseau d'opérateurs TouchDesigner en direct piloté par touchdesigner-bridge-mcp, avec nœuds TOP, CHOP et SOP validés par schéma et verrous de sortie « câblage seul »",
+      "de": "Laufendes TouchDesigner-Operatornetzwerk, gesteuert von touchdesigner-bridge-mcp, mit schema-validierten TOP-, CHOP- und SOP-Nodes und Ausgabesperren nach dem Prinzip „nur verkabeln“",
+      "es": "Red de operadores de TouchDesigner en vivo controlada por touchdesigner-bridge-mcp, con nodos TOP, CHOP y SOP validados por esquema y bloqueos de salida de «solo conexión»"
+    },
+    {
+      "en": "Live TouchDesigner session: schema-validated TOP/CHOP/SOP operator graph, wire-only output gates, and confined show workspace. (Click to expand)",
+      "ja": "稼働中のTouchDesignerセッション: スキーマ検証済みのTOP/CHOP/SOPオペレーターグラフ、ワイヤー接続のみの出力ゲート、封じ込めたショー用ワークスペース。（クリックで拡大）",
+      "zh-CN": "运行中的 TouchDesigner 会话：经过模式校验的 TOP/CHOP/SOP 操作符图、“仅连线”输出闸门，以及受限的演出工作区。（点击放大）",
+      "ko": "실행 중인 TouchDesigner 세션: 스키마로 검증된 TOP/CHOP/SOP 오퍼레이터 그래프, 연결 전용 출력 게이트, 범위가 제한된 쇼 작업 공간. (클릭하여 확대)",
+      "fr": "Session TouchDesigner en direct : graphe d'opérateurs TOP/CHOP/SOP validé par schéma, verrous de sortie « câblage seul » et espace de travail de spectacle confiné. (Cliquer pour agrandir)",
+      "de": "Laufende TouchDesigner-Sitzung: schema-validierter TOP/CHOP/SOP-Operatorgraph, Ausgabesperren nach dem Prinzip „nur verkabeln“ und begrenzter Show-Arbeitsbereich. (Zum Vergrößern klicken)",
+      "es": "Sesión en vivo de TouchDesigner: grafo de operadores TOP/CHOP/SOP validado por esquema, bloqueos de salida de «solo conexión» y espacio de trabajo del espectáculo confinado. (Haz clic para ampliar)"
+    },
+    {
+      "en": "Expanded touchdesigner-bridge-mcp native egui security console",
+      "ja": "拡大表示: touchdesigner-bridge-mcpのネイティブeguiセキュリティコンソール",
+      "zh-CN": "放大图：touchdesigner-bridge-mcp 原生 egui 安全控制台",
+      "ko": "확대: touchdesigner-bridge-mcp 네이티브 egui 보안 콘솔",
+      "fr": "Vue agrandie de la console de sécurité egui native de touchdesigner-bridge-mcp",
+      "de": "Vergrößerte native egui-Sicherheitskonsole von touchdesigner-bridge-mcp",
+      "es": "Vista ampliada de la consola de seguridad egui nativa de touchdesigner-bridge-mcp"
+    },
+    {
+      "en": "Expanded live TouchDesigner operator network session",
+      "ja": "拡大表示: 稼働中のTouchDesignerオペレーターネットワークのセッション",
+      "zh-CN": "放大图：运行中的 TouchDesigner 操作符网络会话",
+      "ko": "확대: 실행 중인 TouchDesigner 오퍼레이터 네트워크 세션",
+      "fr": "Vue agrandie de la session du réseau d'opérateurs TouchDesigner en direct",
+      "de": "Vergrößerte laufende Sitzung des TouchDesigner-Operatornetzwerks",
+      "es": "Vista ampliada de la sesión en vivo de la red de operadores de TouchDesigner"
+    },
+    {
+      "en": "Full source code and documentation are available on <a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a> and <a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a>.",
+      "ja": "全ソースコードとドキュメントは、<a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a>と<a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a>で公開しています。",
+      "zh-CN": "完整源代码和文档可在 <a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a> 和 <a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a> 上获取。",
+      "ko": "전체 소스 코드와 문서는 <a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a> 및 <a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a>에서 확인할 수 있습니다.",
+      "fr": "Le code source complet et la documentation sont disponibles sur <a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a> et <a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a>.",
+      "de": "Der vollständige Quellcode und die Dokumentation sind auf <a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a> und <a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a> verfügbar.",
+      "es": "El código fuente completo y la documentación están disponibles en <a href=\"https://github.com/eviscerations/touchdesigner-bridge-mcp\">GitHub ↗</a> y <a href=\"https://eviscerations.github.io/touchdesigner-bridge-mcp\">GitHub Pages ↗</a>."
+    },
+    {
+      "en": "<strong>Complete Rust Gateway &amp; TouchDesigner Bridge Source:</strong> Sole-authored codebase with clean provenance and zero viral-copyleft dependencies.",
+      "ja": "<strong>RustゲートウェイとTouchDesignerブリッジの全ソース:</strong> 来歴が明確な単独作者のコードベースで、感染性コピーレフトの依存関係はゼロです。",
+      "zh-CN": "<strong>完整的 Rust 网关与 TouchDesigner 桥接源代码：</strong>由单一作者独立编写、来源清晰的代码库，不含任何传染性 copyleft 依赖。",
+      "ko": "<strong>Rust 게이트웨이 및 TouchDesigner 브리지 전체 소스:</strong> 출처가 명확한 단독 저작 코드베이스로, 전염성 카피레프트 의존성이 전혀 없습니다.",
+      "fr": "<strong>Sources complètes de la passerelle Rust &amp; du pont TouchDesigner :</strong> base de code d'un auteur unique, à la provenance claire et sans aucune dépendance à copyleft contaminant.",
+      "de": "<strong>Vollständiger Quellcode von Rust-Gateway &amp; TouchDesigner-Bridge:</strong> Codebasis eines einzigen Autors mit klarer Herkunft und ohne jede virale Copyleft-Abhängigkeit.",
+      "es": "<strong>Código fuente completo de la pasarela en Rust y del puente para TouchDesigner:</strong> base de código de un único autor, con procedencia clara y sin ninguna dependencia de copyleft vírico."
+    },
+    {
+      "en": "<strong>Typed Operator Catalog &amp; Validation Layer:</strong> Full Rust tool definitions, schema guards, and documentation.",
+      "ja": "<strong>型付きオペレーターカタログと検証レイヤー:</strong> Rustのツール定義、スキーマガード、ドキュメントの一式。",
+      "zh-CN": "<strong>类型化操作符目录与校验层：</strong>完整的 Rust 工具定义、模式防护和文档。",
+      "ko": "<strong>타입 지정 오퍼레이터 카탈로그 및 검증 계층:</strong> 전체 Rust 도구 정의, 스키마 가드, 문서.",
+      "fr": "<strong>Catalogue d'opérateurs typés &amp; couche de validation :</strong> définitions d'outils Rust complètes, garde-fous de schéma et documentation.",
+      "de": "<strong>Typisierter Operatorkatalog &amp; Validierungsschicht:</strong> Vollständige Rust-Tool-Definitionen, Schema-Prüfungen und Dokumentation.",
+      "es": "<strong>Catálogo de operadores tipados y capa de validación:</strong> definiciones completas de herramientas en Rust, protecciones de esquema y documentación."
+    },
+    {
+      "en": "<strong>Bundle Option With <code>houdini-bridge-mcp</code>:</strong> Available standalone or bundled alongside Shashin Studio's 1,467-tool Houdini 21 bridge for unified offline + real-time DCC automation.",
+      "ja": "<strong><code>houdini-bridge-mcp</code>とのバンドルオプション:</strong> 単体でも、Shashin Studioの1,467ツールのHoudini 21ブリッジとのセットでも提供可能。オフラインとリアルタイムのDCCオートメーションを統合できます。",
+      "zh-CN": "<strong>与 <code>houdini-bridge-mcp</code> 捆绑的选项：</strong>可单独提供，也可与 Shashin Studio 拥有 1,467 个工具的 Houdini 21 桥接捆绑，实现离线与实时统一的 DCC 自动化。",
+      "ko": "<strong><code>houdini-bridge-mcp</code> 번들 옵션:</strong> 단독으로 또는 1,467개 도구를 갖춘 Shashin Studio의 Houdini 21 브리지와 묶어서 제공하여, 오프라인과 실시간 DCC 자동화를 통합할 수 있습니다.",
+      "fr": "<strong>Offre groupée avec <code>houdini-bridge-mcp</code> :</strong> disponible seul ou avec le pont Houdini 21 aux 1 467 outils de Shashin Studio, pour une automatisation DCC unifiée, offline + temps réel.",
+      "de": "<strong>Paketoption mit <code>houdini-bridge-mcp</code>:</strong> Einzeln oder zusammen mit der Houdini-21-Bridge von Shashin Studio und ihren 1.467 Tools erhältlich, für einheitliche DCC-Automatisierung von offline + Echtzeit.",
+      "es": "<strong>Opción de paquete con <code>houdini-bridge-mcp</code>:</strong> disponible por separado o junto con el puente para Houdini 21 de Shashin Studio, con sus 1467 herramientas, para una automatización DCC unificada offline + tiempo real."
+    },
+    {
+      "en": "<strong>Custom Integration Support (Optional):</strong> Direct author support for custom operator extensions or studio deployment.",
+      "ja": "<strong>カスタム統合サポート（オプション）:</strong> カスタムオペレーターの拡張やスタジオへの導入を、作者が直接サポートします。",
+      "zh-CN": "<strong>定制集成支持（可选）：</strong>由作者直接支持自定义操作符扩展或工作室部署。",
+      "ko": "<strong>맞춤 통합 지원(선택 사항):</strong> 맞춤 오퍼레이터 확장이나 스튜디오 배포를 제작자가 직접 지원합니다.",
+      "fr": "<strong>Intégration sur mesure (en option) :</strong> accompagnement direct par l'auteur pour des extensions d'opérateurs personnalisées ou un déploiement en studio.",
+      "de": "<strong>Individuelle Integrationsunterstützung (optional):</strong> Direkte Unterstützung durch den Autor bei eigenen Operator-Erweiterungen oder der Einführung im Studio.",
+      "es": "<strong>Soporte de integración a medida (opcional):</strong> asistencia directa del autor para extensiones de operadores personalizadas o la implantación en el estudio."
+    },
+    {
+      "en": "Free for personal learning, academic research, and noncommercial experimentation from GitHub. Commercial production, client work, and live-event deployment require a commercial license.",
+      "ja": "個人学習、学術研究、非商用の実験には、GitHubから無料で利用できます。商用制作、クライアントワーク、ライブイベントでの運用には商用ライセンスが必要です。",
+      "zh-CN": "可从 GitHub 免费用于个人学习、学术研究和非商业实验。商业制作、客户项目和现场活动部署需要商业授权。",
+      "ko": "개인 학습, 학술 연구, 비상업적 실험 목적으로는 GitHub에서 무료로 사용할 수 있습니다. 상업 제작, 클라이언트 작업, 라이브 이벤트 배포에는 상업용 라이선스가 필요합니다.",
+      "fr": "Gratuit pour l'apprentissage personnel, la recherche universitaire et l'expérimentation non commerciale, depuis GitHub. La production commerciale, les travaux pour des clients et le déploiement événementiel exigent une licence commerciale.",
+      "de": "Kostenlos über GitHub für privates Lernen, akademische Forschung und nichtkommerzielle Experimente. Kommerzielle Produktionen, Kundenaufträge und der Einsatz bei Live-Events erfordern eine kommerzielle Lizenz.",
+      "es": "Gratis para aprendizaje personal, investigación académica y experimentación no comercial desde GitHub. La producción comercial, los trabajos para clientes y el despliegue en eventos en vivo requieren una licencia comercial."
+    },
+    {
+      "en": "Available for commercial studio licensing, paid production pilots, or outright IP acquisition (individually or bundled with <code>houdini-bridge-mcp</code>).",
+      "ja": "商用スタジオライセンス、有償の制作パイロット、知的財産の完全取得に対応します（単体、または<code>houdini-bridge-mcp</code>とのセット）。",
+      "zh-CN": "提供商业工作室授权、付费制作试点或知识产权整体收购（可单独购买，也可与 <code>houdini-bridge-mcp</code> 捆绑）。",
+      "ko": "상업용 스튜디오 라이선스, 유료 제작 파일럿 또는 IP 완전 인수가 가능합니다(단독 또는 <code>houdini-bridge-mcp</code>와 번들).",
+      "fr": "Disponible sous forme de licence commerciale pour studios, de projet pilote de production rémunéré ou d'acquisition intégrale de la PI (seule ou groupée avec <code>houdini-bridge-mcp</code>).",
+      "de": "Verfügbar als kommerzielle Studiolizenz, bezahltes Produktions-Pilotprojekt oder vollständiger IP-Erwerb (einzeln oder im Paket mit <code>houdini-bridge-mcp</code>).",
+      "es": "Disponible como licencia comercial para estudios, proyecto piloto de producción remunerado o adquisición total de la PI (por separado o en paquete con <code>houdini-bridge-mcp</code>)."
+    },
+    {
+      "en": "Field Photography &amp; 360° Aerial Surveys | Shashin Studio LLC",
+      "ja": "フィールド写真 &amp; 360°空撮調査 | Shashin Studio LLC",
+      "zh-CN": "实地摄影与 360° 航拍勘测 | Shashin Studio LLC",
+      "ko": "현장 사진 &amp; 360° 항공 측량 | Shashin Studio LLC",
+      "fr": "Photographie de terrain &amp; relevés aériens à 360° | Shashin Studio LLC",
+      "de": "Feldfotografie &amp; 360°-Luftaufnahmen | Shashin Studio LLC",
+      "es": "Fotografía de campo y levantamientos aéreos de 360° | Shashin Studio LLC"
+    },
+    {
+      "en": "Interactive 360° aerial panoramas and field cinematography across the Pacific Northwest and American Southwest by Shashin Studio LLC.",
+      "ja": "Shashin Studio LLCによる、太平洋岸北西部とアメリカ南西部のインタラクティブな360°空撮パノラマとフィールド撮影。",
+      "zh-CN": "Shashin Studio LLC 在美国太平洋西北地区和西南部拍摄的交互式 360° 航拍全景与实地影像。",
+      "ko": "Shashin Studio LLC가 태평양 북서부와 미국 남서부에서 촬영한 인터랙티브 360° 항공 파노라마와 현장 영상.",
+      "fr": "Panoramas aériens interactifs à 360° et prises de vues de terrain dans le Nord-Ouest Pacifique et le Sud-Ouest américain, par Shashin Studio LLC.",
+      "de": "Interaktive 360°-Luftpanoramen und Filmaufnahmen vor Ort aus dem pazifischen Nordwesten und dem Südwesten der USA von Shashin Studio LLC.",
+      "es": "Panorámicas aéreas interactivas de 360° y rodajes de campo en el Noroeste del Pacífico y el Suroeste de Estados Unidos, por Shashin Studio LLC."
+    },
+    {
+      "en": "Field Cinematography · Aerial Survey · Stills",
+      "ja": "フィールド撮影 · 空撮調査 · スチル",
+      "zh-CN": "实地影像 · 航拍勘测 · 静态摄影",
+      "ko": "현장 영상 촬영 · 항공 측량 · 스틸",
+      "fr": "Prises de vues de terrain · Relevés aériens · Photos",
+      "de": "Filmaufnahmen vor Ort · Luftvermessung · Fotos",
+      "es": "Rodaje de campo · Levantamiento aéreo · Fotografías"
+    },
+    {
+      "en": "Photography &amp; 360° Aerial Panoramas",
+      "ja": "写真 &amp; 360°空撮パノラマ",
+      "zh-CN": "摄影与 360° 航拍全景",
+      "ko": "사진 &amp; 360° 항공 파노라마",
+      "fr": "Photographie &amp; panoramas aériens à 360°",
+      "de": "Fotografie &amp; 360°-Luftpanoramen",
+      "es": "Fotografía y panorámicas aéreas de 360°"
+    },
+    {
+      "en": "Ground and aerial location photography captured across Montana, the Channeled Scablands, the Cascade Range, and the Colorado Plateau—supporting documentary production and real-world photogrammetry research.",
+      "ja": "モンタナ州、チャネルド・スキャブランド、カスケード山脈、コロラド高原で撮影した地上・空撮のロケーション写真。ドキュメンタリー制作と、実世界のフォトグラメトリ研究に活用しています。",
+      "zh-CN": "在蒙大拿州、疤地（Channeled Scablands）、喀斯喀特山脉和科罗拉多高原拍摄的地面与航拍实景摄影，用于支持纪录片制作和真实世界的摄影测量研究。",
+      "ko": "몬태나주, 채널드 스캐블랜드, 캐스케이드산맥, 콜로라도고원에서 촬영한 지상 및 항공 로케이션 사진입니다. 다큐멘터리 제작과 실제 환경 사진측량 연구에 활용됩니다.",
+      "fr": "Photographies de lieux, au sol et aériennes, réalisées dans le Montana, les Channeled Scablands, la chaîne des Cascades et le plateau du Colorado, au service de la production documentaire et de la recherche en photogrammétrie de terrain.",
+      "de": "Boden- und Luftaufnahmen aus Montana, den Channeled Scablands, der Kaskadenkette und dem Colorado-Plateau, für Dokumentarproduktionen und photogrammetrische Forschung in realer Umgebung.",
+      "es": "Fotografía de localizaciones, desde tierra y aire, tomada en Montana, los Channeled Scablands, la cordillera de las Cascadas y la meseta del Colorado, como apoyo a la producción documental y a la investigación fotogramétrica en entornos reales."
+    },
+    {
+      "en": "1. Interactive 360° Aerial Panoramas",
+      "ja": "1. インタラクティブ360°空撮パノラマ",
+      "zh-CN": "1. 交互式 360° 航拍全景",
+      "ko": "1. 인터랙티브 360° 항공 파노라마",
+      "fr": "1. Panoramas aériens interactifs à 360°",
+      "de": "1. Interaktive 360°-Luftpanoramen",
+      "es": "1. Panorámicas aéreas interactivas de 360°"
+    },
+    {
+      "en": "Click any panorama below to initialize the WebGL spherical viewer, then click and drag to look around or scroll to zoom.",
+      "ja": "下のパノラマをクリックするとWebGL球面ビューアーが起動します。ドラッグで見回し、スクロールでズームできます。",
+      "zh-CN": "点击下方任意全景图即可启动 WebGL 球面查看器，然后按住拖动环顾四周，或滚动鼠标缩放。",
+      "ko": "아래 파노라마를 클릭하면 WebGL 구면 뷰어가 시작됩니다. 드래그하여 둘러보고 스크롤하여 확대/축소하세요.",
+      "fr": "Cliquez sur un panorama ci-dessous pour lancer la visionneuse sphérique WebGL, puis cliquez-glissez pour regarder autour de vous ou faites défiler pour zoomer.",
+      "de": "Klicken Sie unten auf ein Panorama, um den sphärischen WebGL-Viewer zu starten. Ziehen Sie dann mit gedrückter Maustaste, um sich umzusehen, oder scrollen Sie zum Zoomen.",
+      "es": "Haz clic en cualquiera de las panorámicas para iniciar el visor esférico WebGL; después, haz clic y arrastra para mirar alrededor o desplázate para hacer zoom."
+    },
+    {
+      "en": "<strong>Dry Falls, Washington</strong> — Pleistocene Channeled Scablands cataract &amp; plunge pools (Missoula Floods survey).",
+      "ja": "<strong>ドライフォールズ（ワシントン州）</strong> — 更新世のチャネルド・スキャブランドにある大瀑布跡と滝壺（ミズーラ洪水の調査）。",
+      "zh-CN": "<strong>华盛顿州干瀑布（Dry Falls）</strong> — 更新世疤地的大瀑布遗迹与跌水潭（米苏拉大洪水勘测）。",
+      "ko": "<strong>워싱턴주 드라이폴스</strong> — 플라이스토세 채널드 스캐블랜드의 대형 폭포 흔적과 폭호(미줄라 홍수 조사).",
+      "fr": "<strong>Dry Falls, Washington</strong> — Cataracte et marmites de chute du Pléistocène dans les Channeled Scablands (relevé des inondations de Missoula).",
+      "de": "<strong>Dry Falls, Washington</strong> — Wasserfallkante und Tosbecken aus dem Pleistozän in den Channeled Scablands (Aufnahme zu den Missoula-Fluten).",
+      "es": "<strong>Dry Falls, Washington</strong> — Catarata y pozas de caída del Pleistoceno en los Channeled Scablands (estudio de las inundaciones de Missoula)."
+    },
+    {
+      "en": "<strong>Mount Hood, Oregon</strong> — Cascade stratovolcano glacial ridges &amp; moraine terrain.",
+      "ja": "<strong>フッド山（オレゴン州）</strong> — カスケード山脈の成層火山。氷河の尾根とモレーン地形。",
+      "zh-CN": "<strong>俄勒冈州胡德山</strong> — 喀斯喀特山脉层状火山的冰川山脊与冰碛地形。",
+      "ko": "<strong>오리건주 후드산</strong> — 캐스케이드 성층화산의 빙하 능선과 빙퇴석 지형.",
+      "fr": "<strong>Mont Hood, Oregon</strong> — Crêtes glaciaires et moraines d'un stratovolcan de la chaîne des Cascades.",
+      "de": "<strong>Mount Hood, Oregon</strong> — Gletschergrate und Moränengelände eines Schichtvulkans der Kaskadenkette.",
+      "es": "<strong>Monte Hood, Oregón</strong> — Crestas glaciares y morrenas de un estratovolcán de las Cascadas."
+    },
+    {
+      "en": "<strong>Meteor Crater (Barringer Crater), Arizona</strong> — Impact structure aerial survey &amp; photogrammetry reference.",
+      "ja": "<strong>メテオ・クレーター（バリンジャー・クレーター、アリゾナ州）</strong> — 衝突構造の空撮調査とフォトグラメトリ用リファレンス。",
+      "zh-CN": "<strong>亚利桑那州流星陨石坑（巴林杰陨石坑）</strong> — 撞击构造的航拍勘测与摄影测量参考。",
+      "ko": "<strong>애리조나주 미티어 크레이터(배린저 크레이터)</strong> — 충돌 구조 항공 측량 및 사진측량 참고 자료.",
+      "fr": "<strong>Meteor Crater (cratère Barringer), Arizona</strong> — Relevé aérien d'une structure d'impact et référence de photogrammétrie.",
+      "de": "<strong>Meteor Crater (Barringer-Krater), Arizona</strong> — Luftvermessung der Einschlagstruktur und Referenz für die Photogrammetrie.",
+      "es": "<strong>Meteor Crater (cráter Barringer), Arizona</strong> — Levantamiento aéreo de una estructura de impacto y referencia de fotogrametría."
+    },
+    {
+      "en": "2. Selected Field Stills",
+      "ja": "2. フィールドスチル セレクション",
+      "zh-CN": "2. 实地摄影精选",
+      "ko": "2. 현장 스틸 셀렉션",
+      "fr": "2. Sélection de photos de terrain",
+      "de": "2. Ausgewählte Fotos aus dem Feld",
+      "es": "2. Selección de fotografías de campo"
+    },
+    {
+      "en": "Click to expand",
+      "ja": "クリックで拡大",
+      "zh-CN": "点击放大",
+      "ko": "클릭하여 확대",
+      "fr": "Cliquer pour agrandir",
+      "de": "Zum Vergrößern klicken",
+      "es": "Haz clic para ampliar"
+    },
+    {
+      "en": "Shibuya / Yoyogi, Tokyo — Limited-exhibition Godzilla sand sculpture framed against the Tokyo skyline.",
+      "ja": "東京・渋谷 / 代々木 — 東京のスカイラインを背景にした、期間限定展示のゴジラの砂像。",
+      "zh-CN": "东京涩谷 / 代代木 — 限时展出的哥斯拉沙雕，以东京天际线为背景。",
+      "ko": "도쿄 시부야 / 요요기 — 도쿄 스카이라인을 배경으로 한 기간 한정 전시 고질라 모래 조각.",
+      "fr": "Shibuya / Yoyogi, Tokyo — Sculpture de sable de Godzilla, exposition temporaire, devant l'horizon urbain de Tokyo.",
+      "de": "Shibuya / Yoyogi, Tokio — Godzilla-Sandskulptur aus einer befristeten Ausstellung vor der Skyline von Tokio.",
+      "es": "Shibuya / Yoyogi, Tokio — Escultura de arena de Godzilla, de exposición limitada, con el horizonte de Tokio de fondo."
+    },
+    {
+      "en": "<strong>Shibuya / Yoyogi, Tokyo</strong> — Limited-exhibition Godzilla sand sculpture framed against the Tokyo skyline.",
+      "ja": "<strong>東京・渋谷 / 代々木</strong> — 東京のスカイラインを背景にした、期間限定展示のゴジラの砂像。",
+      "zh-CN": "<strong>东京涩谷 / 代代木</strong> — 限时展出的哥斯拉沙雕，以东京天际线为背景。",
+      "ko": "<strong>도쿄 시부야 / 요요기</strong> — 도쿄 스카이라인을 배경으로 한 기간 한정 전시 고질라 모래 조각.",
+      "fr": "<strong>Shibuya / Yoyogi, Tokyo</strong> — Sculpture de sable de Godzilla, exposition temporaire, devant l'horizon urbain de Tokyo.",
+      "de": "<strong>Shibuya / Yoyogi, Tokio</strong> — Godzilla-Sandskulptur aus einer befristeten Ausstellung vor der Skyline von Tokio.",
+      "es": "<strong>Shibuya / Yoyogi, Tokio</strong> — Escultura de arena de Godzilla, de exposición limitada, con el horizonte de Tokio de fondo."
+    },
+    {
+      "en": "Meiji Jingu, Shibuya, Tokyo — Cedar torii gate with imperial chrysanthemum crests.",
+      "ja": "東京・渋谷 明治神宮 — 菊の御紋を掲げた杉の鳥居。",
+      "zh-CN": "东京涩谷明治神宫 — 饰有皇室菊纹的杉木鸟居。",
+      "ko": "도쿄 시부야 메이지 신궁 — 황실 국화 문장이 새겨진 삼나무 도리이.",
+      "fr": "Meiji-jingu, Shibuya, Tokyo — Torii en cèdre orné des chrysanthèmes impériaux.",
+      "de": "Meiji-Schrein, Shibuya, Tokio — Torii aus Zedernholz mit kaiserlichen Chrysanthemenwappen.",
+      "es": "Santuario Meiji, Shibuya, Tokio — Torii de cedro con los crisantemos del emblema imperial."
+    },
+    {
+      "en": "<strong>Meiji Jingu, Shibuya, Tokyo</strong> — Cedar <em>torii</em> gate with imperial chrysanthemum crests.",
+      "ja": "<strong>東京・渋谷 明治神宮</strong> — 菊の御紋を掲げた杉の<em>鳥居</em>。",
+      "zh-CN": "<strong>东京涩谷明治神宫</strong> — 饰有皇室菊纹的杉木<em>鸟居</em>。",
+      "ko": "<strong>도쿄 시부야 메이지 신궁</strong> — 황실 국화 문장이 새겨진 삼나무 <em>도리이</em>.",
+      "fr": "<strong>Meiji-jingu, Shibuya, Tokyo</strong> — <em>Torii</em> en cèdre orné des chrysanthèmes impériaux.",
+      "de": "<strong>Meiji-Schrein, Shibuya, Tokio</strong> — <em>Torii</em> aus Zedernholz mit kaiserlichen Chrysanthemenwappen.",
+      "es": "<strong>Santuario Meiji, Shibuya, Tokio</strong> — <em>Torii</em> de cedro con los crisantemos del emblema imperial."
+    },
+    {
+      "en": "Shin-Yokohama Ramen Museum, Kanagawa — Showa-era streetscape interior lighting study.",
+      "ja": "神奈川県 新横浜ラーメン博物館 — 昭和の街並みを再現した館内のライティング習作。",
+      "zh-CN": "神奈川县新横滨拉面博物馆 — 昭和时代街景室内布光研究。",
+      "ko": "가나가와현 신요코하마 라멘 박물관 — 쇼와 시대 거리를 재현한 실내 조명 스터디.",
+      "fr": "Musée du ramen de Shin-Yokohama, Kanagawa — Étude de lumière intérieure dans un décor de rue de l'ère Shōwa.",
+      "de": "Ramen-Museum Shin-Yokohama, Kanagawa — Lichtstudie in einer nachgebauten Straßenszene der Shōwa-Zeit.",
+      "es": "Museo del Ramen de Shin-Yokohama, Kanagawa — Estudio de iluminación interior en una calle ambientada en la era Shōwa."
+    },
+    {
+      "en": "<strong>Shin-Yokohama Ramen Museum, Kanagawa</strong> — Showa-era streetscape interior lighting study.",
+      "ja": "<strong>神奈川県 新横浜ラーメン博物館</strong> — 昭和の街並みを再現した館内のライティング習作。",
+      "zh-CN": "<strong>神奈川县新横滨拉面博物馆</strong> — 昭和时代街景室内布光研究。",
+      "ko": "<strong>가나가와현 신요코하마 라멘 박물관</strong> — 쇼와 시대 거리를 재현한 실내 조명 스터디.",
+      "fr": "<strong>Musée du ramen de Shin-Yokohama, Kanagawa</strong> — Étude de lumière intérieure dans un décor de rue de l'ère Shōwa.",
+      "de": "<strong>Ramen-Museum Shin-Yokohama, Kanagawa</strong> — Lichtstudie in einer nachgebauten Straßenszene der Shōwa-Zeit.",
+      "es": "<strong>Museo del Ramen de Shin-Yokohama, Kanagawa</strong> — Estudio de iluminación interior en una calle ambientada en la era Shōwa."
+    },
+    {
+      "en": "Shibuya, Tokyo — Rainy crosswalk silhouette and Hachikō community bus.",
+      "ja": "東京・渋谷 — 雨の横断歩道のシルエットとハチ公バス。",
+      "zh-CN": "东京涩谷 — 雨中人行横道的剪影与八公社区巴士。",
+      "ko": "도쿄 시부야 — 비 내리는 횡단보도의 실루엣과 하치코 커뮤니티 버스.",
+      "fr": "Shibuya, Tokyo — Silhouette sur un passage piéton sous la pluie et bus de quartier Hachikō.",
+      "de": "Shibuya, Tokio — Silhouette auf einem verregneten Zebrastreifen und Hachikō-Stadtteilbus.",
+      "es": "Shibuya, Tokio — Silueta en un paso de peatones bajo la lluvia y autobús de barrio Hachikō."
+    },
+    {
+      "en": "<strong>Shibuya, Tokyo</strong> — Rainy crosswalk silhouette and Hachikō community bus.",
+      "ja": "<strong>東京・渋谷</strong> — 雨の横断歩道のシルエットとハチ公バス。",
+      "zh-CN": "<strong>东京涩谷</strong> — 雨中人行横道的剪影与八公社区巴士。",
+      "ko": "<strong>도쿄 시부야</strong> — 비 내리는 횡단보도의 실루엣과 하치코 커뮤니티 버스.",
+      "fr": "<strong>Shibuya, Tokyo</strong> — Silhouette sur un passage piéton sous la pluie et bus de quartier Hachikō.",
+      "de": "<strong>Shibuya, Tokio</strong> — Silhouette auf einem verregneten Zebrastreifen und Hachikō-Stadtteilbus.",
+      "es": "<strong>Shibuya, Tokio</strong> — Silueta en un paso de peatones bajo la lluvia y autobús de barrio Hachikō."
+    },
+    {
+      "en": "Yellowstone National Park, Wyoming / Montana — American bison along lodgepole pine timberline.",
+      "ja": "イエローストーン国立公園（ワイオミング州 / モンタナ州） — ロッジポールパインの林縁に立つアメリカバイソン。",
+      "zh-CN": "怀俄明州 / 蒙大拿州黄石国家公园 — 扭叶松林边的美洲野牛。",
+      "ko": "와이오밍주 / 몬태나주 옐로스톤 국립공원 — 로지폴소나무 숲 가장자리의 아메리카들소.",
+      "fr": "Parc national de Yellowstone, Wyoming / Montana — Bison d'Amérique à la lisière d'une forêt de pins tordus.",
+      "de": "Yellowstone-Nationalpark, Wyoming / Montana — Amerikanischer Bison am Rand eines Küstenkiefernwaldes.",
+      "es": "Parque Nacional de Yellowstone, Wyoming / Montana — Bisonte americano junto a un bosque de pinos contorta."
+    },
+    {
+      "en": "<strong>Yellowstone National Park, WY / MT</strong> — American bison along lodgepole pine timberline.",
+      "ja": "<strong>イエローストーン国立公園（ワイオミング州 / モンタナ州）</strong> — ロッジポールパインの林縁に立つアメリカバイソン。",
+      "zh-CN": "<strong>怀俄明州 / 蒙大拿州黄石国家公园</strong> — 扭叶松林边的美洲野牛。",
+      "ko": "<strong>와이오밍주 / 몬태나주 옐로스톤 국립공원</strong> — 로지폴소나무 숲 가장자리의 아메리카들소.",
+      "fr": "<strong>Parc national de Yellowstone, Wyoming / Montana</strong> — Bison d'Amérique à la lisière d'une forêt de pins tordus.",
+      "de": "<strong>Yellowstone-Nationalpark, Wyoming / Montana</strong> — Amerikanischer Bison am Rand eines Küstenkiefernwaldes.",
+      "es": "<strong>Parque Nacional de Yellowstone, Wyoming / Montana</strong> — Bisonte americano junto a un bosque de pinos contorta."
+    },
+    {
+      "en": "Close expanded photo",
+      "ja": "拡大写真を閉じる",
+      "zh-CN": "关闭放大照片",
+      "ko": "확대 사진 닫기",
+      "fr": "Fermer la photo agrandie",
+      "de": "Vergrößertes Foto schließen",
+      "es": "Cerrar la foto ampliada"
+    },
+    {
+      "en": "About Shashin Studio LLC — Founder, Systems Engineering &amp; Field Production",
+      "ja": "Shashin Studio LLCについて — 創業者、システムエンジニアリング &amp; フィールド制作",
+      "zh-CN": "关于 Shashin Studio LLC — 创始人、系统工程与实地制作",
+      "ko": "Shashin Studio LLC 소개 — 설립자, 시스템 엔지니어링 &amp; 현장 제작",
+      "fr": "À propos de Shashin Studio LLC — Fondateur, ingénierie système &amp; production de terrain",
+      "de": "Über Shashin Studio LLC — Gründer, Systementwicklung &amp; Produktion vor Ort",
+      "es": "Acerca de Shashin Studio LLC — Fundador, ingeniería de sistemas y producción de campo"
+    },
+    {
+      "en": "About Shashin Studio LLC and founder Eric (eviscerations): Montana-based R&D and media production studio building zero-RCE Rust MCP servers, Vulkan compute tools, and geospatial documentaries.",
+      "ja": "Shashin Studio LLCと創業者Eric（eviscerations）について: ゼロRCEのRust製MCPサーバー、Vulkanコンピュートツール、地理空間ドキュメンタリーを手がける、モンタナ州の研究開発・メディア制作スタジオです。",
+      "zh-CN": "关于 Shashin Studio LLC 及其创始人 Eric (eviscerations)：位于蒙大拿州的研发与媒体制作工作室，开发零 RCE 的 Rust MCP 服务器、Vulkan 计算工具，并制作地理空间纪录片。",
+      "ko": "Shashin Studio LLC와 설립자 Eric(eviscerations) 소개: 제로 RCE Rust MCP 서버, Vulkan 컴퓨트 도구, 지리공간 다큐멘터리를 만드는 몬태나주의 연구개발 및 미디어 제작 스튜디오입니다.",
+      "fr": "À propos de Shashin Studio LLC et de son fondateur Eric (eviscerations) : studio de R&D et de production média du Montana, créateur de serveurs MCP zéro RCE en Rust, d'outils de calcul Vulkan et de documentaires géospatiaux.",
+      "de": "Über Shashin Studio LLC und Gründer Eric (eviscerations): Studio für F&E und Medienproduktion in Montana, das Zero-RCE-MCP-Server in Rust, Vulkan-Compute-Tools und Dokumentarfilme mit Geodaten entwickelt.",
+      "es": "Acerca de Shashin Studio LLC y su fundador, Eric (eviscerations): estudio de I+D y producción audiovisual de Montana que crea servidores MCP sin RCE en Rust, herramientas de cómputo Vulkan y documentales geoespaciales."
+    },
+    {
+      "en": "Montana, USA · Independent R&amp;D &amp; Production",
+      "ja": "米国モンタナ州 · 独立系の研究開発 &amp; 制作",
+      "zh-CN": "美国蒙大拿州 · 独立研发与制作",
+      "ko": "미국 몬태나주 · 독립 연구개발 &amp; 제작",
+      "fr": "Montana, États-Unis · R&amp;D &amp; production indépendantes",
+      "de": "Montana, USA · Unabhängige F&amp;E &amp; Produktion",
+      "es": "Montana, EE. UU. · I+D y producción independientes"
+    },
+    {
+      "en": "About Shashin Studio LLC",
+      "ja": "Shashin Studio LLCについて",
+      "zh-CN": "关于 Shashin Studio LLC",
+      "ko": "Shashin Studio LLC 소개",
+      "fr": "À propos de Shashin Studio LLC",
+      "de": "Über Shashin Studio LLC",
+      "es": "Acerca de Shashin Studio LLC"
+    },
+    {
+      "en": "Founded and operated by <strong>Eric</strong> (<code>eviscerations</code>), Shashin Studio LLC sits at the intersection of security-hardened systems software, hardware-agnostic GPU compute, and real-world geospatial documentary production.",
+      "ja": "<strong>Eric</strong>（<code>eviscerations</code>）が創業・運営するShashin Studio LLCは、セキュリティを強化したシステムソフトウェア、ハードウェアを問わないGPUコンピュート、実世界の地理空間ドキュメンタリー制作が交わる領域で活動しています。",
+      "zh-CN": "Shashin Studio LLC 由 <strong>Eric</strong>（<code>eviscerations</code>）创立并运营，业务横跨安全加固的系统软件、不限硬件厂商的 GPU 计算，以及真实世界的地理空间纪录片制作。",
+      "ko": "<strong>Eric</strong>(<code>eviscerations</code>)이 설립하고 운영하는 Shashin Studio LLC는 보안이 강화된 시스템 소프트웨어, 하드웨어에 종속되지 않는 GPU 컴퓨트, 실제 현장의 지리공간 다큐멘터리 제작이 만나는 지점에서 활동합니다.",
+      "fr": "Fondé et dirigé par <strong>Eric</strong> (<code>eviscerations</code>), Shashin Studio LLC se situe au croisement du logiciel système à sécurité renforcée, du calcul GPU indépendant du matériel et de la production documentaire géospatiale de terrain.",
+      "de": "Shashin Studio LLC wurde von <strong>Eric</strong> (<code>eviscerations</code>) gegründet und wird von ihm betrieben. Das Studio verbindet sicherheitsgehärtete Systemsoftware, hardwareunabhängiges GPU-Computing und Dokumentarproduktionen mit realen Geodaten.",
+      "es": "Fundado y dirigido por <strong>Eric</strong> (<code>eviscerations</code>), Shashin Studio LLC se sitúa en la intersección del software de sistemas con seguridad reforzada, el cómputo GPU independiente del hardware y la producción documental geoespacial sobre el terreno."
+    },
+    {
+      "en": "1. Founder &amp; Engineering Philosophy",
+      "ja": "1. 創業者 &amp; エンジニアリングの理念",
+      "zh-CN": "1. 创始人与工程理念",
+      "ko": "1. 설립자 &amp; 엔지니어링 철학",
+      "fr": "1. Fondateur &amp; philosophie d'ingénierie",
+      "de": "1. Gründer &amp; Entwicklungsphilosophie",
+      "es": "1. Fundador y filosofía de ingeniería"
+    },
+    {
+      "en": "<strong>Shashin Studio LLC</strong> began as an independent photography, aerial survey, and documentary production house in Montana and evolved into a specialized R&amp;D lab building deterministic automation tools for digital content creation pipelines.",
+      "ja": "<strong>Shashin Studio LLC</strong>は、モンタナ州で写真、空撮調査、ドキュメンタリーを手がける独立系プロダクションとして始まり、デジタルコンテンツ制作パイプライン向けの決定論的なオートメーションツールを開発する専門の研究開発ラボへと発展しました。",
+      "zh-CN": "<strong>Shashin Studio LLC</strong> 最初是蒙大拿州一家独立的摄影、航拍勘测和纪录片制作公司，后来发展成为一间专业研发实验室，为数字内容创作管线开发确定性的自动化工具。",
+      "ko": "<strong>Shashin Studio LLC</strong>는 몬태나주의 독립 사진, 항공 측량, 다큐멘터리 제작사로 출발하여, 디지털 콘텐츠 제작 파이프라인을 위한 결정론적 자동화 도구를 만드는 전문 연구개발 랩으로 발전했습니다.",
+      "fr": "<strong>Shashin Studio LLC</strong> a débuté dans le Montana comme société indépendante de photographie, de relevés aériens et de production documentaire, avant de devenir un laboratoire de R&amp;D spécialisé dans les outils d'automatisation déterministes pour les pipelines de création de contenu numérique.",
+      "de": "<strong>Shashin Studio LLC</strong> begann in Montana als unabhängiges Produktionshaus für Fotografie, Luftvermessung und Dokumentarfilm und entwickelte sich zu einem spezialisierten F&amp;E-Labor für deterministische Automatisierungstools in Pipelines zur Erstellung digitaler Inhalte.",
+      "es": "<strong>Shashin Studio LLC</strong> nació en Montana como productora independiente de fotografía, levantamientos aéreos y documentales, y evolucionó hasta convertirse en un laboratorio de I+D especializado en herramientas de automatización deterministas para pipelines de creación de contenido digital."
+    },
+    {
+      "en": "<strong>Security-by-Construction Over Prompt Guardrails:</strong> Rather than wrapping unrestricted Python <code>exec()</code> shells in fragile text prompts, every MCP server authored by the studio enforces compile-time Rust type boundaries, canonical <code>realpath</code> confinement, and explicit human consent gates.",
+      "ja": "<strong>プロンプトのガードレールより、構造によるセキュリティ:</strong> 無制限のPython <code>exec()</code>シェルを脆いテキストプロンプトで包むのではなく、当スタジオのすべてのMCPサーバーは、コンパイル時のRustの型境界、正規化した<code>realpath</code>による封じ込め、明示的な人間の同意ゲートを強制します。",
+      "zh-CN": "<strong>安全源于构造，而非提示词护栏：</strong>工作室编写的每个 MCP 服务器都强制执行编译期 Rust 类型边界、规范化 <code>realpath</code> 路径限制和明确的人工同意闸门，而不是用脆弱的文字提示去包裹不受限制的 Python <code>exec()</code> shell。",
+      "ko": "<strong>프롬프트 가드레일이 아닌 구조에 의한 보안:</strong> 제한 없는 Python <code>exec()</code> 셸을 취약한 텍스트 프롬프트로 감싸는 대신, 스튜디오가 만든 모든 MCP 서버는 컴파일 시점의 Rust 타입 경계, 정규화된 <code>realpath</code> 제한, 명시적인 사람의 동의 게이트를 강제합니다.",
+      "fr": "<strong>La sécurité par construction plutôt que par des garde-fous de prompt :</strong> au lieu d'envelopper des shells Python <code>exec()</code> sans restriction dans de fragiles consignes textuelles, chaque serveur MCP du studio impose des frontières de types Rust à la compilation, un confinement par <code>realpath</code> canonique et des étapes de consentement humain explicite.",
+      "de": "<strong>Sicherheit durch Konstruktion statt durch Prompt-Leitplanken:</strong> Statt uneingeschränkte Python-<code>exec()</code>-Shells in fragile Textprompts zu verpacken, erzwingt jeder MCP-Server des Studios Rust-Typgrenzen zur Kompilierzeit, kanonische <code>realpath</code>-Begrenzung und ausdrückliche Freigaben durch Menschen.",
+      "es": "<strong>Seguridad por construcción en lugar de barreras de prompt:</strong> en vez de envolver shells <code>exec()</code> de Python sin restricciones en frágiles instrucciones de texto, cada servidor MCP del estudio impone fronteras de tipos de Rust en tiempo de compilación, confinamiento con <code>realpath</code> canónico y controles explícitos de consentimiento humano."
+    },
+    {
+      "en": "<strong>Hardware-Agnostic Compute:</strong> All GPU-accelerated tooling is engineered around open standards (Vulkan, OpenCL, Radeon ProRender) across AMD, NVIDIA, and Intel silicon—avoiding proprietary vendor lock-in.",
+      "ja": "<strong>ハードウェアを問わないコンピュート:</strong> GPUアクセラレーションを使うすべてのツールは、AMD、NVIDIA、Intelのチップで動くオープン標準（Vulkan、OpenCL、Radeon ProRender）を軸に設計し、特定ベンダーへの囲い込みを避けています。",
+      "zh-CN": "<strong>不限硬件的计算：</strong>所有 GPU 加速工具都围绕开放标准（Vulkan、OpenCL、Radeon ProRender）设计，可在 AMD、NVIDIA 和 Intel 芯片上运行，避免被专有厂商锁定。",
+      "ko": "<strong>하드웨어에 종속되지 않는 컴퓨트:</strong> 모든 GPU 가속 도구는 AMD, NVIDIA, Intel 칩에서 동작하는 개방형 표준(Vulkan, OpenCL, Radeon ProRender)을 중심으로 설계하여 특정 제조사에 종속되지 않습니다.",
+      "fr": "<strong>Calcul indépendant du matériel :</strong> tous les outils accélérés par GPU reposent sur des standards ouverts (Vulkan, OpenCL, Radeon ProRender) et fonctionnent sur les puces AMD, NVIDIA et Intel, sans dépendance à un fournisseur propriétaire.",
+      "de": "<strong>Hardwareunabhängiges Computing:</strong> Alle GPU-beschleunigten Tools basieren auf offenen Standards (Vulkan, OpenCL, Radeon ProRender) und laufen auf Chips von AMD, NVIDIA und Intel, ohne Bindung an einen proprietären Hersteller.",
+      "es": "<strong>Cómputo independiente del hardware:</strong> todas las herramientas aceleradas por GPU se basan en estándares abiertos (Vulkan, OpenCL, Radeon ProRender) y funcionan en chips AMD, NVIDIA e Intel, sin dependencia de un proveedor propietario."
+    },
+    {
+      "en": "<strong>Clean Chain of Title:</strong> Every public repository and licensable bridge is sole-authored under <strong>Shashin Studio LLC</strong> with zero viral-copyleft dependencies, enabling straightforward enterprise studio licensing or outright IP acquisition.",
+      "ja": "<strong>明確な権利の連鎖:</strong> 公開リポジトリとライセンス対象のブリッジは、すべて<strong>Shashin Studio LLC</strong>の単独著作で、感染性コピーレフトの依存関係はゼロです。企業スタジオ向けライセンスや知的財産の完全取得をスムーズに進められます。",
+      "zh-CN": "<strong>清晰的权属链：</strong>每个公开仓库和可授权的桥接均由 <strong>Shashin Studio LLC</strong> 独立创作，不含任何传染性 copyleft 依赖，便于直接进行企业工作室授权或知识产权整体收购。",
+      "ko": "<strong>명확한 권리 관계:</strong> 모든 공개 저장소와 라이선스 대상 브리지는 <strong>Shashin Studio LLC</strong>의 단독 저작물이며 전염성 카피레프트 의존성이 전혀 없어, 기업 스튜디오 라이선스나 IP 완전 인수를 간편하게 진행할 수 있습니다.",
+      "fr": "<strong>Chaîne de titularité claire :</strong> chaque dépôt public et chaque pont sous licence sont l'œuvre exclusive de <strong>Shashin Studio LLC</strong>, sans aucune dépendance à copyleft contaminant, ce qui simplifie les licences studio entreprise ou l'acquisition intégrale de la PI.",
+      "de": "<strong>Lückenlose Rechtekette:</strong> Jedes öffentliche Repository und jede lizenzierbare Bridge stammt allein von <strong>Shashin Studio LLC</strong> und enthält keinerlei virale Copyleft-Abhängigkeiten. Das macht Enterprise-Studiolizenzen oder den vollständigen IP-Erwerb unkompliziert.",
+      "es": "<strong>Cadena de titularidad clara:</strong> todos los repositorios públicos y puentes con licencia son obra exclusiva de <strong>Shashin Studio LLC</strong>, sin ninguna dependencia de copyleft vírico, lo que facilita las licencias empresariales para estudios o la adquisición total de la PI."
+    },
+    {
+      "en": "2. Documentary Filmmaking, Geospatial Visualization &amp; Scoring",
+      "ja": "2. ドキュメンタリー制作、地理空間ビジュアライゼーション &amp; 音楽",
+      "zh-CN": "2. 纪录片拍摄、地理空间可视化与配乐",
+      "ko": "2. 다큐멘터리 제작, 지리공간 시각화 &amp; 음악",
+      "fr": "2. Réalisation documentaire, visualisation géospatiale &amp; musique",
+      "de": "2. Dokumentarfilm, Geodatenvisualisierung &amp; Filmmusik",
+      "es": "2. Cine documental, visualización geoespacial y música original"
+    },
+    {
+      "en": "With 20 years of photography and cinematography experience and 30 years of electronic music production and sound design, Eric operates across all phases of independent production—from location capture and LiDAR/DEM terrain simulation to editing and original score composition.",
+      "ja": "写真と撮影で20年、電子音楽制作とサウンドデザインで30年の経験を持つEricは、ロケーション撮影やLiDAR/DEM地形シミュレーションから、編集、オリジナルスコアの作曲まで、独立系制作の全工程を手がけています。",
+      "zh-CN": "Eric 拥有 20 年的摄影与影像拍摄经验，以及 30 年的电子音乐制作与声音设计经验，参与独立制作的各个阶段：从实地拍摄、LiDAR/DEM 地形模拟，到剪辑和原创配乐。",
+      "ko": "사진과 영상 촬영 20년, 전자음악 제작과 사운드 디자인 30년의 경력을 갖춘 Eric은 로케이션 촬영과 LiDAR/DEM 지형 시뮬레이션부터 편집, 오리지널 스코어 작곡까지 독립 제작의 전 과정을 맡고 있습니다.",
+      "fr": "Avec 20 ans d'expérience en photographie et en prise de vues, et 30 ans de production de musique électronique et de sound design, Eric intervient à toutes les étapes de la production indépendante : du tournage sur site et de la simulation de terrain LiDAR/DEM au montage et à la composition de musique originale.",
+      "de": "Mit 20 Jahren Erfahrung in Fotografie und Kameraarbeit und 30 Jahren in elektronischer Musikproduktion und Sounddesign arbeitet Eric in allen Phasen unabhängiger Produktionen: von Aufnahmen vor Ort und LiDAR/DEM-Geländesimulation bis zu Schnitt und Komposition der Originalmusik.",
+      "es": "Con 20 años de experiencia en fotografía y cinematografía y 30 años en producción de música electrónica y diseño de sonido, Eric trabaja en todas las fases de la producción independiente: desde el rodaje en localización y la simulación de terreno LiDAR/DEM hasta el montaje y la composición de música original."
+    },
+    {
+      "en": "3. Field Production &amp; Aerial Equipment",
+      "ja": "3. フィールド制作 &amp; 空撮機材",
+      "zh-CN": "3. 实地制作与航拍设备",
+      "ko": "3. 현장 제작 &amp; 항공 장비",
+      "fr": "3. Production de terrain &amp; matériel aérien",
+      "de": "3. Produktion vor Ort &amp; Luftbildausrüstung",
+      "es": "3. Producción de campo y equipo aéreo"
+    },
+    {
+      "en": "<strong>Aerial Survey &amp; Photogrammetry:</strong> DJI Mavic 2 Pro 360° spherical aerial capture, PolarPro Cinema Series ND filters, and multi-view terrain reconstruction across the Channeled Scablands, Cascade Range, Rocky Mountains, and Colorado Plateau.",
+      "ja": "<strong>空撮調査 &amp; フォトグラメトリ:</strong> DJI Mavic 2 Proによる360°球面空撮、PolarPro Cinema SeriesのNDフィルター、チャネルド・スキャブランド、カスケード山脈、ロッキー山脈、コロラド高原での多視点地形復元。",
+      "zh-CN": "<strong>航拍勘测与摄影测量：</strong>DJI Mavic 2 Pro 360° 球面航拍、PolarPro Cinema Series ND 滤镜，以及在疤地、喀斯喀特山脉、落基山脉和科罗拉多高原进行的多视角地形重建。",
+      "ko": "<strong>항공 측량 &amp; 사진측량:</strong> DJI Mavic 2 Pro 360° 구면 항공 촬영, PolarPro Cinema Series ND 필터, 채널드 스캐블랜드·캐스케이드산맥·로키산맥·콜로라도고원 전역의 다시점 지형 복원.",
+      "fr": "<strong>Relevés aériens &amp; photogrammétrie :</strong> prises de vues aériennes sphériques à 360° avec le DJI Mavic 2 Pro, filtres ND PolarPro Cinema Series et reconstruction de terrain multi-vues dans les Channeled Scablands, la chaîne des Cascades, les montagnes Rocheuses et le plateau du Colorado.",
+      "de": "<strong>Luftvermessung &amp; Photogrammetrie:</strong> Sphärische 360°-Luftaufnahmen mit der DJI Mavic 2 Pro, ND-Filter der PolarPro Cinema Series und Multi-View-Geländerekonstruktion in den Channeled Scablands, der Kaskadenkette, den Rocky Mountains und auf dem Colorado-Plateau.",
+      "es": "<strong>Levantamiento aéreo y fotogrametría:</strong> captura aérea esférica de 360° con DJI Mavic 2 Pro, filtros ND PolarPro Cinema Series y reconstrucción de terreno multivista en los Channeled Scablands, la cordillera de las Cascadas, las Montañas Rocosas y la meseta del Colorado."
+    },
+    {
+      "en": "<strong>Ground Cinema Production:</strong> Fujifilm X-T3 10-bit 4K cinema package with Atomos Ninja V ProRes recording, dual-motor wireless follow-focus, 3-axis motorized gimbal stabilization, and heavy-duty fluid-head support for location plates and VFX compositing.",
+      "ja": "<strong>地上シネマ撮影:</strong> Atomos Ninja VによるProRes収録に対応したFujifilm X-T3の10-bit 4Kシネマパッケージ、デュアルモーターのワイヤレスフォローフォーカス、3軸電動ジンバル、ロケーションプレートとVFX合成のための大型フルードヘッド。",
+      "zh-CN": "<strong>地面电影拍摄：</strong>Fujifilm X-T3 10-bit 4K 电影套装，配合 Atomos Ninja V ProRes 录制、双电机无线跟焦、三轴电动云台稳定，以及用于实景底板和 VFX 合成的重型液压云台。",
+      "ko": "<strong>지상 시네마 촬영:</strong> Atomos Ninja V ProRes 녹화를 지원하는 Fujifilm X-T3 10-bit 4K 시네마 패키지, 듀얼 모터 무선 팔로우 포커스, 3축 전동 짐벌, 로케이션 플레이트와 VFX 합성을 위한 고하중 플루이드 헤드.",
+      "fr": "<strong>Tournage cinéma au sol :</strong> ensemble cinéma Fujifilm X-T3 4K 10-bit avec enregistrement ProRes sur Atomos Ninja V, follow focus sans fil à deux moteurs, stabilisation par nacelle motorisée 3 axes et tête fluide robuste pour les plates de décor et le compositing VFX.",
+      "de": "<strong>Filmproduktion am Boden:</strong> Fujifilm X-T3 als 10-Bit-4K-Kinopaket mit ProRes-Aufzeichnung über Atomos Ninja V, kabelloser Schärfenzieheinrichtung mit zwei Motoren, motorisiertem 3-Achsen-Gimbal und robustem Fluidkopf für Location-Plates und VFX-Compositing.",
+      "es": "<strong>Rodaje cinematográfico en tierra:</strong> equipo de cine Fujifilm X-T3 4K de 10-bit con grabación ProRes en Atomos Ninja V, follow focus inalámbrico de doble motor, estabilización con gimbal motorizado de 3 ejes y cabezal fluido de alta resistencia para placas de localización y composición VFX."
+    },
+    {
+      "en": "<strong>Post-Production &amp; Compute Workstation:</strong> Multi-GPU AMD workstation running SideFX Houdini 21, TouchDesigner, Adobe Creative Suite, and hardware-agnostic Vulkan compute pipelines.",
+      "ja": "<strong>ポストプロダクション &amp; コンピュートワークステーション:</strong> SideFX Houdini 21、TouchDesigner、Adobe Creative Suite、ハードウェアを問わないVulkanコンピュートパイプラインが動作する、マルチGPUのAMDワークステーション。",
+      "zh-CN": "<strong>后期制作与计算工作站：</strong>多 GPU 的 AMD 工作站，运行 SideFX Houdini 21、TouchDesigner、Adobe Creative Suite 和不限硬件厂商的 Vulkan 计算管线。",
+      "ko": "<strong>후반 작업 &amp; 컴퓨트 워크스테이션:</strong> SideFX Houdini 21, TouchDesigner, Adobe Creative Suite, 하드웨어에 종속되지 않는 Vulkan 컴퓨트 파이프라인을 구동하는 멀티 GPU AMD 워크스테이션.",
+      "fr": "<strong>Station de post-production &amp; de calcul :</strong> station AMD multi-GPU exploitant SideFX Houdini 21, TouchDesigner, Adobe Creative Suite et des pipelines de calcul Vulkan indépendants du matériel.",
+      "de": "<strong>Workstation für Postproduktion &amp; Computing:</strong> AMD-Workstation mit mehreren GPUs für SideFX Houdini 21, TouchDesigner, Adobe Creative Suite und hardwareunabhängige Vulkan-Compute-Pipelines.",
+      "es": "<strong>Estación de posproducción y cómputo:</strong> estación de trabajo AMD con varias GPU que ejecuta SideFX Houdini 21, TouchDesigner, Adobe Creative Suite y pipelines de cómputo Vulkan independientes del hardware."
+    },
+    {
+      "en": "Direct Inquiries",
+      "ja": "お問い合わせ",
+      "zh-CN": "直接咨询",
+      "ko": "직접 문의",
+      "fr": "Demandes directes",
+      "de": "Direkte Anfragen",
+      "es": "Consultas directas"
+    },
+    {
+      "en": "For enterprise studio licensing, custom Houdini/TouchDesigner pipeline pilots, IP acquisition discussions, or production inquiries, contact <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>.",
+      "ja": "企業スタジオ向けライセンス、Houdini/TouchDesignerのカスタムパイプラインパイロット、知的財産取得のご相談、制作のご依頼は、<a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>までご連絡ください。",
+      "zh-CN": "如需企业工作室授权、定制 Houdini/TouchDesigner 管线试点、洽谈知识产权收购或咨询制作事宜，请联系 <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>。",
+      "ko": "기업 스튜디오 라이선스, 맞춤형 Houdini/TouchDesigner 파이프라인 파일럿, IP 인수 논의 또는 제작 문의는 <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>로 연락해 주세요.",
+      "fr": "Pour une licence studio entreprise, un projet pilote de pipeline Houdini/TouchDesigner sur mesure, une discussion d'acquisition de PI ou une demande de production, écrivez à <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>.",
+      "de": "Für Enterprise-Studiolizenzen, individuelle Houdini/TouchDesigner-Pipeline-Pilotprojekte, Gespräche zum IP-Erwerb oder Produktionsanfragen wenden Sie sich an <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>.",
+      "es": "Para licencias empresariales de estudio, proyectos piloto de pipeline Houdini/TouchDesigner a medida, conversaciones sobre la adquisición de PI o consultas de producción, escribe a <a href=\"mailto:contact@shashin.studio\">contact@shashin.studio</a>."
+    },
+    {
+      "en": "Click to<br>Load<br>Panorama",
+      "ja": "クリックして<br>パノラマを<br>読み込む",
+      "zh-CN": "点击<br>加载<br>全景图",
+      "ko": "클릭하여<br>파노라마<br>불러오기",
+      "fr": "Cliquer pour<br>charger le<br>panorama",
+      "de": "Panorama<br>per Klick<br>laden",
+      "es": "Haz clic para<br>cargar la<br>panorámica"
+    },
+    {
+      "en": "Loading...",
+      "ja": "読み込み中...",
+      "zh-CN": "正在加载...",
+      "ko": "불러오는 중...",
+      "fr": "Chargement...",
+      "de": "Wird geladen...",
+      "es": "Cargando..."
+    },
+    {
+      "en": "Typical Python / Node Houdini Wrappers",
+      "ja": "一般的なPython / Node製Houdiniラッパー",
+      "zh-CN": "常见的 Python / Node Houdini 封装",
+      "ko": "일반적인 Python / Node Houdini 래퍼",
+      "fr": "Wrappers Houdini courants en Python / Node",
+      "de": "Typische Houdini-Wrapper in Python / Node",
+      "es": "Wrappers típicos de Houdini en Python / Node"
+    },
+    {
+      "en": "<strong>Zero RCE by construction.</strong> 1,467 fixed Rust <code>ToolDef</code> schemas; zero <code>eval()</code>, <code>exec()</code>, or raw Python/HScript strings.",
+      "ja": "<strong>構造的にゼロRCE。</strong>1,467の固定されたRust <code>ToolDef</code>スキーマ。<code>eval()</code>も<code>exec()</code>も、生のPython/HScript文字列も一切ありません。",
+      "zh-CN": "<strong>从构造上实现零 RCE。</strong>1,467 个固定的 Rust <code>ToolDef</code> 模式；没有任何 <code>eval()</code>、<code>exec()</code> 或原始 Python/HScript 字符串。",
+      "ko": "<strong>구조적으로 제로 RCE.</strong> 고정된 Rust <code>ToolDef</code> 스키마 1,467개. <code>eval()</code>, <code>exec()</code>, 원시 Python/HScript 문자열이 전혀 없습니다.",
+      "fr": "<strong>Zéro RCE par construction.</strong> 1 467 schémas Rust <code>ToolDef</code> fixes ; aucun <code>eval()</code>, aucun <code>exec()</code>, aucune chaîne Python/HScript brute.",
+      "de": "<strong>Konstruktionsbedingt Zero-RCE.</strong> 1.467 feste Rust-<code>ToolDef</code>-Schemata; kein <code>eval()</code>, kein <code>exec()</code>, keine rohen Python-/HScript-Strings.",
+      "es": "<strong>Sin RCE por construcción.</strong> 1467 esquemas <code>ToolDef</code> fijos en Rust; sin <code>eval()</code>, sin <code>exec()</code> y sin cadenas de Python/HScript en bruto."
+    },
+    {
+      "en": "<strong>1,467 dedicated typed tools</strong> across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP, and SideFX Labs.",
+      "ja": "SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFX、Crowd、CHOP、TOP、SideFX Labsにわたる<strong>1,467の型付き専用ツール</strong>。",
+      "zh-CN": "<strong>1,467 个专用类型化工具</strong>，涵盖 SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFX、Crowd、CHOP、TOP 和 SideFX Labs。",
+      "ko": "SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP, SideFX Labs를 아우르는 <strong>타입이 지정된 전용 도구 1,467개</strong>.",
+      "fr": "<strong>1 467 outils typés dédiés</strong> couvrant SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP et SideFX Labs.",
+      "de": "<strong>1.467 dedizierte typisierte Tools</strong> für SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP und SideFX Labs.",
+      "es": "<strong>1467 herramientas tipadas específicas</strong> para SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP y SideFX Labs."
+    },
+    {
+      "en": "10–40 generic CRUD wrappers; forces raw Python scripting for complex simulations and USD graphs.",
+      "ja": "汎用的なCRUDラッパーが10–40個。複雑なシミュレーションやUSDグラフでは、生のPythonスクリプトを書かざるを得ません。",
+      "zh-CN": "10–40 个通用 CRUD 封装；复杂模拟和 USD 图只能靠编写原始 Python 脚本完成。",
+      "ko": "범용 CRUD 래퍼 10–40개. 복잡한 시뮬레이션과 USD 그래프에는 원시 Python 스크립트를 직접 작성해야 합니다.",
+      "fr": "10–40 wrappers CRUD génériques ; impose des scripts Python bruts pour les simulations complexes et les graphes USD.",
+      "de": "10–40 generische CRUD-Wrapper; komplexe Simulationen und USD-Graphen erzwingen rohes Python-Scripting.",
+      "es": "10–40 wrappers CRUD genéricos; obliga a escribir scripts de Python en bruto para simulaciones complejas y grafos USD."
+    },
+    {
+      "en": "<strong>Provably total safe-VEX validator</strong> (<code>set_attrib_expr</code>, default-OFF) with strict allowlisted functions and bounded syntax.",
+      "ja": "<strong>必ず停止することを証明できるsafe-VEXバリデーター</strong>（<code>set_attrib_expr</code>、既定ではオフ）。厳格な許可リストの関数と境界付きの構文のみを受け付けます。",
+      "zh-CN": "<strong>可证明必定终止的 safe-VEX 校验器</strong>（<code>set_attrib_expr</code>，默认关闭），仅接受严格许可名单内的函数和有界语法。",
+      "ko": "<strong>항상 종료됨을 증명할 수 있는 safe-VEX 검증기</strong>(<code>set_attrib_expr</code>, 기본값은 꺼짐). 엄격한 허용 목록의 함수와 범위가 제한된 구문만 허용합니다.",
+      "fr": "<strong>Validateur safe-VEX dont la terminaison est prouvable</strong> (<code>set_attrib_expr</code>, désactivé par défaut), avec liste stricte de fonctions autorisées et syntaxe bornée.",
+      "de": "<strong>safe-VEX-Validator mit beweisbarer Terminierung</strong> (<code>set_attrib_expr</code>, standardmäßig aus), strikter Zulassungsliste für Funktionen und begrenzter Syntax.",
+      "es": "<strong>Validador safe-VEX con terminación demostrable</strong> (<code>set_attrib_expr</code>, desactivado por defecto), con una lista estricta de funciones permitidas y sintaxis acotada."
+    },
+    {
+      "en": "<strong>Offline Schema &amp; VEX Grounding</strong>",
+      "ja": "<strong>オフラインのスキーマとVEXのグラウンディング</strong>",
+      "zh-CN": "<strong>离线模式与 VEX 参考依据</strong>",
+      "ko": "<strong>오프라인 스키마 및 VEX 그라운딩</strong>",
+      "fr": "<strong>Référence hors ligne des schémas et de VEX</strong>",
+      "de": "<strong>Offline-Referenz für Schemata &amp; VEX</strong>",
+      "es": "<strong>Referencia sin conexión de esquemas y VEX</strong>"
+    },
+    {
+      "en": "<strong>Live-probed Houdini 21.0.671 parameter schemas, VEX signatures, and multi-node recipes</strong> bundled locally.",
+      "ja": "<strong>実機のHoudini 21.0.671から取得したパラメータスキーマ、VEXシグネチャ、複数ノードのレシピ</strong>をローカルに同梱。",
+      "zh-CN": "<strong>从运行中的 Houdini 21.0.671 实测提取的参数模式、VEX 签名和多节点配方</strong>，随附于本地。",
+      "ko": "<strong>실행 중인 Houdini 21.0.671에서 직접 추출한 파라미터 스키마, VEX 시그니처, 멀티 노드 레시피</strong>를 로컬에 함께 제공합니다.",
+      "fr": "<strong>Schémas de paramètres relevés sur Houdini 21.0.671 en fonctionnement, signatures VEX et recettes multi-nœuds</strong> fournis en local.",
+      "de": "<strong>Aus dem laufenden Houdini 21.0.671 ausgelesene Parameter-Schemata, VEX-Signaturen und Rezepte für mehrere Nodes</strong>, lokal mitgeliefert.",
+      "es": "<strong>Esquemas de parámetros extraídos de Houdini 21.0.671 en ejecución, firmas VEX y recetas de varios nodos</strong> incluidos localmente."
+    },
+    {
+      "en": "Zero offline parameter grounding; LLMs hallucinate invalid parameter tokens and node types.",
+      "ja": "オフラインで参照できるパラメータ情報が一切なく、LLMが存在しないパラメータトークンやノードタイプを作り出してしまいます。",
+      "zh-CN": "没有任何离线参数参考；LLM 会凭空编造无效的参数名和节点类型。",
+      "ko": "오프라인 파라미터 그라운딩이 전혀 없어, LLM이 유효하지 않은 파라미터 토큰과 노드 타입을 지어냅니다.",
+      "fr": "Aucune référence de paramètres hors ligne ; les LLM inventent des noms de paramètres et des types de nœuds invalides.",
+      "de": "Keinerlei Offline-Referenz für Parameter; LLMs halluzinieren ungültige Parameternamen und Node-Typen.",
+      "es": "Sin ninguna referencia de parámetros sin conexión; los LLM inventan nombres de parámetros y tipos de nodo no válidos."
+    },
+    {
+      "en": "<strong>Geospatial &amp; Renderer Tooling</strong>",
+      "ja": "<strong>地理空間ツールとレンダラーツール</strong>",
+      "zh-CN": "<strong>地理空间与渲染器工具</strong>",
+      "ko": "<strong>지리공간 및 렌더러 도구</strong>",
+      "fr": "<strong>Outils géospatiaux et de rendu</strong>",
+      "de": "<strong>Geodaten- &amp; Renderer-Tools</strong>",
+      "es": "<strong>Herramientas geoespaciales y de render</strong>"
+    },
+    {
+      "en": "<strong>Allowlisted USGS 3DEP / Copernicus DEM terrain pipeline + restored AMD Radeon ProRender (<code>hdRpr</code>)</strong> for Houdini 21 / USD 25.",
+      "ja": "Houdini 21 / USD 25向けの、<strong>許可リストで管理されたUSGS 3DEP / Copernicus DEM地形パイプライン + 復活したAMD Radeon ProRender（<code>hdRpr</code>）</strong>。",
+      "zh-CN": "<strong>受许可名单管控的 USGS 3DEP / Copernicus DEM 地形管线 + 恢复支持的 AMD Radeon ProRender（<code>hdRpr</code>）</strong>，适用于 Houdini 21 / USD 25。",
+      "ko": "Houdini 21 / USD 25용 <strong>허용 목록으로 관리되는 USGS 3DEP / Copernicus DEM 지형 파이프라인 + 복원된 AMD Radeon ProRender(<code>hdRpr</code>)</strong>.",
+      "fr": "<strong>Pipeline de terrain USGS 3DEP / Copernicus DEM limité par liste d'autorisation + AMD Radeon ProRender (<code>hdRpr</code>) rétabli</strong> pour Houdini 21 / USD 25.",
+      "de": "<strong>Per Zulassungsliste beschränkte Geländepipeline für USGS 3DEP / Copernicus DEM + wiederhergestellter AMD Radeon ProRender (<code>hdRpr</code>)</strong> für Houdini 21 / USD 25.",
+      "es": "<strong>Pipeline de terreno USGS 3DEP / Copernicus DEM limitado por lista de permitidos + AMD Radeon ProRender (<code>hdRpr</code>) restaurado</strong> para Houdini 21 / USD 25."
+    },
+    {
+      "en": "No geospatial terrain pipeline and no third-party renderer integration.",
+      "ja": "地理空間地形パイプラインも、サードパーティ製レンダラーとの連携もありません。",
+      "zh-CN": "没有地理空间地形管线，也没有第三方渲染器集成。",
+      "ko": "지리공간 지형 파이프라인도, 서드파티 렌더러 연동도 없습니다.",
+      "fr": "Ni pipeline de terrain géospatial, ni intégration de moteurs de rendu tiers.",
+      "de": "Keine Geodaten-Geländepipeline und keine Anbindung von Renderern anderer Anbieter.",
+      "es": "Sin pipeline de terreno geoespacial ni integración con renderizadores de terceros."
+    },
+    {
+      "en": "<strong>Render, Cache &amp; Runtime Integrity</strong>",
+      "ja": "<strong>レンダリング、キャッシュ、ランタイムの健全性</strong>",
+      "zh-CN": "<strong>渲染、缓存与运行时完整性</strong>",
+      "ko": "<strong>렌더, 캐시 및 런타임 무결성</strong>",
+      "fr": "<strong>Intégrité du rendu, du cache et de l'exécution</strong>",
+      "de": "<strong>Render-, Cache- &amp; Laufzeitintegrität</strong>",
+      "es": "<strong>Integridad de render, caché y ejecución</strong>"
+    },
+    {
+      "en": "<strong>Compiled Rust binary + loopback-pinned executor</strong> with wire-only render gates and a live <code>egui</code> operator audit console.",
+      "ja": "<strong>コンパイル済みのRustバイナリ + ループバックに固定されたエグゼキューター</strong>。ワイヤー接続のみのレンダリングゲート（構築はAI、実行は人間）と、稼働状況を表示する<code>egui</code>オペレーター監査コンソールを備えています。",
+      "zh-CN": "<strong>编译后的 Rust 二进制程序 + 固定在回环地址的执行器</strong>，配有“仅连线”渲染闸门（AI 负责搭建，由人来执行）和实时 <code>egui</code> 操作审计控制台。",
+      "ko": "<strong>컴파일된 Rust 바이너리 + 루프백에 고정된 실행기</strong>. 연결 전용 렌더 게이트(구성은 AI가, 실행은 사람이)와 실시간 <code>egui</code> 운영자 감사 콘솔을 갖추고 있습니다.",
+      "fr": "<strong>Binaire Rust compilé + exécuteur limité à l'interface loopback</strong>, avec verrous de rendu « câblage seul » (l'IA construit, l'humain lance) et console d'audit opérateur <code>egui</code> en direct.",
+      "de": "<strong>Kompilierte Rust-Binärdatei + fest an Loopback gebundener Executor</strong> mit Render-Sperren nach dem Prinzip „nur verkabeln“ (die KI baut, der Mensch startet) und einer <code>egui</code>-Audit-Konsole für Bediener mit Live-Anzeige.",
+      "es": "<strong>Binario compilado en Rust + ejecutor fijado a loopback</strong>, con bloqueos de render de «solo conexión» (la IA construye, la persona ejecuta) y una consola de auditoría para el operador <code>egui</code> en vivo."
+    },
+    {
+      "en": "Interpreted Python/Node scripts with unthrottled ROP execution and unmonitored sockets.",
+      "ja": "インタープリターで動くPython/Nodeスクリプト。ROP実行に制限がなく、ソケットも監視されません。",
+      "zh-CN": "解释执行的 Python/Node 脚本，ROP 执行不受限制，套接字无人监控。",
+      "ko": "인터프리터로 실행되는 Python/Node 스크립트. ROP 실행에 제한이 없고 소켓도 모니터링되지 않습니다.",
+      "fr": "Scripts Python/Node interprétés, avec exécution de ROP sans limite et sockets non surveillés.",
+      "de": "Interpretierte Python-/Node-Skripte mit ungebremster ROP-Ausführung und unüberwachten Sockets.",
+      "es": "Scripts interpretados de Python/Node con ejecución de ROP sin límites y sockets sin supervisión."
+    },
+    {
+      "en": "<strong>Canonical <code>realpath</code> confinement</strong> locking all reads and writes to one operator-designated working directory.",
+      "ja": "<strong>正規化した<code>realpath</code>による封じ込め</strong>。すべての読み書きを、操作者が指定した1つの作業ディレクトリに限定します。",
+      "zh-CN": "<strong>基于规范化 <code>realpath</code> 的路径限制</strong>，将所有读写锁定在操作人员指定的单一工作目录内。",
+      "ko": "<strong>정규화된 <code>realpath</code> 기반 제한</strong>으로 모든 읽기와 쓰기를 운영자가 지정한 하나의 작업 디렉터리로 한정합니다.",
+      "fr": "<strong>Confinement par <code>realpath</code> canonique</strong>, qui limite toutes les lectures et écritures à un seul répertoire de travail désigné par l'opérateur.",
+      "de": "<strong>Kanonische <code>realpath</code>-Begrenzung</strong>, die alle Lese- und Schreibzugriffe auf ein einziges, vom Bediener festgelegtes Arbeitsverzeichnis beschränkt.",
+      "es": "<strong>Confinamiento con <code>realpath</code> canónico</strong>, que limita todas las lecturas y escrituras a un único directorio de trabajo designado por el operador."
+    },
+    {
+      "en": "Whisper Windows Vulkan MCP Server — Hardware-Agnostic Local Transcription | Shashin Studio LLC",
+      "ja": "Whisper Windows Vulkan MCPサーバー — ハードウェアを問わないローカル文字起こし | Shashin Studio LLC",
+      "zh-CN": "Whisper Windows Vulkan MCP 服务器 — 不限硬件厂商的本地转录 | Shashin Studio LLC",
+      "ko": "Whisper Windows Vulkan MCP 서버 — 하드웨어에 종속되지 않는 로컬 전사 | Shashin Studio LLC",
+      "fr": "Serveur MCP Whisper Windows Vulkan — Transcription locale indépendante du matériel | Shashin Studio LLC",
+      "de": "Whisper Windows Vulkan MCP-Server — Hardwareunabhängige lokale Transkription | Shashin Studio LLC",
+      "es": "Servidor MCP Whisper Windows Vulkan — Transcripción local independiente del hardware | Shashin Studio LLC"
+    },
+    {
+      "en": "Windows · Vulkan GPU Compute · Local Transcription",
+      "ja": "Windows · Vulkan GPUコンピュート · ローカル文字起こし",
+      "zh-CN": "Windows · Vulkan GPU 计算 · 本地转录",
+      "ko": "Windows · Vulkan GPU 컴퓨트 · 로컬 전사",
+      "fr": "Windows · Calcul GPU Vulkan · Transcription locale",
+      "de": "Windows · Vulkan-GPU-Compute · Lokale Transkription",
+      "es": "Windows · Cómputo GPU con Vulkan · Transcripción local"
+    },
+    {
+      "en": "Whisper Windows Vulkan MCP Server (<code>whisper-windows-mcp</code>)",
+      "ja": "Whisper Windows Vulkan MCPサーバー（<code>whisper-windows-mcp</code>）",
+      "zh-CN": "Whisper Windows Vulkan MCP 服务器（<code>whisper-windows-mcp</code>）",
+      "ko": "Whisper Windows Vulkan MCP 서버(<code>whisper-windows-mcp</code>)",
+      "fr": "Serveur MCP Whisper Windows Vulkan (<code>whisper-windows-mcp</code>)",
+      "de": "Whisper Windows Vulkan MCP-Server (<code>whisper-windows-mcp</code>)",
+      "es": "Servidor MCP Whisper Windows Vulkan (<code>whisper-windows-mcp</code>)"
+    },
+    {
+      "en": "A hardware-agnostic local audio and video transcription MCP server for Windows 10/11 built on <code>whisper.cpp</code> with <strong>Vulkan GPU acceleration across AMD, NVIDIA, and Intel hardware</strong>—eliminating CUDA lock-in and cloud audio uploads.",
+      "ja": "<code>whisper.cpp</code>をベースにした、ハードウェアを問わないWindows 10/11向けのローカル音声・動画文字起こしMCPサーバー。<strong>AMD、NVIDIA、IntelのハードウェアでのVulkan GPUアクセラレーション</strong>に対応し、CUDAへの依存もクラウドへの音声アップロードも不要です。",
+      "zh-CN": "基于 <code>whisper.cpp</code> 的本地音视频转录 MCP 服务器，适用于 Windows 10/11，不限硬件厂商，<strong>支持在 AMD、NVIDIA 和 Intel 硬件上使用 Vulkan GPU 加速</strong>，既不受 CUDA 绑定，也无需将音频上传到云端。",
+      "ko": "<code>whisper.cpp</code> 기반의 Windows 10/11용 로컬 오디오·비디오 전사 MCP 서버입니다. 하드웨어에 종속되지 않으며, <strong>AMD, NVIDIA, Intel 하드웨어에서의 Vulkan GPU 가속</strong>을 지원하여 CUDA 종속과 클라우드 오디오 업로드가 필요 없습니다.",
+      "fr": "Serveur MCP local de transcription audio et vidéo pour Windows 10/11, indépendant du matériel et fondé sur <code>whisper.cpp</code>, avec <strong>accélération GPU Vulkan sur matériel AMD, NVIDIA et Intel</strong> : ni dépendance à CUDA, ni envoi d'audio dans le cloud.",
+      "de": "Hardwareunabhängiger lokaler MCP-Server für Audio- und Videotranskription unter Windows 10/11 auf Basis von <code>whisper.cpp</code>, mit <strong>Vulkan-GPU-Beschleunigung auf Hardware von AMD, NVIDIA und Intel</strong>, ohne CUDA-Bindung und ohne Audio-Uploads in die Cloud.",
+      "es": "Servidor MCP local de transcripción de audio y vídeo para Windows 10/11, independiente del hardware y basado en <code>whisper.cpp</code>, con <strong>aceleración GPU Vulkan en hardware AMD, NVIDIA e Intel</strong>, sin dependencia de CUDA ni subidas de audio a la nube."
+    },
+    {
+      "en": "GPU Backend",
+      "ja": "GPUバックエンド",
+      "zh-CN": "GPU 后端",
+      "ko": "GPU 백엔드",
+      "fr": "Backend GPU",
+      "de": "GPU-Backend",
+      "es": "Backend de GPU"
+    },
+    {
+      "en": "Inference Model",
+      "ja": "推論モデル",
+      "zh-CN": "推理模式",
+      "ko": "추론 방식",
+      "fr": "Mode d'inférence",
+      "de": "Inferenzmodell",
+      "es": "Modelo de inferencia"
+    },
+    {
+      "en": "100% Local Audio",
+      "ja": "音声は100%ローカル処理",
+      "zh-CN": "音频 100% 本地处理",
+      "ko": "오디오 100% 로컬 처리",
+      "fr": "Audio 100 % local",
+      "de": "Audio zu 100 % lokal",
+      "es": "Audio 100 % local"
+    },
+    {
+      "en": "Documentation",
+      "ja": "ドキュメント",
+      "zh-CN": "文档",
+      "ko": "문서",
+      "fr": "Documentation",
+      "de": "Dokumentation",
+      "es": "Documentación"
+    },
+    {
+      "en": "11 Languages",
+      "ja": "11言語",
+      "zh-CN": "11 种语言",
+      "ko": "11개 언어",
+      "fr": "11 langues",
+      "de": "11 Sprachen",
+      "es": "11 idiomas"
+    },
+    {
+      "en": "License",
+      "ja": "ライセンス",
+      "zh-CN": "许可证",
+      "ko": "라이선스",
+      "fr": "Licence",
+      "de": "Lizenz",
+      "es": "Licencia"
+    },
+    {
+      "en": "MIT (Open Source)",
+      "ja": "MIT（オープンソース）",
+      "zh-CN": "MIT（开源）",
+      "ko": "MIT(오픈 소스)",
+      "fr": "MIT (code source ouvert)",
+      "de": "MIT (quelloffen)",
+      "es": "MIT (código abierto)"
+    },
+    {
+      "en": "<strong><code>whisper-windows-mcp</code> gives MCP-compatible AI clients fast, local-first speech-to-text, batch media transcription, subtitle generation, and audio extraction on Windows</strong> without uploading multi-gigabyte raw media files to external cloud APIs.",
+      "ja": "<strong><code>whisper-windows-mcp</code>は、MCP対応のAIクライアントに、ローカル優先の高速な音声テキスト変換、メディアの一括文字起こし、字幕生成、音声抽出をWindows上で提供します</strong>。数ギガバイトの未加工メディアファイルを外部のクラウドAPIにアップロードする必要はありません。",
+      "zh-CN": "<strong><code>whisper-windows-mcp</code> 让兼容 MCP 的 AI 客户端在 Windows 上获得快速、本地优先的语音转文字、媒体批量转录、字幕生成和音频提取功能</strong>，无需将数 GB 的原始媒体文件上传到外部云 API。",
+      "ko": "<strong><code>whisper-windows-mcp</code>는 MCP 호환 AI 클라이언트에 빠른 로컬 우선 음성-텍스트 변환, 미디어 일괄 전사, 자막 생성, 오디오 추출 기능을 Windows에서 제공합니다</strong>. 수 기가바이트의 원본 미디어 파일을 외부 클라우드 API에 업로드할 필요가 없습니다.",
+      "fr": "<strong><code>whisper-windows-mcp</code> apporte aux clients IA compatibles MCP, sous Windows, une reconnaissance vocale rapide et avant tout locale, la transcription de médias par lots, la génération de sous-titres et l'extraction audio</strong>, sans envoyer des fichiers bruts de plusieurs gigaoctets à des API cloud externes.",
+      "de": "<strong><code>whisper-windows-mcp</code> bietet MCP-kompatiblen KI-Clients unter Windows schnelle, vorrangig lokale Spracherkennung, Stapeltranskription von Medien, Untertitelerstellung und Audioextraktion</strong>, ohne mehrere Gigabyte große Rohdateien an externe Cloud-APIs hochzuladen.",
+      "es": "<strong><code>whisper-windows-mcp</code> ofrece a los clientes de IA compatibles con MCP, en Windows, conversión de voz a texto rápida y principalmente local, transcripción de medios por lotes, generación de subtítulos y extracción de audio</strong>, sin subir archivos en bruto de varios gigabytes a API externas en la nube."
+    },
+    {
+      "en": "<strong>Cross-Vendor Vulkan GPU Acceleration:</strong> Runs natively on AMD Radeon, NVIDIA GeForce/RTX, and Intel Arc/integrated GPUs via <code>whisper.cpp</code> Vulkan compute—no proprietary CUDA toolkit required.",
+      "ja": "<strong>ベンダーを問わないVulkan GPUアクセラレーション:</strong> <code>whisper.cpp</code>のVulkanコンピュートにより、AMD Radeon、NVIDIA GeForce/RTX、Intel Arc/内蔵GPUでネイティブに動作します。プロプライエタリなCUDAツールキットは不要です。",
+      "zh-CN": "<strong>跨厂商 Vulkan GPU 加速：</strong>通过 <code>whisper.cpp</code> 的 Vulkan 计算，在 AMD Radeon、NVIDIA GeForce/RTX 以及 Intel Arc/集成 GPU 上原生运行，无需专有的 CUDA 工具包。",
+      "ko": "<strong>제조사를 가리지 않는 Vulkan GPU 가속:</strong> <code>whisper.cpp</code>의 Vulkan 컴퓨트를 통해 AMD Radeon, NVIDIA GeForce/RTX, Intel Arc/내장 GPU에서 네이티브로 실행되며, 독점 CUDA 툴킷이 필요 없습니다.",
+      "fr": "<strong>Accélération GPU Vulkan multiconstructeur :</strong> fonctionne nativement sur les GPU AMD Radeon, NVIDIA GeForce/RTX et Intel Arc/intégrés grâce au calcul Vulkan de <code>whisper.cpp</code>, sans kit CUDA propriétaire.",
+      "de": "<strong>Herstellerübergreifende Vulkan-GPU-Beschleunigung:</strong> Läuft über Vulkan-Compute in <code>whisper.cpp</code> nativ auf AMD Radeon, NVIDIA GeForce/RTX sowie Intel Arc und integrierten Intel-GPUs, ohne proprietäres CUDA-Toolkit.",
+      "es": "<strong>Aceleración GPU Vulkan para varios fabricantes:</strong> se ejecuta de forma nativa en GPU AMD Radeon, NVIDIA GeForce/RTX e Intel Arc/integradas mediante el cómputo Vulkan de <code>whisper.cpp</code>, sin necesidad del kit propietario CUDA."
+    },
+    {
+      "en": "<strong>Persistent VRAM Model Hosting:</strong> Keeps loaded GGML/Whisper models resident in GPU memory across consecutive tool calls for rapid back-to-back transcription without repeated model reload overhead.",
+      "ja": "<strong>VRAMへのモデル常駐:</strong> 読み込んだGGML/Whisperモデルを連続するツール呼び出しの間もGPUメモリに保持し、モデルを再読み込みする負荷なしで、続けてすばやく文字起こしできます。",
+      "zh-CN": "<strong>模型常驻显存：</strong>在连续的工具调用之间，已加载的 GGML/Whisper 模型会一直保留在 GPU 显存中，可快速连续转录，无需反复重新加载模型。",
+      "ko": "<strong>VRAM 모델 상주:</strong> 불러온 GGML/Whisper 모델을 연속된 도구 호출 동안 GPU 메모리에 유지하여, 모델을 반복해서 다시 불러오는 부담 없이 빠르게 연속 전사할 수 있습니다.",
+      "fr": "<strong>Modèles maintenus en VRAM :</strong> les modèles GGML/Whisper chargés restent en mémoire GPU d'un appel d'outil à l'autre, pour enchaîner rapidement les transcriptions sans recharger le modèle à chaque fois.",
+      "de": "<strong>Dauerhaft im VRAM gehaltene Modelle:</strong> Geladene GGML-/Whisper-Modelle bleiben über aufeinanderfolgende Tool-Aufrufe hinweg im GPU-Speicher. So folgen Transkriptionen schnell aufeinander, ohne das Modell jedes Mal neu zu laden.",
+      "es": "<strong>Modelos residentes en VRAM:</strong> mantiene los modelos GGML/Whisper cargados en la memoria de la GPU entre llamadas consecutivas a herramientas, para encadenar transcripciones con rapidez sin tener que recargar el modelo cada vez."
+    },
+    {
+      "en": "<strong>Batch Media &amp; Subtitle Workflows:</strong> Transcribes standalone audio or extracts audio tracks from video containers into plain text, timestamped segments, SRT, and VTT subtitle files.",
+      "ja": "<strong>メディアの一括処理と字幕ワークフロー:</strong> 単体の音声、または動画コンテナから抽出した音声トラックを文字起こしし、プレーンテキスト、タイムスタンプ付きセグメント、SRTおよびVTT字幕ファイルとして出力します。",
+      "zh-CN": "<strong>媒体批处理与字幕工作流：</strong>转录独立音频，或从视频容器中提取音轨进行转录，输出纯文本、带时间戳的分段以及 SRT 和 VTT 字幕文件。",
+      "ko": "<strong>미디어 일괄 처리 및 자막 워크플로:</strong> 단독 오디오 또는 비디오 컨테이너에서 추출한 오디오 트랙을 전사하여 일반 텍스트, 타임스탬프가 포함된 구간, SRT 및 VTT 자막 파일로 출력합니다.",
+      "fr": "<strong>Traitement de médias par lots et sous-titrage :</strong> transcrit des fichiers audio ou les pistes audio extraites de conteneurs vidéo en texte brut, segments horodatés et fichiers de sous-titres SRT et VTT.",
+      "de": "<strong>Stapelverarbeitung von Medien und Untertiteln:</strong> Transkribiert einzelne Audiodateien oder aus Videocontainern extrahierte Tonspuren in Klartext, Segmente mit Zeitstempeln sowie SRT- und VTT-Untertiteldateien.",
+      "es": "<strong>Procesamiento de medios por lotes y subtítulos:</strong> transcribe audio independiente o pistas de audio extraídas de contenedores de vídeo a texto sin formato, segmentos con marcas de tiempo y archivos de subtítulos SRT y VTT."
+    },
+    {
+      "en": "2. Architecture &amp; Privacy Boundaries",
+      "ja": "2. アーキテクチャとプライバシーの境界",
+      "zh-CN": "2. 架构与隐私边界",
+      "ko": "2. 아키텍처 및 개인정보 보호 경계",
+      "fr": "2. Architecture et limites de confidentialité",
+      "de": "2. Architektur und Datenschutzgrenzen",
+      "es": "2. Arquitectura y límites de privacidad"
+    },
+    {
+      "en": "Raw media ingestion and speech inference happen strictly on local Windows hardware. Where transcripts flow into an external LLM client's context window, <code>whisper-windows-mcp</code> enforces explicit path confinement and client-side data-minimization gates.",
+      "ja": "未加工メディアの取り込みと音声推論は、必ずローカルのWindowsハードウェア上だけで行われます。文字起こし結果が外部LLMクライアントのコンテキストウィンドウに渡る場合、<code>whisper-windows-mcp</code>は明示的なパスの封じ込めと、クライアント側のデータ最小化ゲートを強制します。",
+      "zh-CN": "原始媒体读取和语音推理严格在本地 Windows 硬件上进行。当转录文本进入外部 LLM 客户端的上下文窗口时，<code>whisper-windows-mcp</code> 会强制执行明确的路径限制和客户端数据最小化闸门。",
+      "ko": "원본 미디어 입력과 음성 추론은 오직 로컬 Windows 하드웨어에서만 이루어집니다. 전사 결과가 외부 LLM 클라이언트의 컨텍스트 창으로 전달되는 경우, <code>whisper-windows-mcp</code>는 명시적인 경로 제한과 클라이언트 측 데이터 최소화 게이트를 강제합니다.",
+      "fr": "La lecture des médias bruts et l'inférence vocale se font exclusivement sur le matériel Windows local. Lorsque des transcriptions passent dans la fenêtre de contexte d'un client LLM externe, <code>whisper-windows-mcp</code> impose un confinement explicite des chemins et des étapes de minimisation des données côté client.",
+      "de": "Das Einlesen der Rohmedien und die Sprachinferenz erfolgen ausschließlich auf lokaler Windows-Hardware. Wenn Transkripte in das Kontextfenster eines externen LLM-Clients gelangen, erzwingt <code>whisper-windows-mcp</code> eine ausdrückliche Pfadbegrenzung und clientseitige Kontrollen zur Datenminimierung.",
+      "es": "La lectura de los medios en bruto y la inferencia de voz se realizan exclusivamente en el hardware Windows local. Cuando las transcripciones pasan a la ventana de contexto de un cliente LLM externo, <code>whisper-windows-mcp</code> impone un confinamiento explícito de rutas y controles de minimización de datos en el lado del cliente."
+    },
+    {
+      "en": "Capability &amp; Boundary",
+      "ja": "機能と境界",
+      "zh-CN": "能力与边界",
+      "ko": "기능 및 경계",
+      "fr": "Capacité et limite",
+      "de": "Funktion und Grenze",
+      "es": "Capacidad y límite"
+    },
+    {
+      "en": "Cloud Whisper APIs / Basic Wrappers",
+      "ja": "クラウドWhisper API / 簡易ラッパー",
+      "zh-CN": "云端 Whisper API / 基础封装",
+      "ko": "클라우드 Whisper API / 기본 래퍼",
+      "fr": "API Whisper cloud / wrappers basiques",
+      "de": "Cloud-Whisper-APIs / einfache Wrapper",
+      "es": "API de Whisper en la nube / wrappers básicos"
+    },
+    {
+      "en": "<strong>GPU Hardware Support</strong>",
+      "ja": "<strong>GPUハードウェア対応</strong>",
+      "zh-CN": "<strong>GPU 硬件支持</strong>",
+      "ko": "<strong>GPU 하드웨어 지원</strong>",
+      "fr": "<strong>Prise en charge des GPU</strong>",
+      "de": "<strong>GPU-Hardwareunterstützung</strong>",
+      "es": "<strong>Compatibilidad con GPU</strong>"
+    },
+    {
+      "en": "Cloud-only API fees or NVIDIA CUDA-only Python environments.",
+      "ja": "クラウド専用APIの利用料、またはNVIDIA CUDA専用のPython環境。",
+      "zh-CN": "仅限云端的 API 费用，或仅支持 NVIDIA CUDA 的 Python 环境。",
+      "ko": "클라우드 전용 API 요금 또는 NVIDIA CUDA 전용 Python 환경.",
+      "fr": "Frais d'API uniquement cloud ou environnements Python réservés à NVIDIA CUDA.",
+      "de": "Gebühren für reine Cloud-APIs oder Python-Umgebungen nur für NVIDIA CUDA.",
+      "es": "Tarifas de API solo en la nube o entornos de Python exclusivos para NVIDIA CUDA."
+    },
+    {
+      "en": "Unrestricted filesystem traversal across local and network drives.",
+      "ja": "ローカルドライブとネットワークドライブ全体への無制限のファイルシステムアクセス。",
+      "zh-CN": "可不受限制地遍历本地和网络驱动器上的文件系统。",
+      "ko": "로컬 및 네트워크 드라이브 전반에 대한 제한 없는 파일 시스템 탐색.",
+      "fr": "Parcours sans restriction du système de fichiers sur les lecteurs locaux et réseau.",
+      "de": "Uneingeschränkter Dateisystemzugriff über lokale Laufwerke und Netzlaufwerke hinweg.",
+      "es": "Recorrido sin restricciones del sistema de archivos en unidades locales y de red."
+    },
+    {
+      "en": "<strong>Transcript Egress Control</strong>",
+      "ja": "<strong>文字起こし結果の外部送信制御</strong>",
+      "zh-CN": "<strong>转录文本外传控制</strong>",
+      "ko": "<strong>전사 결과 외부 전송 제어</strong>",
+      "fr": "<strong>Contrôle de la sortie des transcriptions</strong>",
+      "de": "<strong>Kontrolle über ausgehende Transkripte</strong>",
+      "es": "<strong>Control de salida de las transcripciones</strong>"
+    },
+    {
+      "en": "Unfiltered transcript text returned automatically on every call.",
+      "ja": "呼び出しのたびに、フィルタリングされていない文字起こしテキストが自動的に返されます。",
+      "zh-CN": "每次调用都会自动返回未经过滤的转录文本。",
+      "ko": "호출할 때마다 필터링되지 않은 전사 텍스트가 자동으로 반환됩니다.",
+      "fr": "Texte de transcription non filtré renvoyé automatiquement à chaque appel.",
+      "de": "Ungefilterter Transkripttext wird bei jedem Aufruf automatisch zurückgegeben.",
+      "es": "Texto de transcripción sin filtrar devuelto automáticamente en cada llamada."
+    },
+    {
+      "en": "3. Documentation &amp; Source Repository",
+      "ja": "3. ドキュメントとソースリポジトリ",
+      "zh-CN": "3. 文档与源代码仓库",
+      "ko": "3. 문서 및 소스 저장소",
+      "fr": "3. Documentation et dépôt source",
+      "de": "3. Dokumentation und Quellcode-Repository",
+      "es": "3. Documentación y repositorio de código fuente"
+    },
+    {
+      "en": "Prebuilt releases, installation instructions, Vulkan device diagnostics, and complete documentation in all 11 languages are available directly on <a href=\"https://github.com\">GitHub ↗</a> and <a href=\"https://github.io\">GitHub Pages ↗</a>.",
+      "ja": "ビルド済みリリース、インストール手順、Vulkanデバイス診断、全11言語の完全なドキュメントは、<a href=\"https://github.com\">GitHub ↗</a>と<a href=\"https://github.io\">GitHub Pages ↗</a>で直接入手できます。",
+      "zh-CN": "预编译版本、安装说明、Vulkan 设备诊断以及全部 11 种语言的完整文档，可直接在 <a href=\"https://github.com\">GitHub ↗</a> 和 <a href=\"https://github.io\">GitHub Pages ↗</a> 上获取。",
+      "ko": "사전 빌드된 릴리스, 설치 안내, Vulkan 장치 진단, 11개 언어 전체 문서는 <a href=\"https://github.com\">GitHub ↗</a> 및 <a href=\"https://github.io\">GitHub Pages ↗</a>에서 바로 확인할 수 있습니다.",
+      "fr": "Les versions précompilées, les instructions d'installation, les diagnostics de périphériques Vulkan et la documentation complète dans les 11 langues sont disponibles directement sur <a href=\"https://github.com\">GitHub ↗</a> et <a href=\"https://github.io\">GitHub Pages ↗</a>.",
+      "de": "Vorkompilierte Releases, Installationsanleitungen, Vulkan-Gerätediagnosen und die vollständige Dokumentation in allen 11 Sprachen sind direkt auf <a href=\"https://github.com\">GitHub ↗</a> und <a href=\"https://github.io\">GitHub Pages ↗</a> verfügbar.",
+      "es": "Las versiones precompiladas, las instrucciones de instalación, los diagnósticos de dispositivos Vulkan y la documentación completa en los 11 idiomas están disponibles directamente en <a href=\"https://github.com\">GitHub ↗</a> y <a href=\"https://github.io\">GitHub Pages ↗</a>."
+    },
+    {
+      "en": "Custom Windows Vulkan &amp; Air-Gapped Audio Integrations",
+      "ja": "Windows Vulkanとエアギャップ環境向けのカスタム音声統合",
+      "zh-CN": "定制 Windows Vulkan 与物理隔离音频集成",
+      "ko": "맞춤형 Windows Vulkan 및 에어갭 오디오 통합",
+      "fr": "Intégrations audio sur mesure : Windows Vulkan et environnements isolés",
+      "de": "Individuelle Audiointegrationen für Windows Vulkan und Air-Gap-Umgebungen",
+      "es": "Integraciones de audio a medida para Windows Vulkan y entornos aislados"
+    },
+    {
+      "en": "<code>whisper-windows-mcp</code> is freely available under the <strong>MIT License</strong>. For custom enterprise Windows deployments, air-gapped local LLM pipeline integrations, or companion DCC tooling, contact <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
+      "ja": "<code>whisper-windows-mcp</code>は<strong>MIT License</strong>のもとで自由に利用できます。企業向けのカスタムWindows導入、エアギャップ環境でのローカルLLMパイプライン統合、DCC連携ツールについては、<a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>までご連絡ください。",
+      "zh-CN": "<code>whisper-windows-mcp</code> 依据 <strong>MIT License</strong> 免费提供。如需定制企业 Windows 部署、物理隔离的本地 LLM 管线集成或配套 DCC 工具，请联系 <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>。",
+      "ko": "<code>whisper-windows-mcp</code>는 <strong>MIT License</strong>에 따라 자유롭게 사용할 수 있습니다. 맞춤형 기업 Windows 배포, 에어갭 로컬 LLM 파이프라인 통합 또는 연동 DCC 도구에 관한 문의는 <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>로 연락해 주세요.",
+      "fr": "<code>whisper-windows-mcp</code> est disponible librement sous <strong>MIT License</strong>. Pour un déploiement Windows d'entreprise sur mesure, l'intégration de pipelines LLM locaux isolés du réseau ou des outils DCC complémentaires, écrivez à <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
+      "de": "<code>whisper-windows-mcp</code> ist unter der <strong>MIT License</strong> frei verfügbar. Für individuelle Windows-Bereitstellungen in Unternehmen, lokale LLM-Pipelines in Air-Gap-Umgebungen oder ergänzende DCC-Tools wenden Sie sich an <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>.",
+      "es": "<code>whisper-windows-mcp</code> está disponible libremente bajo la <strong>MIT License</strong>. Para despliegues empresariales de Windows a medida, integraciones de pipelines con LLM locales aislados de la red o herramientas DCC complementarias, escribe a <a href=\"mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry\">contact@shashin.studio</a>."
+    },
+    {
+      "en": "Technical overview for whisper-windows-mcp: hardware-agnostic local audio and video transcription on Windows via whisper.cpp and Vulkan GPU acceleration across AMD, NVIDIA, and Intel GPUs.",
+      "ja": "whisper-windows-mcpの技術概要: whisper.cppとVulkan GPUアクセラレーションによる、AMD、NVIDIA、Intel GPU対応の、ハードウェアを問わないWindows向けローカル音声・動画文字起こし。",
+      "zh-CN": "whisper-windows-mcp 技术概览：通过 whisper.cpp 和 Vulkan GPU 加速，在 Windows 上使用 AMD、NVIDIA 和 Intel GPU 进行不限硬件厂商的本地音视频转录。",
+      "ko": "whisper-windows-mcp 기술 개요: whisper.cpp와 AMD, NVIDIA, Intel GPU를 지원하는 Vulkan GPU 가속으로 Windows에서 실행되는, 하드웨어에 종속되지 않는 로컬 오디오·비디오 전사.",
+      "fr": "Présentation technique de whisper-windows-mcp : transcription audio et vidéo locale sous Windows, indépendante du matériel, avec whisper.cpp et l'accélération GPU Vulkan sur GPU AMD, NVIDIA et Intel.",
+      "de": "Technischer Überblick über whisper-windows-mcp: hardwareunabhängige lokale Audio- und Videotranskription unter Windows mit whisper.cpp und Vulkan-GPU-Beschleunigung auf GPUs von AMD, NVIDIA und Intel.",
+      "es": "Descripción técnica de whisper-windows-mcp: transcripción local de audio y vídeo en Windows, independiente del hardware, con whisper.cpp y aceleración GPU Vulkan en GPU AMD, NVIDIA e Intel."
+    },
+    {
+      "en": "About Shashin Studio LLC — Founder & Capabilities",
+      "ja": "Shashin Studio LLCについて — 創業者と事業内容",
+      "zh-CN": "关于 Shashin Studio LLC — 创始人与业务能力",
+      "ko": "Shashin Studio LLC 소개 — 설립자 & 역량",
+      "fr": "À propos de Shashin Studio LLC — Fondateur & savoir-faire",
+      "de": "Über Shashin Studio LLC — Gründer & Kompetenzen",
+      "es": "Acerca de Shashin Studio LLC — Fundador y capacidades"
+    },
+    {
+      "en": "Independent Montana R&D and media production studio combining zero-RCE Rust DCC tooling, Vulkan compute, and geospatial documentary cinematography.",
+      "ja": "ゼロRCEのRust製DCCツール、Vulkanコンピュート、地理空間ドキュメンタリー撮影を組み合わせた、モンタナ州の独立系研究開発・メディア制作スタジオ。",
+      "zh-CN": "位于蒙大拿州的独立研发与媒体制作工作室，融合零 RCE 的 Rust DCC 工具、Vulkan 计算与地理空间纪录片摄影。",
+      "ko": "제로 RCE Rust DCC 도구, Vulkan 컴퓨트, 지리공간 다큐멘터리 촬영을 결합한 몬태나주의 독립 연구개발 및 미디어 제작 스튜디오.",
+      "fr": "Studio indépendant de R&D et de production média du Montana, alliant outils DCC zéro RCE en Rust, calcul Vulkan et prise de vues documentaire géospatiale.",
+      "de": "Unabhängiges Studio für F&E und Medienproduktion in Montana, das Zero-RCE-DCC-Tools in Rust, Vulkan-Compute und Dokumentarfilm mit Geodaten verbindet.",
+      "es": "Estudio independiente de I+D y producción audiovisual de Montana que combina herramientas DCC sin RCE en Rust, cómputo Vulkan y cinematografía documental geoespacial."
+    },
+    {
+      "en": "Houdini 21 Rust Automation Bridge — Zero-RCE MCP Gateway",
+      "ja": "Houdini 21 Rustオートメーションブリッジ — ゼロRCE MCPゲートウェイ",
+      "zh-CN": "Houdini 21 Rust 自动化桥接 — 零 RCE MCP 网关",
+      "ko": "Houdini 21 Rust 자동화 브리지 — 제로 RCE MCP 게이트웨이",
+      "fr": "Pont d'automatisation Rust pour Houdini 21 — Passerelle MCP zéro RCE",
+      "de": "Rust-Automatisierungs-Bridge für Houdini 21 — Zero-RCE-MCP-Gateway",
+      "es": "Puente de automatización en Rust para Houdini 21 — Pasarela MCP sin RCE"
+    },
+    {
+      "en": "1,467 typed, schema-validated operations across Houdini 21 and Solaris/USD with zero arbitrary code execution by construction.",
+      "ja": "Houdini 21とSolaris/USDに対応する、型付き・スキーマ検証済みの1,467種のオペレーション。設計上、任意コード実行は一切ありません。",
+      "zh-CN": "覆盖 Houdini 21 与 Solaris/USD 的 1,467 个类型化、经模式验证的操作，从设计上杜绝任意代码执行。",
+      "ko": "Houdini 21과 Solaris/USD를 아우르는 1,467개의 타입 지정 및 스키마 검증 오퍼레이션. 설계상 임의 코드 실행이 전혀 없습니다.",
+      "fr": "1 467 opérations typées et validées par schéma pour Houdini 21 et Solaris/USD, sans aucune exécution de code arbitraire, par conception.",
+      "de": "1.467 typisierte, schemavalidierte Operationen für Houdini 21 und Solaris/USD, konstruktionsbedingt ohne jede Ausführung beliebigen Codes.",
+      "es": "1.467 operaciones tipadas y validadas por esquema en Houdini 21 y Solaris/USD, sin ejecución de código arbitrario por diseño."
+    },
+    {
+      "en": "Interactive 360° equirectangular aerial surveys and field photography from Dry Falls, Mount Hood, Meteor Crater, and Montana.",
+      "ja": "ドライフォールズ、フッド山、メテオ・クレーター、モンタナ州で撮影した、インタラクティブな360°エクイレクタングラー空撮調査とフィールド写真。",
+      "zh-CN": "来自干瀑布、胡德山、陨石坑和蒙大拿州的交互式 360° 等距柱状航拍勘测与实地摄影。",
+      "ko": "드라이 폴스, 후드산, 미티어 크레이터, 몬태나에서 촬영한 인터랙티브 360° 등장방형 항공 측량 및 현장 사진.",
+      "fr": "Relevés aériens équirectangulaires interactifs à 360° et photographie de terrain à Dry Falls, au mont Hood, à Meteor Crater et dans le Montana.",
+      "de": "Interaktive equirektangulare 360°-Luftaufnahmen und Feldfotografie von Dry Falls, Mount Hood, Meteor Crater und aus Montana.",
+      "es": "Levantamientos aéreos equirrectangulares interactivos de 360° y fotografía de campo de Dry Falls, el monte Hood, Meteor Crater y Montana."
+    },
+    {
+      "en": "TouchDesigner Rust Automation Bridge — Zero-RCE MCP Gateway",
+      "ja": "TouchDesigner Rustオートメーションブリッジ — ゼロRCE MCPゲートウェイ",
+      "zh-CN": "TouchDesigner Rust 自动化桥接 — 零 RCE MCP 网关",
+      "ko": "TouchDesigner Rust 자동화 브리지 — 제로 RCE MCP 게이트웨이",
+      "fr": "Pont d'automatisation Rust pour TouchDesigner — Passerelle MCP zéro RCE",
+      "de": "Rust-Automatisierungs-Bridge für TouchDesigner — Zero-RCE-MCP-Gateway",
+      "es": "Puente de automatización en Rust para TouchDesigner — Pasarela MCP sin RCE"
+    },
+    {
+      "en": "544 typed tools, schema-validated operations across TouchDesigner with zero arbitrary code execution by construction.",
+      "ja": "TouchDesignerに対応する、544種の型付きツールとスキーマ検証済みオペレーション。設計上、任意コード実行は一切ありません。",
+      "zh-CN": "面向 TouchDesigner 的 544 个类型化工具与经模式验证的操作，从设计上杜绝任意代码执行。",
+      "ko": "TouchDesigner를 위한 544개의 타입 지정 도구와 스키마 검증 오퍼레이션. 설계상 임의 코드 실행이 전혀 없습니다.",
+      "fr": "544 outils typés et opérations validées par schéma pour TouchDesigner, sans aucune exécution de code arbitraire, par conception.",
+      "de": "544 typisierte Tools und schemavalidierte Operationen für TouchDesigner, konstruktionsbedingt ohne jede Ausführung beliebigen Codes.",
+      "es": "544 herramientas tipadas y operaciones validadas por esquema en TouchDesigner, sin ejecución de código arbitrario por diseño."
+    },
+    {
+      "en": "Whisper Windows Vulkan MCP Server — Hardware-Agnostic Local Transcription",
+      "ja": "Whisper Windows Vulkan MCPサーバー — ハードウェアを問わないローカル文字起こし",
+      "zh-CN": "Whisper Windows Vulkan MCP 服务器 — 不限硬件厂商的本地转录",
+      "ko": "Whisper Windows Vulkan MCP 서버 — 하드웨어에 종속되지 않는 로컬 전사",
+      "fr": "Serveur MCP Whisper Windows Vulkan — Transcription locale indépendante du matériel",
+      "de": "Whisper Windows Vulkan MCP-Server — Hardwareunabhängige lokale Transkription",
+      "es": "Servidor MCP Whisper Windows Vulkan — Transcripción local independiente del hardware"
+    },
+    {
+      "en": "Local-first Windows audio and video transcription server powered by whisper.cpp and Vulkan GPU compute across AMD, NVIDIA, and Intel hardware.",
+      "ja": "whisper.cppとVulkan GPUコンピュートを採用し、AMD、NVIDIA、Intelのハードウェアで動作する、ローカル優先のWindows向け音声・動画文字起こしサーバー。",
+      "zh-CN": "由 whisper.cpp 和 Vulkan GPU 计算驱动的本地优先 Windows 音视频转录服务器，支持 AMD、NVIDIA 和 Intel 硬件。",
+      "ko": "whisper.cpp와 Vulkan GPU 컴퓨트를 기반으로 AMD, NVIDIA, Intel 하드웨어에서 실행되는 로컬 우선 Windows 오디오·비디오 전사 서버.",
+      "fr": "Serveur de transcription audio et vidéo pour Windows, avant tout local, fondé sur whisper.cpp et le calcul GPU Vulkan sur matériel AMD, NVIDIA et Intel.",
+      "de": "Vorrangig lokaler Windows-Server für Audio- und Videotranskription mit whisper.cpp und Vulkan-GPU-Compute auf Hardware von AMD, NVIDIA und Intel.",
+      "es": "Servidor de transcripción de audio y vídeo para Windows, principalmente local, basado en whisper.cpp y cómputo GPU Vulkan en hardware AMD, NVIDIA e Intel."
+    },
+    {
+      "en": "<strong>Full Documentation in 11 Languages:</strong> Ships with complete translated reference guides across English, Japanese, Chinese, Korean, French, German, Spanish, Portuguese, Ukrainian, Hindi, and Arabic.",
+      "ja": "<strong>11言語の完全なドキュメント:</strong> 英語、日本語、中国語、韓国語、フランス語、ドイツ語、スペイン語、ポルトガル語、ウクライナ語、ヒンディー語、アラビア語の完全なリファレンスガイドが付属します。",
+      "zh-CN": "<strong>11 种语言的完整文档：</strong>随附英语、日语、中文、韩语、法语、德语、西班牙语、葡萄牙语、乌克兰语、印地语和阿拉伯语的完整参考指南。",
+      "ko": "<strong>11개 언어로 된 전체 문서:</strong> 영어, 일본어, 중국어, 한국어, 프랑스어, 독일어, 스페인어, 포르투갈어, 우크라이나어, 힌디어, 아랍어로 번역된 전체 참조 가이드가 함께 제공됩니다.",
+      "fr": "<strong>Documentation complète en 11 langues :</strong> livré avec des guides de référence entièrement traduits en anglais, japonais, chinois, coréen, français, allemand, espagnol, portugais, ukrainien, hindi et arabe.",
+      "de": "<strong>Vollständige Dokumentation in 11 Sprachen:</strong> Enthält vollständig übersetzte Referenzhandbücher auf Englisch, Japanisch, Chinesisch, Koreanisch, Französisch, Deutsch, Spanisch, Portugiesisch, Ukrainisch, Hindi und Arabisch.",
+      "es": "<strong>Documentación completa en 11 idiomas:</strong> incluye guías de referencia completas traducidas al inglés, japonés, chino, coreano, francés, alemán, español, portugués, ucraniano, hindi y árabe."
+    },
+    {
+      "en": "<strong>Vendor-agnostic Vulkan compute</strong> across AMD, NVIDIA, and Intel GPUs on Windows 10/11 (zero CUDA lock-in).",
+      "ja": "Windows 10/11上のAMD、NVIDIA、Intel GPUで動作する<strong>ベンダーを問わないVulkanコンピュート</strong>（CUDAへの依存なし）。",
+      "zh-CN": "在 Windows 10/11 的 AMD、NVIDIA 和 Intel GPU 上运行的<strong>跨厂商 Vulkan 计算</strong>（不受 CUDA 绑定）。",
+      "ko": "Windows 10/11의 AMD, NVIDIA, Intel GPU에서 실행되는 <strong>제조사에 종속되지 않는 Vulkan 컴퓨트</strong>(CUDA 종속 없음).",
+      "fr": "<strong>Calcul Vulkan multiconstructeur</strong> sur GPU AMD, NVIDIA et Intel sous Windows 10/11 (aucune dépendance à CUDA).",
+      "de": "<strong>Herstellerunabhängiges Vulkan-Compute</strong> auf GPUs von AMD, NVIDIA und Intel unter Windows 10/11 (keine CUDA-Bindung).",
+      "es": "<strong>Cómputo Vulkan independiente del fabricante</strong> en GPU AMD, NVIDIA e Intel en Windows 10/11 (sin dependencia de CUDA)."
+    },
+    {
+      "en": "<strong>Model Lifecycle &amp; Latency</strong>",
+      "ja": "<strong>モデルのライフサイクルとレイテンシ</strong>",
+      "zh-CN": "<strong>模型生命周期与延迟</strong>",
+      "ko": "<strong>모델 수명 주기 및 지연 시간</strong>",
+      "fr": "<strong>Cycle de vie du modèle et latence</strong>",
+      "de": "<strong>Modell-Lebenszyklus und Latenz</strong>",
+      "es": "<strong>Ciclo de vida del modelo y latencia</strong>"
+    },
+    {
+      "en": "<strong>Persistent VRAM model hosting</strong> keeping loaded GGML models resident across consecutive tool calls.",
+      "ja": "<strong>モデルをVRAMに常駐</strong>。読み込んだGGMLモデルを、連続するツール呼び出しの間も保持します。",
+      "zh-CN": "<strong>模型常驻显存</strong>，在连续的工具调用之间保留已加载的 GGML 模型。",
+      "ko": "<strong>모델을 VRAM에 상주</strong>시켜 연속된 도구 호출 사이에도 로드된 GGML 모델을 유지합니다.",
+      "fr": "<strong>Maintien du modèle en VRAM</strong> : les modèles GGML chargés restent en mémoire d'un appel d'outil à l'autre.",
+      "de": "<strong>Dauerhaftes Vorhalten der Modelle im VRAM</strong>: Geladene GGML-Modelle bleiben über aufeinanderfolgende Tool-Aufrufe hinweg im Speicher.",
+      "es": "<strong>Modelos persistentes en VRAM</strong>: los modelos GGML cargados permanecen en memoria entre llamadas consecutivas a herramientas."
+    },
+    {
+      "en": "Reloads multi-gigabyte weights from disk on every single invocation.",
+      "ja": "呼び出しのたびに、数ギガバイトの重みをディスクから読み込み直します。",
+      "zh-CN": "每次调用都要从磁盘重新加载数 GB 的权重。",
+      "ko": "호출할 때마다 수 기가바이트의 가중치를 디스크에서 다시 불러옵니다.",
+      "fr": "Recharge plusieurs gigaoctets de poids depuis le disque à chaque appel.",
+      "de": "Lädt bei jedem einzelnen Aufruf mehrere Gigabyte an Gewichten neu von der Festplatte.",
+      "es": "Vuelve a cargar del disco varios gigabytes de pesos en cada llamada."
+    },
+    {
+      "en": "<strong>Media &amp; Video Ingestion</strong>",
+      "ja": "<strong>メディアと動画の取り込み</strong>",
+      "zh-CN": "<strong>媒体与视频读取</strong>",
+      "ko": "<strong>미디어 및 비디오 입력</strong>",
+      "fr": "<strong>Lecture des médias et vidéos</strong>",
+      "de": "<strong>Einlesen von Medien und Videos</strong>",
+      "es": "<strong>Lectura de medios y vídeo</strong>"
+    },
+    {
+      "en": "<strong>100% local file processing</strong> with native audio-track extraction from video containers and batch directory runs.",
+      "ja": "<strong>100%ローカルでのファイル処理</strong>。動画コンテナからの音声トラック抽出と、ディレクトリ単位の一括処理に標準対応します。",
+      "zh-CN": "<strong>100% 本地文件处理</strong>，原生支持从视频容器中提取音轨以及按目录批量处理。",
+      "ko": "<strong>100% 로컬 파일 처리</strong>. 비디오 컨테이너의 오디오 트랙 추출과 디렉터리 단위 일괄 처리를 기본 지원합니다.",
+      "fr": "<strong>Traitement des fichiers 100 % local</strong>, avec extraction native des pistes audio des conteneurs vidéo et traitement par lots de répertoires.",
+      "de": "<strong>100 % lokale Dateiverarbeitung</strong> mit nativer Extraktion von Tonspuren aus Videocontainern und Stapelverarbeitung ganzer Verzeichnisse.",
+      "es": "<strong>Procesamiento de archivos 100 % local</strong>, con extracción nativa de pistas de audio de contenedores de vídeo y procesamiento de directorios por lotes."
+    },
+    {
+      "en": "Uploads raw multi-gigabyte media to external servers or requires manual pre-splitting.",
+      "ja": "数ギガバイトの未加工メディアを外部サーバーにアップロードするか、事前に手作業で分割する必要があります。",
+      "zh-CN": "将数 GB 的原始媒体上传到外部服务器，或需要事先手动切分。",
+      "ko": "수 기가바이트의 원본 미디어를 외부 서버에 업로드하거나 미리 수동으로 분할해야 합니다.",
+      "fr": "Envoie des médias bruts de plusieurs gigaoctets à des serveurs externes ou exige un découpage manuel préalable.",
+      "de": "Lädt mehrere Gigabyte große Rohmedien auf externe Server hoch oder erfordert vorheriges manuelles Aufteilen.",
+      "es": "Sube medios en bruto de varios gigabytes a servidores externos o exige dividirlos antes a mano."
+    },
+    {
+      "en": "<strong>Output &amp; Subtitle Formats</strong>",
+      "ja": "<strong>出力形式と字幕形式</strong>",
+      "zh-CN": "<strong>输出与字幕格式</strong>",
+      "ko": "<strong>출력 및 자막 형식</strong>",
+      "fr": "<strong>Formats de sortie et de sous-titres</strong>",
+      "de": "<strong>Ausgabe- und Untertitelformate</strong>",
+      "es": "<strong>Formatos de salida y subtítulos</strong>"
+    },
+    {
+      "en": "<strong>Plain text, timestamped segments, SRT, and VTT</strong> generated deterministically in one workflow.",
+      "ja": "<strong>プレーンテキスト、タイムスタンプ付きセグメント、SRT、VTT</strong>を、1つのワークフローで決定論的に生成します。",
+      "zh-CN": "在同一工作流中以确定性方式生成<strong>纯文本、带时间戳的分段、SRT 和 VTT</strong>。",
+      "ko": "<strong>일반 텍스트, 타임스탬프가 포함된 구간, SRT, VTT</strong>를 하나의 워크플로에서 결정론적으로 생성합니다.",
+      "fr": "<strong>Texte brut, segments horodatés, SRT et VTT</strong> générés de façon déterministe en un seul flux de travail.",
+      "de": "<strong>Klartext, Segmente mit Zeitstempeln, SRT und VTT</strong>, deterministisch in einem einzigen Workflow erzeugt.",
+      "es": "<strong>Texto sin formato, segmentos con marcas de tiempo, SRT y VTT</strong> generados de forma determinista en un solo flujo de trabajo."
+    },
+    {
+      "en": "Raw unstructured text dumps requiring post-processing scripts.",
+      "ja": "後処理スクリプトが必要な、構造化されていない生テキストの出力。",
+      "zh-CN": "输出未经结构化的原始文本，还需要后处理脚本。",
+      "ko": "후처리 스크립트가 필요한 구조화되지 않은 원시 텍스트 출력.",
+      "fr": "Texte brut non structuré, à retraiter avec des scripts.",
+      "de": "Unstrukturierter Rohtext, der Skripte zur Nachbearbeitung erfordert.",
+      "es": "Volcados de texto sin estructura que requieren scripts de posprocesamiento."
+    },
+    {
+      "en": "<strong>Fail-closed path confinement</strong> restricting media reads and subtitle exports to approved directories.",
+      "ja": "<strong>フェイルクローズ型のパス封じ込め</strong>。メディアの読み取りと字幕の書き出しを、承認されたディレクトリに限定します。",
+      "zh-CN": "<strong>默认拒绝的路径限制</strong>，将媒体读取和字幕导出限定在已批准的目录内。",
+      "ko": "<strong>실패 시 차단하는 경로 제한</strong>으로 미디어 읽기와 자막 내보내기를 승인된 디렉터리로 한정합니다.",
+      "fr": "<strong>Confinement des chemins avec refus par défaut</strong>, qui limite la lecture des médias et l'export de sous-titres aux répertoires approuvés.",
+      "de": "<strong>Pfadbegrenzung, die im Zweifel blockiert</strong> und das Lesen von Medien sowie Untertitelexporte auf freigegebene Verzeichnisse beschränkt.",
+      "es": "<strong>Confinamiento de rutas con denegación por defecto</strong>, que limita la lectura de medios y la exportación de subtítulos a los directorios aprobados."
+    },
+    {
+      "en": "<strong>Metadata-only privacy mode &amp; client consent gates</strong> (pairable with local Ollama/LM Studio for air-gapped use).",
+      "ja": "<strong>メタデータのみのプライバシーモードとクライアント側の同意ゲート</strong>（ローカルのOllama/LM Studioと組み合わせて、エアギャップ環境でも利用可能）。",
+      "zh-CN": "<strong>仅元数据隐私模式与客户端同意闸门</strong>（可搭配本地 Ollama/LM Studio，用于物理隔离环境）。",
+      "ko": "<strong>메타데이터 전용 개인정보 보호 모드 및 클라이언트 동의 게이트</strong>(로컬 Ollama/LM Studio와 함께 에어갭 환경에서 사용 가능).",
+      "fr": "<strong>Mode de confidentialité limité aux métadonnées et étapes de consentement côté client</strong> (associable à Ollama/LM Studio en local pour un usage isolé du réseau).",
+      "de": "<strong>Datenschutzmodus nur mit Metadaten und clientseitige Einwilligungsabfragen</strong> (kombinierbar mit lokalem Ollama/LM Studio für Air-Gap-Umgebungen).",
+      "es": "<strong>Modo de privacidad solo con metadatos y controles de consentimiento en el cliente</strong> (combinable con Ollama/LM Studio locales para uso aislado de la red)."
+    },
+    {
+      "en": "<strong>International Documentation</strong>",
+      "ja": "<strong>多言語ドキュメント</strong>",
+      "zh-CN": "<strong>多语言文档</strong>",
+      "ko": "<strong>다국어 문서</strong>",
+      "fr": "<strong>Documentation internationale</strong>",
+      "de": "<strong>Internationale Dokumentation</strong>",
+      "es": "<strong>Documentación internacional</strong>"
+    },
+    {
+      "en": "<strong>Complete translated documentation across 11 languages</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "ja": "<strong>11言語に完全翻訳されたドキュメント</strong>（EN、JA、ZH、KO、FR、DE、ES、PT、UK、HI、AR）。",
+      "zh-CN": "<strong>完整翻译为 11 种语言的文档</strong>（EN、JA、ZH、KO、FR、DE、ES、PT、UK、HI、AR）。",
+      "ko": "<strong>11개 언어로 완전히 번역된 문서</strong>(EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "fr": "<strong>Documentation entièrement traduite en 11 langues</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "de": "<strong>Vollständig übersetzte Dokumentation in 11 Sprachen</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "es": "<strong>Documentación completa traducida a 11 idiomas</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR)."
+    },
+    {
+      "en": "English-only READMEs with sparse troubleshooting guides.",
+      "ja": "英語のみのREADMEと、内容の乏しいトラブルシューティングガイド。",
+      "zh-CN": "仅有英文 README，故障排除指南寥寥无几。",
+      "ko": "영어로만 된 README와 부실한 문제 해결 가이드.",
+      "fr": "README uniquement en anglais et guides de dépannage sommaires.",
+      "de": "READMEs nur auf Englisch mit spärlichen Anleitungen zur Fehlerbehebung.",
+      "es": "README solo en inglés con guías de resolución de problemas escasas."
+    }
+  ]
+}
