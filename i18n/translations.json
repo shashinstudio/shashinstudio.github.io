@@ -1,65 +1,65 @@
 {
   "about": {
-    "what": "Translations of all 6 pages of https://shashin.studio, read by /assets/i18n.js.",
-    "for": "Whoever maintains the site.",
-    "how_it_works": "English stays in the HTML. i18n.js adds a language selector to the nav. When a visitor picks another language, it loads this file and swaps each block of text whose English matches an entry in 'strings'. Text with no match stays in English, so nothing breaks when a page changes.",
-    "source_snapshot": "2026-12-28",
+    "what": "Translations of every page of https://shashin.studio.",
+    "how_it_works": "English stays in the HTML pages. After every change to main, GitHub runs i18n/build.py, which makes a real page for each language, such as /ja/about/. Each block of text whose English matches an entry in 'strings' is replaced. Text with no match stays in English, so nothing breaks when a page changes.",
     "review_status": "Machine translation by Claude, checked by script for tags, code, numbers and product names. Not yet read by native speakers. Have one read the licensing and security text before relying on it. The English text is the reference."
   },
   "maintain": {
-    "changing_english_text": "Change the HTML, then update the matching 'en' value here and its translations. 'en' must equal the element's innerHTML with runs of whitespace collapsed to one space (so & is written &amp;). For alt, title, aria-label and meta description it is the plain attribute value (so & stays &).",
-    "adding_a_language": "Add its code to every entry in 'strings', to 'languages', and to LANGS in i18n.js.",
-    "start_in_the_visitors_language": "Off by default. Set AUTO_DETECT to true in i18n.js to turn it on.",
+    "find_untranslated": "python3 i18n/build.py --check lists the English text that has no translation yet. The Publish site run on GitHub lists it too.",
+    "changing_english_text": "Change the HTML, then add an entry for the new English with its translations. 'en' is the content of the element with spaces and line breaks collapsed to one space (so & is written &amp;). For alt, title, aria-label and meta text it is the plain value.",
+    "changing_links": "Links can be changed freely in the HTML. Matching ignores everything inside an <a> tag, and the translated text uses the page's own links. Keep the links of a translation in the same order as in the English.",
+    "adding_a_page": "Add the English page as usual. Its language pages, sitemap entries and language menu are made automatically.",
+    "adding_a_language": "Add it to 'languages', and add its code to every entry in 'strings'.",
     "do_not_translate": [
       "Text inside <code>",
       "Product and operator names (SOP, DOP, LOP, COP, TOP, CHOP, VEX, Solaris, Copernicus, Pyro, Vellum and so on)",
       "The license name PolyForm Noncommercial License 1.0.0",
       "Email addresses and URLs"
     ],
-    "wire_only": "'Wire-only' means the AI builds and wires the node, but a person has to run it. Keep that meaning in every language.",
-    "search_engines": "This switches text in the browser, so search engines will mostly index the English. To rank in Japanese search, generate real pages such as /ja/ from these same strings and add hreflang links.",
-    "find_untranslated": {
-      "how": "Run this in the browser console on each page, with the selector on English. An empty list means everything is covered. Add anything it prints to 'strings', with all six translations.",
-      "console": "fetch(\"/assets/i18n.json\").then(r => r.json()).then(d => {\n  const n = s => s.replace(/\\s+/g, \" \").replace(/<a\\s[^>]*>/g, \"<a>\").trim(), have = new Set(d.strings.map(s => s.en).concat(d.kept_in_english).map(n)), out = new Set();\n  const add = s => { if (n(s) && !have.has(n(s))) out.add(n(s)); };\n  document.querySelectorAll(\"title, .nav-links a, .eyebrow, h1, h2, h3, p, li, .card-tags, .spec-label, .spec-val, th, td, figcaption, .card-footer a, .card-footer span, footer > span:first-child, footer a\").forEach(e => add(e.innerHTML));\n  [\"alt\", \"title\", \"aria-label\"].forEach(a => document.querySelectorAll(\"[\" + a + \"]:not(.lang-select)\").forEach(e => add(e.getAttribute(a))));\n  document.querySelectorAll('meta[name=\"description\"]').forEach(e => add(e.content));\n  console.log([...out]);\n  return [...out];\n});"
-    },
-    "changing_links": "Links can be changed freely in the HTML. Matching ignores everything inside an <a> tag, and the translated text uses the page's own links. Keep the links of a translation in the same order as in the English.",
-    "adding_a_page": "Add <script defer src=\"/assets/i18n.js\"></script> just before </head>, then use find_untranslated to list the text that needs translations."
+    "wire_only": "'Wire-only' means the AI builds and wires the node, but a person has to run it. Keep that meaning in every language."
   },
   "languages": [
     {
       "code": "en",
       "label": "English",
-      "english_name": "English"
+      "folder": "",
+      "locale": "en_US"
     },
     {
       "code": "ja",
       "label": "日本語",
-      "english_name": "Japanese"
+      "folder": "ja",
+      "locale": "ja_JP"
     },
     {
       "code": "zh-CN",
       "label": "简体中文",
-      "english_name": "Simplified Chinese"
+      "folder": "zh-cn",
+      "locale": "zh_CN"
     },
     {
       "code": "ko",
       "label": "한국어",
-      "english_name": "Korean"
+      "folder": "ko",
+      "locale": "ko_KR"
     },
     {
       "code": "fr",
       "label": "Français",
-      "english_name": "French"
+      "folder": "fr",
+      "locale": "fr_FR"
     },
     {
       "code": "de",
       "label": "Deutsch",
-      "english_name": "German"
+      "folder": "de",
+      "locale": "de_DE"
     },
     {
       "code": "es",
       "label": "Español",
-      "english_name": "Spanish"
+      "folder": "es",
+      "locale": "es_ES"
     }
   ],
   "kept_in_english": [
@@ -1924,15 +1924,6 @@
       "es": "<strong>Procesamiento de medios por lotes y subtítulos:</strong> transcribe audio independiente o pistas de audio extraídas de contenedores de vídeo a texto sin formato, segmentos con marcas de tiempo y archivos de subtítulos SRT y VTT."
     },
     {
-      "en": "<strong>Full Documentation in 11 Languages:</strong> Ships with complete translated reference guides across English, Japanese, Chinese, Korean, French, German, Spanish, Portuguese, Russian, Hindi, and Arabic.",
-      "ja": "<strong>11言語の完全なドキュメント:</strong> 英語、日本語、中国語、韓国語、フランス語、ドイツ語、スペイン語、ポルトガル語、ロシア語、ヒンディー語、アラビア語の完全なリファレンスガイドが付属します。",
-      "zh-CN": "<strong>11 种语言的完整文档：</strong>随附英语、日语、中文、韩语、法语、德语、西班牙语、葡萄牙语、俄语、印地语和阿拉伯语的完整参考指南。",
-      "ko": "<strong>11개 언어로 된 전체 문서:</strong> 영어, 일본어, 중국어, 한국어, 프랑스어, 독일어, 스페인어, 포르투갈어, 러시아어, 힌디어, 아랍어로 번역된 전체 참조 가이드가 함께 제공됩니다.",
-      "fr": "<strong>Documentation complète en 11 langues :</strong> livré avec des guides de référence entièrement traduits en anglais, japonais, chinois, coréen, français, allemand, espagnol, portugais, russe, hindi et arabe.",
-      "de": "<strong>Vollständige Dokumentation in 11 Sprachen:</strong> Enthält vollständig übersetzte Referenzhandbücher auf Englisch, Japanisch, Chinesisch, Koreanisch, Französisch, Deutsch, Spanisch, Portugiesisch, Russisch, Hindi und Arabisch.",
-      "es": "<strong>Documentación completa en 11 idiomas:</strong> incluye guías de referencia completas traducidas al inglés, japonés, chino, coreano, francés, alemán, español, portugués, ruso, hindi y árabe."
-    },
-    {
       "en": "2. Architecture &amp; Privacy Boundaries",
       "ja": "2. アーキテクチャとプライバシーの境界",
       "zh-CN": "2. 架构与隐私边界",
@@ -1978,15 +1969,6 @@
       "es": "<strong>Compatibilidad con GPU</strong>"
     },
     {
-      "en": "<strong>Vendor-agnostic Vulkan compute</strong> across AMD, NVIDIA, and Intel GPUs on Windows 10/11.",
-      "ja": "Windows 10/11上のAMD、NVIDIA、Intel GPUで動作する、<strong>ベンダーを問わないVulkanコンピュート</strong>。",
-      "zh-CN": "在 Windows 10/11 的 AMD、NVIDIA 和 Intel GPU 上实现<strong>不限厂商的 Vulkan 计算</strong>。",
-      "ko": "Windows 10/11의 AMD, NVIDIA, Intel GPU에서 동작하는 <strong>제조사에 종속되지 않는 Vulkan 컴퓨트</strong>.",
-      "fr": "<strong>Calcul Vulkan indépendant du constructeur</strong> sur GPU AMD, NVIDIA et Intel sous Windows 10/11.",
-      "de": "<strong>Herstellerunabhängiges Vulkan-Compute</strong> auf GPUs von AMD, NVIDIA und Intel unter Windows 10/11.",
-      "es": "<strong>Cómputo Vulkan independiente del fabricante</strong> en GPU AMD, NVIDIA e Intel con Windows 10/11."
-    },
-    {
       "en": "Cloud-only API fees or NVIDIA CUDA-only Python environments.",
       "ja": "クラウド専用APIの利用料、またはNVIDIA CUDA専用のPython環境。",
       "zh-CN": "仅限云端的 API 费用，或仅支持 NVIDIA CUDA 的 Python 环境。",
@@ -1994,42 +1976,6 @@
       "fr": "Frais d'API uniquement cloud ou environnements Python réservés à NVIDIA CUDA.",
       "de": "Gebühren für reine Cloud-APIs oder Python-Umgebungen nur für NVIDIA CUDA.",
       "es": "Tarifas de API solo en la nube o entornos de Python exclusivos para NVIDIA CUDA."
-    },
-    {
-      "en": "<strong>Media Ingestion</strong>",
-      "ja": "<strong>メディアの取り込み</strong>",
-      "zh-CN": "<strong>媒体读取</strong>",
-      "ko": "<strong>미디어 입력</strong>",
-      "fr": "<strong>Lecture des médias</strong>",
-      "de": "<strong>Einlesen von Medien</strong>",
-      "es": "<strong>Lectura de medios</strong>"
-    },
-    {
-      "en": "<strong>100% local file processing.</strong> Raw audio and video files never leave the workstation.",
-      "ja": "<strong>ファイル処理は100%ローカル。</strong>未加工の音声・動画ファイルがワークステーションの外に出ることはありません。",
-      "zh-CN": "<strong>文件 100% 本地处理。</strong>原始音视频文件绝不会离开工作站。",
-      "ko": "<strong>100% 로컬 파일 처리.</strong> 원본 오디오 및 비디오 파일은 워크스테이션을 벗어나지 않습니다.",
-      "fr": "<strong>Traitement des fichiers 100 % local.</strong> Les fichiers audio et vidéo bruts ne quittent jamais la station de travail.",
-      "de": "<strong>Dateiverarbeitung zu 100 % lokal.</strong> Audio- und Videorohdateien verlassen die Workstation nie.",
-      "es": "<strong>Procesamiento de archivos 100 % local.</strong> Los archivos de audio y vídeo en bruto nunca salen de la estación de trabajo."
-    },
-    {
-      "en": "Uploads full raw audio/video files to third-party servers.",
-      "ja": "未加工の音声・動画ファイル全体を第三者のサーバーにアップロードします。",
-      "zh-CN": "将完整的原始音视频文件上传到第三方服务器。",
-      "ko": "원본 오디오/비디오 파일 전체를 제3자 서버에 업로드합니다.",
-      "fr": "Envoie l'intégralité des fichiers audio/vidéo bruts à des serveurs tiers.",
-      "de": "Lädt vollständige Audio-/Videorohdateien auf Server Dritter hoch.",
-      "es": "Sube los archivos de audio/vídeo en bruto completos a servidores de terceros."
-    },
-    {
-      "en": "<strong>Fail-closed path confinement</strong> restricting reads and subtitle exports to approved directories.",
-      "ja": "<strong>フェイルクローズ型のパス封じ込め</strong>。読み取りと字幕の書き出しを、承認されたディレクトリに限定します。",
-      "zh-CN": "<strong>默认拒绝的路径限制</strong>，将读取和字幕导出限定在已批准的目录内。",
-      "ko": "<strong>실패 시 차단하는 경로 제한</strong>으로 읽기와 자막 내보내기를 승인된 디렉터리로 한정합니다.",
-      "fr": "<strong>Confinement des chemins avec refus par défaut</strong>, qui limite les lectures et l'export de sous-titres aux répertoires approuvés.",
-      "de": "<strong>Pfadbegrenzung, die im Zweifel blockiert</strong> und Lesezugriffe sowie Untertitelexporte auf freigegebene Verzeichnisse beschränkt.",
-      "es": "<strong>Confinamiento de rutas con denegación por defecto</strong>, que limita las lecturas y la exportación de subtítulos a los directorios aprobados."
     },
     {
       "en": "Unrestricted filesystem traversal across local and network drives.",
@@ -2048,15 +1994,6 @@
       "fr": "<strong>Contrôle de la sortie des transcriptions</strong>",
       "de": "<strong>Kontrolle über ausgehende Transkripte</strong>",
       "es": "<strong>Control de salida de las transcripciones</strong>"
-    },
-    {
-      "en": "<strong>Metadata-only privacy mode &amp; client consent gates</strong> (pairable with local Ollama/LM Studio clients for full air-gapped operation).",
-      "ja": "<strong>メタデータのみのプライバシーモードとクライアントの同意ゲート</strong>（ローカルのOllama/LM Studioクライアントと組み合わせれば、完全なエアギャップ運用が可能）。",
-      "zh-CN": "<strong>仅元数据隐私模式和客户端同意闸门</strong>（可搭配本地 Ollama/LM Studio 客户端，实现完全物理隔离运行）。",
-      "ko": "<strong>메타데이터 전용 개인정보 보호 모드 및 클라이언트 동의 게이트</strong>(로컬 Ollama/LM Studio 클라이언트와 함께 사용하면 완전한 에어갭 환경에서 운영 가능).",
-      "fr": "<strong>Mode confidentialité limité aux métadonnées et étapes de consentement côté client</strong> (associable à des clients locaux Ollama/LM Studio pour un fonctionnement totalement isolé du réseau).",
-      "de": "<strong>Datenschutzmodus nur mit Metadaten und Freigaben im Client</strong> (kombinierbar mit lokalen Ollama-/LM-Studio-Clients für vollständigen Air-Gap-Betrieb).",
-      "es": "<strong>Modo de privacidad de solo metadatos y controles de consentimiento en el cliente</strong> (combinable con clientes locales Ollama/LM Studio para un funcionamiento totalmente aislado de la red)."
     },
     {
       "en": "Unfiltered transcript text returned automatically on every call.",
@@ -2111,6 +2048,231 @@
       "fr": "Présentation technique de whisper-windows-mcp : transcription audio et vidéo locale sous Windows, indépendante du matériel, avec whisper.cpp et l'accélération GPU Vulkan sur GPU AMD, NVIDIA et Intel.",
       "de": "Technischer Überblick über whisper-windows-mcp: hardwareunabhängige lokale Audio- und Videotranskription unter Windows mit whisper.cpp und Vulkan-GPU-Beschleunigung auf GPUs von AMD, NVIDIA und Intel.",
       "es": "Descripción técnica de whisper-windows-mcp: transcripción local de audio y vídeo en Windows, independiente del hardware, con whisper.cpp y aceleración GPU Vulkan en GPU AMD, NVIDIA e Intel."
+    },
+    {
+      "en": "About Shashin Studio LLC — Founder & Capabilities",
+      "ja": "Shashin Studio LLCについて — 創業者と事業内容",
+      "zh-CN": "关于 Shashin Studio LLC — 创始人与业务能力",
+      "ko": "Shashin Studio LLC 소개 — 설립자 & 역량",
+      "fr": "À propos de Shashin Studio LLC — Fondateur & savoir-faire",
+      "de": "Über Shashin Studio LLC — Gründer & Kompetenzen",
+      "es": "Acerca de Shashin Studio LLC — Fundador y capacidades"
+    },
+    {
+      "en": "Independent Montana R&D and media production studio combining zero-RCE Rust DCC tooling, Vulkan compute, and geospatial documentary cinematography.",
+      "ja": "ゼロRCEのRust製DCCツール、Vulkanコンピュート、地理空間ドキュメンタリー撮影を組み合わせた、モンタナ州の独立系研究開発・メディア制作スタジオ。",
+      "zh-CN": "位于蒙大拿州的独立研发与媒体制作工作室，融合零 RCE 的 Rust DCC 工具、Vulkan 计算与地理空间纪录片摄影。",
+      "ko": "제로 RCE Rust DCC 도구, Vulkan 컴퓨트, 지리공간 다큐멘터리 촬영을 결합한 몬태나주의 독립 연구개발 및 미디어 제작 스튜디오.",
+      "fr": "Studio indépendant de R&D et de production média du Montana, alliant outils DCC zéro RCE en Rust, calcul Vulkan et prise de vues documentaire géospatiale.",
+      "de": "Unabhängiges Studio für F&E und Medienproduktion in Montana, das Zero-RCE-DCC-Tools in Rust, Vulkan-Compute und Dokumentarfilm mit Geodaten verbindet.",
+      "es": "Estudio independiente de I+D y producción audiovisual de Montana que combina herramientas DCC sin RCE en Rust, cómputo Vulkan y cinematografía documental geoespacial."
+    },
+    {
+      "en": "Houdini 21 Rust Automation Bridge — Zero-RCE MCP Gateway",
+      "ja": "Houdini 21 Rustオートメーションブリッジ — ゼロRCE MCPゲートウェイ",
+      "zh-CN": "Houdini 21 Rust 自动化桥接 — 零 RCE MCP 网关",
+      "ko": "Houdini 21 Rust 자동화 브리지 — 제로 RCE MCP 게이트웨이",
+      "fr": "Pont d'automatisation Rust pour Houdini 21 — Passerelle MCP zéro RCE",
+      "de": "Rust-Automatisierungs-Bridge für Houdini 21 — Zero-RCE-MCP-Gateway",
+      "es": "Puente de automatización en Rust para Houdini 21 — Pasarela MCP sin RCE"
+    },
+    {
+      "en": "1,467 typed, schema-validated operations across Houdini 21 and Solaris/USD with zero arbitrary code execution by construction.",
+      "ja": "Houdini 21とSolaris/USDに対応する、型付き・スキーマ検証済みの1,467種のオペレーション。設計上、任意コード実行は一切ありません。",
+      "zh-CN": "覆盖 Houdini 21 与 Solaris/USD 的 1,467 个类型化、经模式验证的操作，从设计上杜绝任意代码执行。",
+      "ko": "Houdini 21과 Solaris/USD를 아우르는 1,467개의 타입 지정 및 스키마 검증 오퍼레이션. 설계상 임의 코드 실행이 전혀 없습니다.",
+      "fr": "1 467 opérations typées et validées par schéma pour Houdini 21 et Solaris/USD, sans aucune exécution de code arbitraire, par conception.",
+      "de": "1.467 typisierte, schemavalidierte Operationen für Houdini 21 und Solaris/USD, konstruktionsbedingt ohne jede Ausführung beliebigen Codes.",
+      "es": "1.467 operaciones tipadas y validadas por esquema en Houdini 21 y Solaris/USD, sin ejecución de código arbitrario por diseño."
+    },
+    {
+      "en": "Interactive 360° equirectangular aerial surveys and field photography from Dry Falls, Mount Hood, Meteor Crater, and Montana.",
+      "ja": "ドライフォールズ、フッド山、メテオ・クレーター、モンタナ州で撮影した、インタラクティブな360°エクイレクタングラー空撮調査とフィールド写真。",
+      "zh-CN": "来自干瀑布、胡德山、陨石坑和蒙大拿州的交互式 360° 等距柱状航拍勘测与实地摄影。",
+      "ko": "드라이 폴스, 후드산, 미티어 크레이터, 몬태나에서 촬영한 인터랙티브 360° 등장방형 항공 측량 및 현장 사진.",
+      "fr": "Relevés aériens équirectangulaires interactifs à 360° et photographie de terrain à Dry Falls, au mont Hood, à Meteor Crater et dans le Montana.",
+      "de": "Interaktive equirektangulare 360°-Luftaufnahmen und Feldfotografie von Dry Falls, Mount Hood, Meteor Crater und aus Montana.",
+      "es": "Levantamientos aéreos equirrectangulares interactivos de 360° y fotografía de campo de Dry Falls, el monte Hood, Meteor Crater y Montana."
+    },
+    {
+      "en": "TouchDesigner Rust Automation Bridge — Zero-RCE MCP Gateway",
+      "ja": "TouchDesigner Rustオートメーションブリッジ — ゼロRCE MCPゲートウェイ",
+      "zh-CN": "TouchDesigner Rust 自动化桥接 — 零 RCE MCP 网关",
+      "ko": "TouchDesigner Rust 자동화 브리지 — 제로 RCE MCP 게이트웨이",
+      "fr": "Pont d'automatisation Rust pour TouchDesigner — Passerelle MCP zéro RCE",
+      "de": "Rust-Automatisierungs-Bridge für TouchDesigner — Zero-RCE-MCP-Gateway",
+      "es": "Puente de automatización en Rust para TouchDesigner — Pasarela MCP sin RCE"
+    },
+    {
+      "en": "544 typed tools, schema-validated operations across TouchDesigner with zero arbitrary code execution by construction.",
+      "ja": "TouchDesignerに対応する、544種の型付きツールとスキーマ検証済みオペレーション。設計上、任意コード実行は一切ありません。",
+      "zh-CN": "面向 TouchDesigner 的 544 个类型化工具与经模式验证的操作，从设计上杜绝任意代码执行。",
+      "ko": "TouchDesigner를 위한 544개의 타입 지정 도구와 스키마 검증 오퍼레이션. 설계상 임의 코드 실행이 전혀 없습니다.",
+      "fr": "544 outils typés et opérations validées par schéma pour TouchDesigner, sans aucune exécution de code arbitraire, par conception.",
+      "de": "544 typisierte Tools und schemavalidierte Operationen für TouchDesigner, konstruktionsbedingt ohne jede Ausführung beliebigen Codes.",
+      "es": "544 herramientas tipadas y operaciones validadas por esquema en TouchDesigner, sin ejecución de código arbitrario por diseño."
+    },
+    {
+      "en": "Whisper Windows Vulkan MCP Server — Hardware-Agnostic Local Transcription",
+      "ja": "Whisper Windows Vulkan MCPサーバー — ハードウェアを問わないローカル文字起こし",
+      "zh-CN": "Whisper Windows Vulkan MCP 服务器 — 不限硬件厂商的本地转录",
+      "ko": "Whisper Windows Vulkan MCP 서버 — 하드웨어에 종속되지 않는 로컬 전사",
+      "fr": "Serveur MCP Whisper Windows Vulkan — Transcription locale indépendante du matériel",
+      "de": "Whisper Windows Vulkan MCP-Server — Hardwareunabhängige lokale Transkription",
+      "es": "Servidor MCP Whisper Windows Vulkan — Transcripción local independiente del hardware"
+    },
+    {
+      "en": "Local-first Windows audio and video transcription server powered by whisper.cpp and Vulkan GPU compute across AMD, NVIDIA, and Intel hardware.",
+      "ja": "whisper.cppとVulkan GPUコンピュートを採用し、AMD、NVIDIA、Intelのハードウェアで動作する、ローカル優先のWindows向け音声・動画文字起こしサーバー。",
+      "zh-CN": "由 whisper.cpp 和 Vulkan GPU 计算驱动的本地优先 Windows 音视频转录服务器，支持 AMD、NVIDIA 和 Intel 硬件。",
+      "ko": "whisper.cpp와 Vulkan GPU 컴퓨트를 기반으로 AMD, NVIDIA, Intel 하드웨어에서 실행되는 로컬 우선 Windows 오디오·비디오 전사 서버.",
+      "fr": "Serveur de transcription audio et vidéo pour Windows, avant tout local, fondé sur whisper.cpp et le calcul GPU Vulkan sur matériel AMD, NVIDIA et Intel.",
+      "de": "Vorrangig lokaler Windows-Server für Audio- und Videotranskription mit whisper.cpp und Vulkan-GPU-Compute auf Hardware von AMD, NVIDIA und Intel.",
+      "es": "Servidor de transcripción de audio y vídeo para Windows, principalmente local, basado en whisper.cpp y cómputo GPU Vulkan en hardware AMD, NVIDIA e Intel."
+    },
+    {
+      "en": "<strong>Full Documentation in 11 Languages:</strong> Ships with complete translated reference guides across English, Japanese, Chinese, Korean, French, German, Spanish, Portuguese, Ukrainian, Hindi, and Arabic.",
+      "ja": "<strong>11言語の完全なドキュメント:</strong> 英語、日本語、中国語、韓国語、フランス語、ドイツ語、スペイン語、ポルトガル語、ウクライナ語、ヒンディー語、アラビア語の完全なリファレンスガイドが付属します。",
+      "zh-CN": "<strong>11 种语言的完整文档：</strong>随附英语、日语、中文、韩语、法语、德语、西班牙语、葡萄牙语、乌克兰语、印地语和阿拉伯语的完整参考指南。",
+      "ko": "<strong>11개 언어로 된 전체 문서:</strong> 영어, 일본어, 중국어, 한국어, 프랑스어, 독일어, 스페인어, 포르투갈어, 우크라이나어, 힌디어, 아랍어로 번역된 전체 참조 가이드가 함께 제공됩니다.",
+      "fr": "<strong>Documentation complète en 11 langues :</strong> livré avec des guides de référence entièrement traduits en anglais, japonais, chinois, coréen, français, allemand, espagnol, portugais, ukrainien, hindi et arabe.",
+      "de": "<strong>Vollständige Dokumentation in 11 Sprachen:</strong> Enthält vollständig übersetzte Referenzhandbücher auf Englisch, Japanisch, Chinesisch, Koreanisch, Französisch, Deutsch, Spanisch, Portugiesisch, Ukrainisch, Hindi und Arabisch.",
+      "es": "<strong>Documentación completa en 11 idiomas:</strong> incluye guías de referencia completas traducidas al inglés, japonés, chino, coreano, francés, alemán, español, portugués, ucraniano, hindi y árabe."
+    },
+    {
+      "en": "<strong>Vendor-agnostic Vulkan compute</strong> across AMD, NVIDIA, and Intel GPUs on Windows 10/11 (zero CUDA lock-in).",
+      "ja": "Windows 10/11上のAMD、NVIDIA、Intel GPUで動作する<strong>ベンダーを問わないVulkanコンピュート</strong>（CUDAへの依存なし）。",
+      "zh-CN": "在 Windows 10/11 的 AMD、NVIDIA 和 Intel GPU 上运行的<strong>跨厂商 Vulkan 计算</strong>（不受 CUDA 绑定）。",
+      "ko": "Windows 10/11의 AMD, NVIDIA, Intel GPU에서 실행되는 <strong>제조사에 종속되지 않는 Vulkan 컴퓨트</strong>(CUDA 종속 없음).",
+      "fr": "<strong>Calcul Vulkan multiconstructeur</strong> sur GPU AMD, NVIDIA et Intel sous Windows 10/11 (aucune dépendance à CUDA).",
+      "de": "<strong>Herstellerunabhängiges Vulkan-Compute</strong> auf GPUs von AMD, NVIDIA und Intel unter Windows 10/11 (keine CUDA-Bindung).",
+      "es": "<strong>Cómputo Vulkan independiente del fabricante</strong> en GPU AMD, NVIDIA e Intel en Windows 10/11 (sin dependencia de CUDA)."
+    },
+    {
+      "en": "<strong>Model Lifecycle &amp; Latency</strong>",
+      "ja": "<strong>モデルのライフサイクルとレイテンシ</strong>",
+      "zh-CN": "<strong>模型生命周期与延迟</strong>",
+      "ko": "<strong>모델 수명 주기 및 지연 시간</strong>",
+      "fr": "<strong>Cycle de vie du modèle et latence</strong>",
+      "de": "<strong>Modell-Lebenszyklus und Latenz</strong>",
+      "es": "<strong>Ciclo de vida del modelo y latencia</strong>"
+    },
+    {
+      "en": "<strong>Persistent VRAM model hosting</strong> keeping loaded GGML models resident across consecutive tool calls.",
+      "ja": "<strong>モデルをVRAMに常駐</strong>。読み込んだGGMLモデルを、連続するツール呼び出しの間も保持します。",
+      "zh-CN": "<strong>模型常驻显存</strong>，在连续的工具调用之间保留已加载的 GGML 模型。",
+      "ko": "<strong>모델을 VRAM에 상주</strong>시켜 연속된 도구 호출 사이에도 로드된 GGML 모델을 유지합니다.",
+      "fr": "<strong>Maintien du modèle en VRAM</strong> : les modèles GGML chargés restent en mémoire d'un appel d'outil à l'autre.",
+      "de": "<strong>Dauerhaftes Vorhalten der Modelle im VRAM</strong>: Geladene GGML-Modelle bleiben über aufeinanderfolgende Tool-Aufrufe hinweg im Speicher.",
+      "es": "<strong>Modelos persistentes en VRAM</strong>: los modelos GGML cargados permanecen en memoria entre llamadas consecutivas a herramientas."
+    },
+    {
+      "en": "Reloads multi-gigabyte weights from disk on every single invocation.",
+      "ja": "呼び出しのたびに、数ギガバイトの重みをディスクから読み込み直します。",
+      "zh-CN": "每次调用都要从磁盘重新加载数 GB 的权重。",
+      "ko": "호출할 때마다 수 기가바이트의 가중치를 디스크에서 다시 불러옵니다.",
+      "fr": "Recharge plusieurs gigaoctets de poids depuis le disque à chaque appel.",
+      "de": "Lädt bei jedem einzelnen Aufruf mehrere Gigabyte an Gewichten neu von der Festplatte.",
+      "es": "Vuelve a cargar del disco varios gigabytes de pesos en cada llamada."
+    },
+    {
+      "en": "<strong>Media &amp; Video Ingestion</strong>",
+      "ja": "<strong>メディアと動画の取り込み</strong>",
+      "zh-CN": "<strong>媒体与视频读取</strong>",
+      "ko": "<strong>미디어 및 비디오 입력</strong>",
+      "fr": "<strong>Lecture des médias et vidéos</strong>",
+      "de": "<strong>Einlesen von Medien und Videos</strong>",
+      "es": "<strong>Lectura de medios y vídeo</strong>"
+    },
+    {
+      "en": "<strong>100% local file processing</strong> with native audio-track extraction from video containers and batch directory runs.",
+      "ja": "<strong>100%ローカルでのファイル処理</strong>。動画コンテナからの音声トラック抽出と、ディレクトリ単位の一括処理に標準対応します。",
+      "zh-CN": "<strong>100% 本地文件处理</strong>，原生支持从视频容器中提取音轨以及按目录批量处理。",
+      "ko": "<strong>100% 로컬 파일 처리</strong>. 비디오 컨테이너의 오디오 트랙 추출과 디렉터리 단위 일괄 처리를 기본 지원합니다.",
+      "fr": "<strong>Traitement des fichiers 100 % local</strong>, avec extraction native des pistes audio des conteneurs vidéo et traitement par lots de répertoires.",
+      "de": "<strong>100 % lokale Dateiverarbeitung</strong> mit nativer Extraktion von Tonspuren aus Videocontainern und Stapelverarbeitung ganzer Verzeichnisse.",
+      "es": "<strong>Procesamiento de archivos 100 % local</strong>, con extracción nativa de pistas de audio de contenedores de vídeo y procesamiento de directorios por lotes."
+    },
+    {
+      "en": "Uploads raw multi-gigabyte media to external servers or requires manual pre-splitting.",
+      "ja": "数ギガバイトの未加工メディアを外部サーバーにアップロードするか、事前に手作業で分割する必要があります。",
+      "zh-CN": "将数 GB 的原始媒体上传到外部服务器，或需要事先手动切分。",
+      "ko": "수 기가바이트의 원본 미디어를 외부 서버에 업로드하거나 미리 수동으로 분할해야 합니다.",
+      "fr": "Envoie des médias bruts de plusieurs gigaoctets à des serveurs externes ou exige un découpage manuel préalable.",
+      "de": "Lädt mehrere Gigabyte große Rohmedien auf externe Server hoch oder erfordert vorheriges manuelles Aufteilen.",
+      "es": "Sube medios en bruto de varios gigabytes a servidores externos o exige dividirlos antes a mano."
+    },
+    {
+      "en": "<strong>Output &amp; Subtitle Formats</strong>",
+      "ja": "<strong>出力形式と字幕形式</strong>",
+      "zh-CN": "<strong>输出与字幕格式</strong>",
+      "ko": "<strong>출력 및 자막 형식</strong>",
+      "fr": "<strong>Formats de sortie et de sous-titres</strong>",
+      "de": "<strong>Ausgabe- und Untertitelformate</strong>",
+      "es": "<strong>Formatos de salida y subtítulos</strong>"
+    },
+    {
+      "en": "<strong>Plain text, timestamped segments, SRT, and VTT</strong> generated deterministically in one workflow.",
+      "ja": "<strong>プレーンテキスト、タイムスタンプ付きセグメント、SRT、VTT</strong>を、1つのワークフローで決定論的に生成します。",
+      "zh-CN": "在同一工作流中以确定性方式生成<strong>纯文本、带时间戳的分段、SRT 和 VTT</strong>。",
+      "ko": "<strong>일반 텍스트, 타임스탬프가 포함된 구간, SRT, VTT</strong>를 하나의 워크플로에서 결정론적으로 생성합니다.",
+      "fr": "<strong>Texte brut, segments horodatés, SRT et VTT</strong> générés de façon déterministe en un seul flux de travail.",
+      "de": "<strong>Klartext, Segmente mit Zeitstempeln, SRT und VTT</strong>, deterministisch in einem einzigen Workflow erzeugt.",
+      "es": "<strong>Texto sin formato, segmentos con marcas de tiempo, SRT y VTT</strong> generados de forma determinista en un solo flujo de trabajo."
+    },
+    {
+      "en": "Raw unstructured text dumps requiring post-processing scripts.",
+      "ja": "後処理スクリプトが必要な、構造化されていない生テキストの出力。",
+      "zh-CN": "输出未经结构化的原始文本，还需要后处理脚本。",
+      "ko": "후처리 스크립트가 필요한 구조화되지 않은 원시 텍스트 출력.",
+      "fr": "Texte brut non structuré, à retraiter avec des scripts.",
+      "de": "Unstrukturierter Rohtext, der Skripte zur Nachbearbeitung erfordert.",
+      "es": "Volcados de texto sin estructura que requieren scripts de posprocesamiento."
+    },
+    {
+      "en": "<strong>Fail-closed path confinement</strong> restricting media reads and subtitle exports to approved directories.",
+      "ja": "<strong>フェイルクローズ型のパス封じ込め</strong>。メディアの読み取りと字幕の書き出しを、承認されたディレクトリに限定します。",
+      "zh-CN": "<strong>默认拒绝的路径限制</strong>，将媒体读取和字幕导出限定在已批准的目录内。",
+      "ko": "<strong>실패 시 차단하는 경로 제한</strong>으로 미디어 읽기와 자막 내보내기를 승인된 디렉터리로 한정합니다.",
+      "fr": "<strong>Confinement des chemins avec refus par défaut</strong>, qui limite la lecture des médias et l'export de sous-titres aux répertoires approuvés.",
+      "de": "<strong>Pfadbegrenzung, die im Zweifel blockiert</strong> und das Lesen von Medien sowie Untertitelexporte auf freigegebene Verzeichnisse beschränkt.",
+      "es": "<strong>Confinamiento de rutas con denegación por defecto</strong>, que limita la lectura de medios y la exportación de subtítulos a los directorios aprobados."
+    },
+    {
+      "en": "<strong>Metadata-only privacy mode &amp; client consent gates</strong> (pairable with local Ollama/LM Studio for air-gapped use).",
+      "ja": "<strong>メタデータのみのプライバシーモードとクライアント側の同意ゲート</strong>（ローカルのOllama/LM Studioと組み合わせて、エアギャップ環境でも利用可能）。",
+      "zh-CN": "<strong>仅元数据隐私模式与客户端同意闸门</strong>（可搭配本地 Ollama/LM Studio，用于物理隔离环境）。",
+      "ko": "<strong>메타데이터 전용 개인정보 보호 모드 및 클라이언트 동의 게이트</strong>(로컬 Ollama/LM Studio와 함께 에어갭 환경에서 사용 가능).",
+      "fr": "<strong>Mode de confidentialité limité aux métadonnées et étapes de consentement côté client</strong> (associable à Ollama/LM Studio en local pour un usage isolé du réseau).",
+      "de": "<strong>Datenschutzmodus nur mit Metadaten und clientseitige Einwilligungsabfragen</strong> (kombinierbar mit lokalem Ollama/LM Studio für Air-Gap-Umgebungen).",
+      "es": "<strong>Modo de privacidad solo con metadatos y controles de consentimiento en el cliente</strong> (combinable con Ollama/LM Studio locales para uso aislado de la red)."
+    },
+    {
+      "en": "<strong>International Documentation</strong>",
+      "ja": "<strong>多言語ドキュメント</strong>",
+      "zh-CN": "<strong>多语言文档</strong>",
+      "ko": "<strong>다국어 문서</strong>",
+      "fr": "<strong>Documentation internationale</strong>",
+      "de": "<strong>Internationale Dokumentation</strong>",
+      "es": "<strong>Documentación internacional</strong>"
+    },
+    {
+      "en": "<strong>Complete translated documentation across 11 languages</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "ja": "<strong>11言語に完全翻訳されたドキュメント</strong>（EN、JA、ZH、KO、FR、DE、ES、PT、UK、HI、AR）。",
+      "zh-CN": "<strong>完整翻译为 11 种语言的文档</strong>（EN、JA、ZH、KO、FR、DE、ES、PT、UK、HI、AR）。",
+      "ko": "<strong>11개 언어로 완전히 번역된 문서</strong>(EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "fr": "<strong>Documentation entièrement traduite en 11 langues</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "de": "<strong>Vollständig übersetzte Dokumentation in 11 Sprachen</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR).",
+      "es": "<strong>Documentación completa traducida a 11 idiomas</strong> (EN, JA, ZH, KO, FR, DE, ES, PT, UK, HI, AR)."
+    },
+    {
+      "en": "English-only READMEs with sparse troubleshooting guides.",
+      "ja": "英語のみのREADMEと、内容の乏しいトラブルシューティングガイド。",
+      "zh-CN": "仅有英文 README，故障排除指南寥寥无几。",
+      "ko": "영어로만 된 README와 부실한 문제 해결 가이드.",
+      "fr": "README uniquement en anglais et guides de dépannage sommaires.",
+      "de": "READMEs nur auf Englisch mit spärlichen Anleitungen zur Fehlerbehebung.",
+      "es": "README solo en inglés con guías de resolución de problemas escasas."
     }
   ]
 }
