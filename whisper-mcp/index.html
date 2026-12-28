@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whisper Windows Vulkan MCP Server — Hardware-Agnostic Local Transcription | Shashin Studio LLC</title>
+  <meta name="description" content="Technical overview for whisper-windows-mcp: hardware-agnostic local audio and video transcription on Windows via whisper.cpp and Vulkan GPU acceleration across AMD, NVIDIA, and Intel GPUs." />
+  <link rel="canonical" href="https://shashin.studio" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+
+  <!-- Open Graph / Link Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Shashin Studio LLC" />
+  <meta property="og:title" content="Whisper Windows Vulkan MCP Server — Hardware-Agnostic Local Transcription" />
+  <meta property="og:description" content="Local-first Windows audio and video transcription server powered by whisper.cpp and Vulkan GPU compute across AMD, NVIDIA, and Intel hardware." />
+  <meta property="og:url" content="https://shashin.studio" />
+  <meta property="og:image" content="https://shashin.studio" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "whisper-windows-mcp",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows 10, Windows 11",
+    "programmingLanguage": "TypeScript, C++",
+    "author": { "@type": "Organization", "name": "Shashin Studio LLC" },
+    "codeRepository": "https://github.com",
+    "license": "https://opensource.org",
+    "description": "Hardware-agnostic local audio and video transcription MCP server for Windows powered by whisper.cpp with Vulkan GPU acceleration across AMD, NVIDIA, and Intel GPUs."
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/" class="brand">
+        <img src="/assets/logo.png" alt="Shashin Studio LLC" style="height: 26px; width: auto; vertical-align: middle; margin-right: 0.55rem; filter: drop-shadow(0 0 8px rgba(167, 139, 250, 0.28));" />
+        SHASHIN STUDIO <span>LLC</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Overview</a>
+        <a href="/houdini-bridge/">Houdini Bridge</a>
+        <a href="/touchdesigner-bridge/">TouchDesigner Bridge</a>
+        <a href="/whisper-mcp/" class="active">Whisper MCP</a>
+        <a href="/photography/">Photography</a>
+        <a href="/about/">About</a>
+      </div>
+    </nav>
+
+    <header>
+      <img src="/assets/logo.png" alt="写真スタジオ — Shashin Studio LLC" style="max-width: 320px; width: 100%; height: auto; display: block; margin-bottom: 1.25rem; filter: drop-shadow(0 0 14px rgba(167, 139, 250, 0.25));" />
+      <div class="eyebrow">Windows · Vulkan GPU Compute · Local Transcription</div>
+      <h1>Whisper Windows Vulkan MCP Server (<code>whisper-windows-mcp</code>)</h1>
+      <p class="lead">
+        A hardware-agnostic local audio and video transcription MCP server for Windows 10/11 built on <code>whisper.cpp</code> with <strong>Vulkan GPU acceleration across AMD, NVIDIA, and Intel hardware</strong>—eliminating CUDA lock-in and cloud audio uploads.
+      </p>
+      <div class="spec-grid">
+        <div class="spec-box">
+          <div class="spec-label">GPU Backend</div>
+          <div class="spec-val">Vulkan (AMD/NV/Intel)</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Inference Model</div>
+          <div class="spec-val">100% Local Audio</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">Documentation</div>
+          <div class="spec-val">11 Languages</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-label">License</div>
+          <div class="spec-val">MIT (Open Source)</div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. What It Does</h2>
+      <p>
+        <strong><code>whisper-windows-mcp</code> gives MCP-compatible AI clients fast, local-first speech-to-text, batch media transcription, subtitle generation, and audio extraction on Windows</strong> without uploading multi-gigabyte raw media files to external cloud APIs.
+      </p>
+      <ul class="clean-list">
+        <li><strong>Cross-Vendor Vulkan GPU Acceleration:</strong> Runs natively on AMD Radeon, NVIDIA GeForce/RTX, and Intel Arc/integrated GPUs via <code>whisper.cpp</code> Vulkan compute—no proprietary CUDA toolkit required.</li>
+        <li><strong>Persistent VRAM Model Hosting:</strong> Keeps loaded GGML/Whisper models resident in GPU memory across consecutive tool calls for rapid back-to-back transcription without repeated model reload overhead.</li>
+        <li><strong>Batch Media &amp; Subtitle Workflows:</strong> Transcribes standalone audio or extracts audio tracks from video containers into plain text, timestamped segments, SRT, and VTT subtitle files.</li>
+        <li><strong>Full Documentation in 11 Languages:</strong> Ships with complete translated reference guides across English, Japanese, Chinese, Korean, French, German, Spanish, Portuguese, Russian, Hindi, and Arabic.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Architecture &amp; Privacy Boundaries</h2>
+      <p>
+        Raw media ingestion and speech inference happen strictly on local Windows hardware. Where transcripts flow into an external LLM client's context window, <code>whisper-windows-mcp</code> enforces explicit path confinement and client-side data-minimization gates.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capability &amp; Boundary</th>
+              <th><code>whisper-windows-mcp</code></th>
+              <th>Cloud Whisper APIs / Basic Wrappers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>GPU Hardware Support</strong></td>
+              <td><strong>Vendor-agnostic Vulkan compute</strong> across AMD, NVIDIA, and Intel GPUs on Windows 10/11.</td>
+              <td>Cloud-only API fees or NVIDIA CUDA-only Python environments.</td>
+            </tr>
+            <tr>
+              <td><strong>Media Ingestion</strong></td>
+              <td><strong>100% local file processing.</strong> Raw audio and video files never leave the workstation.</td>
+              <td>Uploads full raw audio/video files to third-party servers.</td>
+            </tr>
+            <tr>
+              <td><strong>Filesystem Scope</strong></td>
+              <td><strong>Fail-closed path confinement</strong> restricting reads and subtitle exports to approved directories.</td>
+              <td>Unrestricted filesystem traversal across local and network drives.</td>
+            </tr>
+            <tr>
+              <td><strong>Transcript Egress Control</strong></td>
+              <td><strong>Metadata-only privacy mode &amp; client consent gates</strong> (pairable with local Ollama/LM Studio clients for full air-gapped operation).</td>
+              <td>Unfiltered transcript text returned automatically on every call.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Documentation &amp; Source Repository</h2>
+      <p>
+        Prebuilt releases, installation instructions, Vulkan device diagnostics, and complete documentation in all 11 languages are available directly on <a href="https://github.com">GitHub ↗</a> and <a href="https://github.io">GitHub Pages ↗</a>.
+      </p>
+    </section>
+
+    <section>
+      <div class="callout">
+        <h3>Custom Windows Vulkan &amp; Air-Gapped Audio Integrations</h3>
+        <p>
+          <code>whisper-windows-mcp</code> is freely available under the <strong>MIT License</strong>. For custom enterprise Windows deployments, air-gapped local LLM pipeline integrations, or companion DCC tooling, contact <a href="mailto:contact@shashin.studio?subject=Whisper%20Windows%20MCP%20Inquiry">contact@shashin.studio</a>.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Shashin Studio LLC · Montana, USA</span>
+      <span><a href="/">← Back to Shashin Studio</a> · <a href="mailto:contact@shashin.studio">contact@shashin.studio</a></span>
+    </footer>
+  </div>
+</body>
+</html>
