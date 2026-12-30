@@ -341,13 +341,13 @@
       "es": "Repositorios del autor"
     },
     {
-      "en": "Houdini 21 Rust Automation Bridge — Zero-RCE MCP Gateway | Shashin Studio LLC",
-      "ja": "Houdini 21 Rustオートメーションブリッジ — ゼロRCE MCPゲートウェイ | Shashin Studio LLC",
-      "zh-CN": "Houdini 21 Rust 自动化桥接 — 零 RCE MCP 网关 | Shashin Studio LLC",
-      "ko": "Houdini 21 Rust 자동화 브리지 — 제로 RCE MCP 게이트웨이 | Shashin Studio LLC",
-      "fr": "Pont d'automatisation Rust pour Houdini 21 — Passerelle MCP zéro RCE | Shashin Studio LLC",
-      "de": "Rust-Automatisierungs-Bridge für Houdini 21 — Zero-RCE-MCP-Gateway | Shashin Studio LLC",
-      "es": "Puente de automatización en Rust para Houdini 21 — Pasarela MCP sin RCE | Shashin Studio LLC"
+      "en": "Houdini MCP Server for Houdini 21, Rust, Zero-RCE | Shashin Studio LLC",
+      "ja": "Houdini 21向けHoudini MCPサーバー（Rust製・RCEゼロ） | Shashin Studio LLC",
+      "zh-CN": "Houdini MCP 服务器：适用于 Houdini 21，Rust 编写，零 RCE | Shashin Studio LLC",
+      "ko": "Houdini 21용 Houdini MCP 서버 (Rust, Zero-RCE) | Shashin Studio LLC",
+      "fr": "Serveur MCP Houdini pour Houdini 21, en Rust, zéro RCE | Shashin Studio LLC",
+      "de": "Houdini-MCP-Server für Houdini 21, in Rust, Zero-RCE | Shashin Studio LLC",
+      "es": "Servidor MCP de Houdini para Houdini 21, en Rust, cero RCE | Shashin Studio LLC"
     },
     {
       "en": "Technical and licensing brief for houdini-bridge-mcp: 1,467 typed Houdini 21 operations, zero arbitrary code execution, safe-VEX validation, DEM terrain pipeline, and AMD Radeon ProRender H21 support.",
