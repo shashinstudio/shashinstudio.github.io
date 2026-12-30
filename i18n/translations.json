@@ -76,7 +76,10 @@
     "Whisper MCP",
     "Vulkan (AMD/NV/Intel)",
     "<code>whisper-windows-mcp</code>",
-    "WINDOWS ROCM · RDNA2 · WAN 2.2 SVI"
+    "WINDOWS ROCM · RDNA2 · WAN 2.2 SVI",
+    "USD / Solaris",
+    "PDG / TOPs",
+    "APEX"
   ],
   "strings": [
     {
@@ -2337,6 +2340,1011 @@
       "fr": "Explorer la galerie →",
       "de": "Galerie ansehen →",
       "es": "Explorar la galería →"
+    },
+    {
+      "en": "See <a>how it compares with 105 other MCP servers and AI bridges for Houdini and Blender</a>, with links to the code.",
+      "ja": "<a>HoudiniとBlender向けの他の105のMCPサーバーおよびAIブリッジとの比較</a>もご覧ください。コードへのリンク付きです。",
+      "zh-CN": "查看<a>它与另外 105 个面向 Houdini 和 Blender 的 MCP 服务器及 AI 桥接的对比</a>，附代码链接。",
+      "ko": "<a>Houdini와 Blender용 다른 MCP 서버 및 AI 브리지 105개와의 비교</a>를 코드 링크와 함께 확인하세요.",
+      "fr": "Voir <a>la comparaison avec 105 autres serveurs MCP et ponts IA pour Houdini et Blender</a>, avec des liens vers le code.",
+      "de": "Siehe <a>den Vergleich mit 105 anderen MCP-Servern und KI-Brücken für Houdini und Blender</a>, mit Links zum Code.",
+      "es": "Consulta <a>la comparación con otros 105 servidores MCP y puentes de IA para Houdini y Blender</a>, con enlaces al código."
+    },
+    {
+      "en": "Houdini MCP Servers Compared: 105 Projects | Shashin Studio LLC",
+      "ja": "Houdini MCPサーバー比較: 105プロジェクト | Shashin Studio LLC",
+      "zh-CN": "Houdini MCP 服务器对比：105 个项目 | Shashin Studio LLC",
+      "ko": "Houdini MCP 서버 비교: 105개 프로젝트 | Shashin Studio LLC",
+      "fr": "Comparatif des serveurs MCP pour Houdini : 105 projets | Shashin Studio LLC",
+      "de": "Houdini-MCP-Server im Vergleich: 105 Projekte | Shashin Studio LLC",
+      "es": "Comparativa de servidores MCP para Houdini: 105 proyectos | Shashin Studio LLC"
+    },
+    {
+      "en": "houdini-bridge-mcp next to 105 other MCP servers and AI bridges for Houdini and Blender: safety, tools, real terrain and lidar, with links to the lines of code.",
+      "ja": "houdini-bridge-mcpと、HoudiniおよびBlender向けの他の105のMCPサーバー・AIブリッジを比較。安全性、ツール、実在の地形とLiDARを、該当するコード行へのリンク付きで掲載。",
+      "zh-CN": "houdini-bridge-mcp 与另外 105 个面向 Houdini 和 Blender 的 MCP 服务器及 AI 桥接的对比：安全性、工具、真实地形与激光雷达，并附对应代码行的链接。",
+      "ko": "houdini-bridge-mcp와 Houdini 및 Blender용 다른 MCP 서버 및 AI 브리지 105개의 비교: 안전성, 도구, 실제 지형과 라이다를 해당 코드 줄 링크와 함께 정리했습니다.",
+      "fr": "houdini-bridge-mcp face à 105 autres serveurs MCP et ponts IA pour Houdini et Blender : sécurité, outils, terrain réel et lidar, avec des liens vers les lignes de code.",
+      "de": "houdini-bridge-mcp neben 105 anderen MCP-Servern und KI-Brücken für Houdini und Blender: Sicherheit, Tools, echtes Gelände und Lidar, mit Links zu den Codezeilen.",
+      "es": "houdini-bridge-mcp junto a otros 105 servidores MCP y puentes de IA para Houdini y Blender: seguridad, herramientas, terreno real y lidar, con enlaces a las líneas de código."
+    },
+    {
+      "en": "Houdini MCP Servers Compared: 105 Projects",
+      "ja": "Houdini MCPサーバー比較: 105プロジェクト",
+      "zh-CN": "Houdini MCP 服务器对比：105 个项目",
+      "ko": "Houdini MCP 서버 비교: 105개 프로젝트",
+      "fr": "Comparatif des serveurs MCP pour Houdini : 105 projets",
+      "de": "Houdini-MCP-Server im Vergleich: 105 Projekte",
+      "es": "Comparativa de servidores MCP para Houdini: 105 proyectos"
+    },
+    {
+      "en": "Safety, tools, real terrain and lidar, checked in the source code of 105 projects, with links to the lines.",
+      "ja": "安全性、ツール、実在の地形とLiDARを、105プロジェクトのソースコードで確認。該当行へのリンク付き。",
+      "zh-CN": "安全性、工具、真实地形与激光雷达，均在 105 个项目的源代码中核对，并附对应代码行的链接。",
+      "ko": "안전성, 도구, 실제 지형과 라이다를 105개 프로젝트의 소스 코드에서 확인하고 해당 줄 링크를 달았습니다.",
+      "fr": "Sécurité, outils, terrain réel et lidar, vérifiés dans le code source de 105 projets, avec des liens vers les lignes.",
+      "de": "Sicherheit, Tools, echtes Gelände und Lidar, im Quellcode von 105 Projekten geprüft, mit Links zu den Zeilen.",
+      "es": "Seguridad, herramientas, terreno real y lidar, comprobados en el código fuente de 105 proyectos, con enlaces a las líneas."
+    },
+    {
+      "en": "Comparison · Code read on December 29, 2026",
+      "ja": "比較 · コード確認日: 2026年12月29日",
+      "zh-CN": "对比 · 代码阅读日期：2026年12月29日",
+      "ko": "비교 · 코드 확인일: 2026년 12월 29일",
+      "fr": "Comparatif · Code lu le 29 décembre 2026",
+      "de": "Vergleich · Code gelesen am 29. Dezember 2026",
+      "es": "Comparativa · Código leído el 29 de diciembre de 2026"
+    },
+    {
+      "en": "Houdini MCP Servers Compared",
+      "ja": "Houdini MCPサーバーの比較",
+      "zh-CN": "Houdini MCP 服务器对比",
+      "ko": "Houdini MCP 서버 비교",
+      "fr": "Comparatif des serveurs MCP pour Houdini",
+      "de": "Houdini-MCP-Server im Vergleich",
+      "es": "Comparativa de servidores MCP para Houdini"
+    },
+    {
+      "en": "<code>houdini-bridge-mcp</code> next to 105 other projects that connect an AI to Houdini or Blender: 68 for Houdini and 37 for Blender. Every \"yes\" and \"partly\" of the other projects links to the line of code or documentation behind it, so you can check it yourself.",
+      "ja": "<code>houdini-bridge-mcp</code>と、AIをHoudiniまたはBlenderにつなぐ他の105プロジェクト（Houdini向け68、Blender向け37）との比較です。他のプロジェクトの「はい」と「一部」には、すべて根拠となるコードまたはドキュメントの該当行へのリンクがあり、ご自身で確認できます。",
+      "zh-CN": "将 <code>houdini-bridge-mcp</code> 与另外 105 个把 AI 连接到 Houdini 或 Blender 的项目放在一起对比：其中 68 个面向 Houdini，37 个面向 Blender。其他项目的每个“是”和“部分”都链接到作为依据的代码行或文档，您可以自行核对。",
+      "ko": "<code>houdini-bridge-mcp</code>를 AI를 Houdini 또는 Blender에 연결하는 다른 프로젝트 105개(Houdini용 68개, Blender용 37개)와 나란히 비교합니다. 다른 프로젝트의 모든 \"예\"와 \"일부\"에는 근거가 되는 코드 줄이나 문서 링크가 있어 직접 확인할 수 있습니다.",
+      "fr": "<code>houdini-bridge-mcp</code> face à 105 autres projets qui relient une IA à Houdini ou à Blender : 68 pour Houdini et 37 pour Blender. Chaque « oui » et chaque « en partie » des autres projets renvoie à la ligne de code ou à la documentation correspondante, pour que vous puissiez vérifier vous-même.",
+      "de": "<code>houdini-bridge-mcp</code> neben 105 anderen Projekten, die eine KI mit Houdini oder Blender verbinden: 68 für Houdini und 37 für Blender. Jedes „ja“ und „teilweise“ der anderen Projekte ist mit der Codezeile oder Dokumentation dahinter verlinkt, sodass Sie es selbst prüfen können.",
+      "es": "<code>houdini-bridge-mcp</code> junto a otros 105 proyectos que conectan una IA con Houdini o Blender: 68 para Houdini y 37 para Blender. Cada «sí» y cada «en parte» de los demás proyectos enlaza a la línea de código o a la documentación que lo respalda, para que puedas comprobarlo por tu cuenta."
+    },
+    {
+      "en": "Projects Read",
+      "ja": "確認したプロジェクト",
+      "zh-CN": "已阅读的项目",
+      "ko": "확인한 프로젝트",
+      "fr": "Projets lus",
+      "de": "Gelesene Projekte",
+      "es": "Proyectos leídos"
+    },
+    {
+      "en": "Tools in houdini-bridge-mcp",
+      "ja": "houdini-bridge-mcpのツール数",
+      "zh-CN": "houdini-bridge-mcp 的工具数",
+      "ko": "houdini-bridge-mcp의 도구 수",
+      "fr": "Outils dans houdini-bridge-mcp",
+      "de": "Tools in houdini-bridge-mcp",
+      "es": "Herramientas en houdini-bridge-mcp"
+    },
+    {
+      "en": "1,467",
+      "fr": "1 467",
+      "de": "1.467",
+      "es": "1467"
+    },
+    {
+      "en": "Next Longest Houdini List",
+      "ja": "Houdini向けで次に多いツール数",
+      "zh-CN": "Houdini 项目中第二多的工具数",
+      "ko": "Houdini용 중 두 번째로 많은 도구 수",
+      "fr": "Deuxième plus longue liste pour Houdini",
+      "de": "Nächstlängste Houdini-Liste",
+      "es": "Segunda lista más larga para Houdini"
+    },
+    {
+      "en": "Houdini Projects That Run Any Code",
+      "ja": "任意のコードを実行するHoudiniプロジェクト",
+      "zh-CN": "可运行任意代码的 Houdini 项目",
+      "ko": "임의 코드를 실행하는 Houdini 프로젝트",
+      "fr": "Projets Houdini qui exécutent n'importe quel code",
+      "de": "Houdini-Projekte, die beliebigen Code ausführen",
+      "es": "Proyectos de Houdini que ejecutan cualquier código"
+    },
+    {
+      "en": "58 of 68",
+      "ja": "68件中58件",
+      "zh-CN": "68 个中的 58 个",
+      "ko": "68개 중 58개",
+      "fr": "58 sur 68",
+      "de": "58 von 68",
+      "es": "58 de 68"
+    },
+    {
+      "en": "1. The Short Answer",
+      "ja": "1. 結論",
+      "zh-CN": "1. 简短结论",
+      "ko": "1. 간단한 답",
+      "fr": "1. La réponse courte",
+      "de": "1. Die kurze Antwort",
+      "es": "1. La respuesta corta"
+    },
+    {
+      "en": "Three things in <code>houdini-bridge-mcp</code> that none of the other 105 projects has:",
+      "ja": "他の105プロジェクトのどれにもない、<code>houdini-bridge-mcp</code>の3つの特長:",
+      "zh-CN": "<code>houdini-bridge-mcp</code> 有三点是另外 105 个项目都不具备的：",
+      "ko": "다른 105개 프로젝트 중 어디에도 없는 <code>houdini-bridge-mcp</code>의 세 가지:",
+      "fr": "Trois choses que <code>houdini-bridge-mcp</code> possède et qu'aucun des 105 autres projets ne réunit :",
+      "de": "Drei Dinge in <code>houdini-bridge-mcp</code>, die keines der 105 anderen Projekte hat:",
+      "es": "Tres cosas de <code>houdini-bridge-mcp</code> que ninguno de los otros 105 proyectos tiene:"
+    },
+    {
+      "en": "<strong>All three safety walls at once.</strong> No tool that runs whatever code the AI writes, every file kept inside one working folder, and a session token on every request. 58 of the 68 Houdini projects let the AI run any code, and 8 of the 68 have a written security policy.",
+      "ja": "<strong>3つの安全の壁をすべて備えています。</strong>AIが書いたコードを何でも実行するツールはなく、すべてのファイルは1つの作業フォルダー内に収まり、すべてのリクエストにセッショントークンが必要です。Houdini向け68プロジェクトのうち58はAIに任意のコードの実行を許し、文書化されたセキュリティポリシーがあるのは68のうち8です。",
+      "zh-CN": "<strong>同时具备全部三道安全墙。</strong>没有可运行 AI 所写任意代码的工具，所有文件都限制在一个工作文件夹内，每个请求都需要会话令牌。68 个 Houdini 项目中有 58 个允许 AI 运行任意代码，有书面安全策略的为 68 个中的 8 个。",
+      "ko": "<strong>세 가지 안전장치를 모두 갖췄습니다.</strong> AI가 작성한 코드를 무엇이든 실행하는 도구가 없고, 모든 파일은 하나의 작업 폴더 안에만 있으며, 모든 요청에 세션 토큰이 필요합니다. Houdini 프로젝트 68개 중 58개는 AI가 임의 코드를 실행할 수 있게 하고, 문서화된 보안 정책이 있는 것은 68개 중 8개입니다.",
+      "fr": "<strong>Les trois barrières de sécurité à la fois.</strong> Aucun outil qui exécute n'importe quel code écrit par l'IA, tous les fichiers confinés dans un seul dossier de travail et un jeton de session exigé à chaque requête. 58 des 68 projets Houdini laissent l'IA exécuter n'importe quel code, et 8 sur 68 ont une politique de sécurité écrite.",
+      "de": "<strong>Alle drei Schutzmauern zugleich.</strong> Kein Tool, das jeden von der KI geschriebenen Code ausführt, alle Dateien in einem einzigen Arbeitsordner und ein Sitzungstoken bei jeder Anfrage. 58 der 68 Houdini-Projekte lassen die KI beliebigen Code ausführen, und 8 der 68 haben eine schriftliche Sicherheitsrichtlinie.",
+      "es": "<strong>Las tres barreras de seguridad a la vez.</strong> Ninguna herramienta que ejecute cualquier código que escriba la IA, todos los archivos dentro de una sola carpeta de trabajo y un token de sesión en cada petición. 58 de los 68 proyectos de Houdini dejan que la IA ejecute cualquier código, y 8 de los 68 tienen una política de seguridad escrita."
+    },
+    {
+      "en": "<strong>Real places, built in.</strong> It downloads real elevation for the coordinates you give it, and opens LAS, LAZ and E57 laser scans. Up to 1 m lidar in the United States, 0.5 m in the Netherlands and parts of France, 1 m in England, 5 m in Spain and parts of Australia, and 30 m worldwide.",
+      "ja": "<strong>実在の場所を標準で扱えます。</strong>指定した座標の実際の標高データをダウンロードし、LAS、LAZ、E57のレーザースキャンを開きます。米国では最高1 mのLiDAR、オランダとフランスの一部では0.5 m、イングランドでは1 m、スペインとオーストラリアの一部では5 m、全世界では30 mに対応します。",
+      "zh-CN": "<strong>内置真实地点。</strong>它会按您给出的坐标下载真实高程数据，并可打开 LAS、LAZ 和 E57 激光扫描文件。美国的激光雷达精度最高 1 m，荷兰和法国部分地区 0.5 m，英格兰 1 m，西班牙和澳大利亚部分地区 5 m，全球 30 m。",
+      "ko": "<strong>실제 장소를 기본으로 지원합니다.</strong> 지정한 좌표의 실제 고도 데이터를 다운로드하고 LAS, LAZ, E57 레이저 스캔을 엽니다. 미국은 최대 1 m 라이다, 네덜란드와 프랑스 일부는 0.5 m, 잉글랜드는 1 m, 스페인과 호주 일부는 5 m, 전 세계는 30 m입니다.",
+      "fr": "<strong>Des lieux réels, intégrés.</strong> Il télécharge l'altitude réelle pour les coordonnées que vous lui donnez et ouvre les scans laser LAS, LAZ et E57. Lidar jusqu'à 1 m aux États-Unis, 0,5 m aux Pays-Bas et dans certaines parties de la France, 1 m en Angleterre, 5 m en Espagne et dans certaines parties de l'Australie, et 30 m dans le monde entier.",
+      "de": "<strong>Echte Orte, fest eingebaut.</strong> Es lädt echte Höhendaten für die angegebenen Koordinaten herunter und öffnet Laserscans in LAS, LAZ und E57. Lidar mit bis zu 1 m in den USA, 0,5 m in den Niederlanden und Teilen Frankreichs, 1 m in England, 5 m in Spanien und Teilen Australiens und 30 m weltweit.",
+      "es": "<strong>Lugares reales, integrados.</strong> Descarga la elevación real de las coordenadas que le des y abre escaneos láser LAS, LAZ y E57. Lidar de hasta 1 m en Estados Unidos, 0,5 m en los Países Bajos y partes de Francia, 1 m en Inglaterra, 5 m en España y partes de Australia, y 30 m en todo el mundo."
+    },
+    {
+      "en": "<strong>The most ready-made tools.</strong> 1,467 typed tools, each with its own checked settings. The next longest list for Houdini has 324, and the longest for Blender has 765.",
+      "ja": "<strong>すぐに使えるツールが最多です。</strong>1,467の型付きツールがあり、それぞれに検証済みの設定があります。Houdini向けで次に多いものは324、Blender向けの最多は765です。",
+      "zh-CN": "<strong>现成工具最多。</strong>共有 1,467 个类型化工具，每个工具的设置都单独经过校验。Houdini 项目中第二多的有 324 个，Blender 项目中最多的有 765 个。",
+      "ko": "<strong>바로 쓸 수 있는 도구가 가장 많습니다.</strong> 타입 지정 도구가 1,467개이며, 각 도구의 설정은 따로 검증됩니다. Houdini용 중 두 번째로 많은 것은 324개, Blender용 중 가장 많은 것은 765개입니다.",
+      "fr": "<strong>Le plus grand nombre d'outils prêts à l'emploi.</strong> 1 467 outils typés, chacun avec ses propres réglages vérifiés. La deuxième plus longue liste pour Houdini en compte 324, et la plus longue pour Blender 765.",
+      "de": "<strong>Die meisten fertigen Tools.</strong> 1.467 typisierte Tools, jedes mit eigenen geprüften Einstellungen. Die nächstlängste Liste für Houdini hat 324, die längste für Blender 765.",
+      "es": "<strong>El mayor número de herramientas listas para usar.</strong> 1467 herramientas tipadas, cada una con sus propios ajustes comprobados. La segunda lista más larga para Houdini tiene 324, y la más larga para Blender, 765."
+    },
+    {
+      "en": "It also does the everyday work you would expect: it finds errors in the scene and says which node broke, reads a whole network with its wiring and changed settings, looks up node types and their real parameters, and puts its steps into Houdini's own undo list.",
+      "ja": "日常の作業にも対応します。シーンのエラーを見つけてどのノードが原因かを示し、配線と変更された設定を含めてネットワーク全体を読み取り、ノードタイプとその実際のパラメータを調べ、操作をHoudini本体の取り消し履歴に記録します。",
+      "zh-CN": "它也能完成您所期待的日常工作：找出场景中的错误并指出是哪个节点出了问题，读取整个网络及其连线和已更改的设置，查询节点类型及其真实参数，并将操作步骤写入 Houdini 自身的撤销列表。",
+      "ko": "일상적인 작업도 처리합니다. 씬의 오류를 찾아 어떤 노드가 문제인지 알려 주고, 연결과 변경된 설정을 포함해 네트워크 전체를 읽고, 노드 유형과 실제 파라미터를 조회하며, 작업 단계를 Houdini 자체의 실행 취소 목록에 기록합니다.",
+      "fr": "Il assure aussi le travail quotidien attendu : il trouve les erreurs de la scène et indique quel nœud est en cause, lit un réseau entier avec ses connexions et ses réglages modifiés, recherche les types de nœuds et leurs vrais paramètres, et inscrit ses étapes dans la liste d'annulation de Houdini.",
+      "de": "Auch die alltägliche Arbeit, die man erwartet, ist dabei: Es findet Fehler in der Szene und nennt den betroffenen Node, liest ein ganzes Netzwerk mit Verbindungen und geänderten Einstellungen, schlägt Node-Typen und ihre echten Parameter nach und schreibt seine Schritte in Houdinis eigene Rückgängig-Liste.",
+      "es": "También hace el trabajo diario que esperarías: encuentra errores en la escena y dice qué nodo falló, lee una red entera con sus conexiones y ajustes modificados, consulta los tipos de nodo y sus parámetros reales, y anota sus pasos en la propia lista de deshacer de Houdini."
+    },
+    {
+      "en": "2. Different by Design",
+      "ja": "2. 設計思想の違い",
+      "zh-CN": "2. 设计取向不同",
+      "ko": "2. 설계 방향의 차이",
+      "fr": "2. Différent par conception",
+      "de": "2. Bewusst anders",
+      "es": "2. Diferente por diseño"
+    },
+    {
+      "en": "Most of these projects give the AI a Python shell. That gives them reach. This bridge is built for people and studios who don't want an AI running its own code on their machines, and these choices follow from that.",
+      "ja": "これらのプロジェクトの多くは、AIにPythonシェルを渡します。それによってできることは広がります。このブリッジは、自分のマシンでAIに独自のコードを実行させたくない個人やスタジオのために作られており、以下の選択はそこから来ています。",
+      "zh-CN": "这些项目大多给 AI 一个 Python 命令行，这让它们能做的事情更多。本桥接面向不希望 AI 在自己机器上运行自写代码的个人和工作室，以下选择都由此而来。",
+      "ko": "이 프로젝트들은 대부분 AI에 Python 셸을 제공합니다. 그만큼 할 수 있는 일이 넓어집니다. 이 브리지는 자신의 컴퓨터에서 AI가 스스로 작성한 코드를 실행하는 것을 원하지 않는 개인과 스튜디오를 위해 만들어졌으며, 아래의 선택은 여기에서 비롯됩니다.",
+      "fr": "La plupart de ces projets donnent à l'IA un shell Python, ce qui étend leurs possibilités. Ce pont est conçu pour les personnes et les studios qui ne veulent pas qu'une IA exécute son propre code sur leurs machines, et les choix suivants en découlent.",
+      "de": "Die meisten dieser Projekte geben der KI eine Python-Shell. Das gibt ihnen Reichweite. Diese Brücke ist für Menschen und Studios gemacht, die nicht wollen, dass eine KI eigenen Code auf ihren Rechnern ausführt, und daraus ergeben sich diese Entscheidungen.",
+      "es": "La mayoría de estos proyectos dan a la IA una consola de Python. Eso les da alcance. Este puente está hecho para personas y estudios que no quieren que una IA ejecute su propio código en sus equipos, y de ahí vienen estas decisiones."
+    },
+    {
+      "en": "Choice",
+      "ja": "選択",
+      "zh-CN": "选择",
+      "ko": "선택",
+      "fr": "Choix",
+      "de": "Entscheidung",
+      "es": "Decisión"
+    },
+    {
+      "en": "Reason",
+      "ja": "理由",
+      "zh-CN": "原因",
+      "ko": "이유",
+      "fr": "Raison",
+      "de": "Grund",
+      "es": "Motivo"
+    },
+    {
+      "en": "<strong>A fixed list of tools</strong>",
+      "ja": "<strong>固定されたツール一覧</strong>",
+      "zh-CN": "<strong>固定的工具列表</strong>",
+      "ko": "<strong>고정된 도구 목록</strong>",
+      "fr": "<strong>Une liste d'outils fixe</strong>",
+      "de": "<strong>Eine feste Liste von Tools</strong>",
+      "es": "<strong>Una lista fija de herramientas</strong>"
+    },
+    {
+      "en": "The list is the safety line. An AI can't use something that isn't there. <a>Security policy</a>",
+      "ja": "この一覧が安全の境界線です。存在しないものをAIが使うことはできません。<a>セキュリティポリシー</a>",
+      "zh-CN": "这份列表就是安全边界。AI 无法使用不存在的东西。<a>安全策略</a>",
+      "ko": "이 목록이 안전 경계입니다. AI는 존재하지 않는 것을 사용할 수 없습니다. <a>보안 정책</a>",
+      "fr": "La liste est la limite de sécurité. Une IA ne peut pas utiliser ce qui n'existe pas. <a>Politique de sécurité</a>",
+      "de": "Die Liste ist die Sicherheitsgrenze. Eine KI kann nichts benutzen, was es nicht gibt. <a>Sicherheitsrichtlinie</a>",
+      "es": "La lista es el límite de seguridad. Una IA no puede usar algo que no existe. <a>Política de seguridad</a>"
+    },
+    {
+      "en": "<strong>A person starts the final render</strong>",
+      "ja": "<strong>最終レンダーは人間が開始</strong>",
+      "zh-CN": "<strong>最终渲染由人启动</strong>",
+      "ko": "<strong>최종 렌더는 사람이 시작</strong>",
+      "fr": "<strong>Une personne lance le rendu final</strong>",
+      "de": "<strong>Ein Mensch startet das finale Rendering</strong>",
+      "es": "<strong>Una persona inicia el render final</strong>"
+    },
+    {
+      "en": "The AI builds the render setup and makes previews. A person decides when the machine goes to work. <a>README</a>",
+      "ja": "AIはレンダー設定を組み立て、プレビューを作ります。マシンをいつ動かすかは人間が決めます。<a>README</a>",
+      "zh-CN": "AI 搭建渲染设置并制作预览，由人决定机器何时开始工作。<a>README</a>",
+      "ko": "AI는 렌더 설정을 구성하고 미리보기를 만듭니다. 컴퓨터가 언제 작업을 시작할지는 사람이 결정합니다. <a>README</a>",
+      "fr": "L'IA prépare la configuration du rendu et produit des aperçus. Une personne décide quand la machine se met au travail. <a>README</a>",
+      "de": "Die KI baut das Render-Setup und erstellt Vorschauen. Ein Mensch entscheidet, wann der Rechner loslegt. <a>README</a>",
+      "es": "La IA prepara la configuración del render y hace vistas previas. Una persona decide cuándo se pone a trabajar el equipo. <a>README</a>"
+    },
+    {
+      "en": "<strong>Wrangles are off until a person turns them on</strong>",
+      "ja": "<strong>Wrangleは人間が有効にするまでオフ</strong>",
+      "zh-CN": "<strong>Wrangle 默认关闭，由人开启</strong>",
+      "ko": "<strong>Wrangle은 사람이 켤 때까지 꺼짐</strong>",
+      "fr": "<strong>Les wrangles sont désactivés jusqu'à ce qu'une personne les active</strong>",
+      "de": "<strong>Wrangles sind aus, bis ein Mensch sie einschaltet</strong>",
+      "es": "<strong>Los wrangles están desactivados hasta que una persona los activa</strong>"
+    },
+    {
+      "en": "Once on, only a checked, safe part of VEX gets through. <a>README</a>",
+      "ja": "有効にしても、通るのは検証済みの安全な範囲のVEXだけです。<a>README</a>",
+      "zh-CN": "开启后，也只有经过校验的安全 VEX 部分可以通过。<a>README</a>",
+      "ko": "켠 뒤에도 검증된 안전한 범위의 VEX만 통과합니다. <a>README</a>",
+      "fr": "Une fois activés, seule une partie sûre et vérifiée de VEX est acceptée. <a>README</a>",
+      "de": "Auch dann kommt nur ein geprüfter, sicherer Teil von VEX durch. <a>README</a>",
+      "es": "Una vez activados, solo pasa una parte segura y comprobada de VEX. <a>README</a>"
+    },
+    {
+      "en": "<strong>The work happens in front of you</strong>",
+      "ja": "<strong>作業は目の前で進みます</strong>",
+      "zh-CN": "<strong>工作就在您眼前进行</strong>",
+      "ko": "<strong>작업이 눈앞에서 진행됩니다</strong>",
+      "fr": "<strong>Le travail se fait sous vos yeux</strong>",
+      "de": "<strong>Die Arbeit geschieht vor Ihren Augen</strong>",
+      "es": "<strong>El trabajo ocurre delante de ti</strong>"
+    },
+    {
+      "en": "Each node appears in the open Houdini session, and each call shows up in a live log. <a>README</a>",
+      "ja": "各ノードは開いているHoudiniセッションに現れ、各呼び出しはライブログに表示されます。<a>README</a>",
+      "zh-CN": "每个节点都会出现在打开的 Houdini 会话中，每次调用都会显示在实时日志里。<a>README</a>",
+      "ko": "각 노드는 열려 있는 Houdini 세션에 나타나고, 각 호출은 실시간 로그에 표시됩니다. <a>README</a>",
+      "fr": "Chaque nœud apparaît dans la session Houdini ouverte, et chaque appel s'affiche dans un journal en direct. <a>README</a>",
+      "de": "Jeder Node erscheint in der offenen Houdini-Sitzung, und jeder Aufruf steht in einem Live-Protokoll. <a>README</a>",
+      "es": "Cada nodo aparece en la sesión de Houdini abierta y cada llamada se muestra en un registro en vivo. <a>README</a>"
+    },
+    {
+      "en": "<strong>Depth where artists spend their day</strong>",
+      "ja": "<strong>アーティストが日々使う領域を深く</strong>",
+      "zh-CN": "<strong>深耕艺术家的日常领域</strong>",
+      "ko": "<strong>아티스트가 매일 쓰는 영역을 깊이 있게</strong>",
+      "fr": "<strong>De la profondeur là où les artistes passent leurs journées</strong>",
+      "de": "<strong>Tiefe dort, wo Artists ihren Tag verbringen</strong>",
+      "es": "<strong>Profundidad donde los artistas pasan el día</strong>"
+    },
+    {
+      "en": "Modeling, compositing, simulation, characters and terrain come first. PDG is left out, and Solaris is kept small. <a>README</a>",
+      "ja": "モデリング、コンポジット、シミュレーション、キャラクター、地形を優先しています。PDGは対象外とし、Solarisは小規模にとどめています。<a>README</a>",
+      "zh-CN": "优先覆盖建模、合成、模拟、角色和地形。PDG 不在范围内，Solaris 保持精简。<a>README</a>",
+      "ko": "모델링, 합성, 시뮬레이션, 캐릭터, 지형을 우선합니다. PDG는 제외했고 Solaris는 작게 유지합니다. <a>README</a>",
+      "fr": "La modélisation, le compositing, la simulation, les personnages et le terrain passent en premier. PDG est laissé de côté et Solaris reste réduit. <a>README</a>",
+      "de": "Modeling, Compositing, Simulation, Charaktere und Gelände kommen zuerst. PDG ist ausgelassen, und Solaris ist klein gehalten. <a>README</a>",
+      "es": "El modelado, la composición, la simulación, los personajes y el terreno van primero. PDG queda fuera y Solaris se mantiene pequeño. <a>README</a>"
+    },
+    {
+      "en": "3. The Count",
+      "ja": "3. 集計",
+      "zh-CN": "3. 统计",
+      "ko": "3. 집계",
+      "fr": "3. Le décompte",
+      "de": "3. Die Zählung",
+      "es": "3. El recuento"
+    },
+    {
+      "en": "How many of the 68 other Houdini projects have each thing. \"Partly\" often means that it only works through a general tool that makes any node, or through Python. A few points couldn't be settled from the code, so some rows add up to less than 68.",
+      "ja": "他のHoudini向け68プロジェクトのうち、各機能を備えている数です。「一部」は多くの場合、任意のノードを作る汎用ツールまたはPythonを通してのみ可能という意味です。コードから判断できなかった点もあるため、合計が68に満たない行があります。",
+      "zh-CN": "另外 68 个 Houdini 项目中具备各项功能的数量。“部分”通常表示只能通过可创建任意节点的通用工具或通过 Python 实现。少数几点无法从代码中确定，因此有些行的合计不足 68。",
+      "ko": "다른 Houdini 프로젝트 68개 중 각 항목을 갖춘 수입니다. \"일부\"는 대개 임의의 노드를 만드는 범용 도구나 Python을 통해서만 가능하다는 뜻입니다. 코드만으로 판단할 수 없는 항목이 몇 가지 있어 합계가 68보다 적은 행도 있습니다.",
+      "fr": "Combien des 68 autres projets Houdini disposent de chaque élément. « En partie » signifie souvent que cela ne fonctionne que par un outil général capable de créer n'importe quel nœud, ou par Python. Quelques points n'ont pas pu être tranchés à partir du code, si bien que certaines lignes totalisent moins de 68.",
+      "de": "Wie viele der 68 anderen Houdini-Projekte die einzelnen Punkte haben. „Teilweise“ bedeutet oft, dass es nur über ein allgemeines Tool geht, das jeden Node erstellt, oder über Python. Einige Punkte ließen sich aus dem Code nicht klären, daher ergeben manche Zeilen weniger als 68.",
+      "es": "Cuántos de los otros 68 proyectos de Houdini tienen cada cosa. «En parte» suele significar que solo funciona mediante una herramienta general que crea cualquier nodo, o mediante Python. Algunos puntos no se pudieron resolver a partir del código, así que algunas filas suman menos de 68."
+    },
+    {
+      "en": "Feature",
+      "ja": "機能",
+      "zh-CN": "功能",
+      "ko": "기능",
+      "fr": "Fonction",
+      "de": "Funktion",
+      "es": "Función"
+    },
+    {
+      "en": "Others: yes",
+      "ja": "他: はい",
+      "zh-CN": "其他项目：是",
+      "ko": "다른 프로젝트: 예",
+      "fr": "Autres : oui",
+      "de": "Andere: ja",
+      "es": "Otros: sí"
+    },
+    {
+      "en": "Partly",
+      "ja": "一部",
+      "zh-CN": "部分",
+      "ko": "일부",
+      "fr": "En partie",
+      "de": "Teilweise",
+      "es": "En parte"
+    },
+    {
+      "en": "No",
+      "ja": "いいえ",
+      "zh-CN": "否",
+      "ko": "아니요",
+      "fr": "Non",
+      "de": "Nein",
+      "es": "No"
+    },
+    {
+      "en": "<strong>Safety</strong>",
+      "ja": "<strong>安全性</strong>",
+      "zh-CN": "<strong>安全性</strong>",
+      "ko": "<strong>안전성</strong>",
+      "fr": "<strong>Sécurité</strong>",
+      "de": "<strong>Sicherheit</strong>",
+      "es": "<strong>Seguridad</strong>"
+    },
+    {
+      "en": "AI can run any code",
+      "ja": "AIが任意のコードを実行できる",
+      "zh-CN": "AI 可运行任意代码",
+      "ko": "AI가 임의 코드를 실행할 수 있음",
+      "fr": "L'IA peut exécuter n'importe quel code",
+      "de": "KI kann beliebigen Code ausführen",
+      "es": "La IA puede ejecutar cualquier código"
+    },
+    {
+      "en": "<strong>no</strong>",
+      "ja": "<strong>いいえ</strong>",
+      "zh-CN": "<strong>否</strong>",
+      "ko": "<strong>아니요</strong>",
+      "fr": "<strong>non</strong>",
+      "de": "<strong>nein</strong>",
+      "es": "<strong>no</strong>"
+    },
+    {
+      "en": "AI can write VEX or expressions",
+      "ja": "AIがVEXやエクスプレッションを書ける",
+      "zh-CN": "AI 可编写 VEX 或表达式",
+      "ko": "AI가 VEX나 표현식을 작성할 수 있음",
+      "fr": "L'IA peut écrire du VEX ou des expressions",
+      "de": "KI kann VEX oder Expressions schreiben",
+      "es": "La IA puede escribir VEX o expresiones"
+    },
+    {
+      "en": "<a>only a checked, safe part of VEX</a>",
+      "ja": "<a>検証済みの安全な範囲のVEXのみ</a>",
+      "zh-CN": "<a>仅限经过校验的安全 VEX 部分</a>",
+      "ko": "<a>검증된 안전한 범위의 VEX만</a>",
+      "fr": "<a>seulement une partie sûre et vérifiée de VEX</a>",
+      "de": "<a>nur ein geprüfter, sicherer Teil von VEX</a>",
+      "es": "<a>solo una parte segura y comprobada de VEX</a>"
+    },
+    {
+      "en": "Code is off or needs a person's approval",
+      "ja": "コード実行がオフ、または人間の承認が必要",
+      "zh-CN": "代码功能关闭或需要人工批准",
+      "ko": "코드 실행이 꺼져 있거나 사람의 승인이 필요",
+      "fr": "Le code est désactivé ou exige l'accord d'une personne",
+      "de": "Code ist aus oder braucht die Freigabe eines Menschen",
+      "es": "El código está desactivado o necesita la aprobación de una persona"
+    },
+    {
+      "en": "<a>yes</a>",
+      "ja": "<a>はい</a>",
+      "zh-CN": "<a>是</a>",
+      "ko": "<a>예</a>",
+      "fr": "<a>oui</a>",
+      "de": "<a>ja</a>",
+      "es": "<a>sí</a>"
+    },
+    {
+      "en": "Waits for a person before changes",
+      "ja": "変更前に人間を待つ",
+      "zh-CN": "更改前等待人工确认",
+      "ko": "변경 전에 사람을 기다림",
+      "fr": "Attend une personne avant les modifications",
+      "de": "Wartet vor Änderungen auf einen Menschen",
+      "es": "Espera a una persona antes de hacer cambios"
+    },
+    {
+      "en": "<a>yes, for final renders</a> and <a>wrangles</a>",
+      "ja": "はい、<a>最終レンダー</a>と<a>Wrangle</a>で",
+      "zh-CN": "是，用于<a>最终渲染</a>和 <a>Wrangle</a>",
+      "ko": "예, <a>최종 렌더</a>와 <a>Wrangle</a>에서",
+      "fr": "<a>oui, pour les rendus finaux</a> et <a>les wrangles</a>",
+      "de": "<a>ja, bei finalen Renderings</a> und <a>Wrangles</a>",
+      "es": "<a>sí, para los renders finales</a> y <a>los wrangles</a>"
+    },
+    {
+      "en": "Files kept in one folder",
+      "ja": "ファイルを1つのフォルダー内に限定",
+      "zh-CN": "文件限制在一个文件夹内",
+      "ko": "파일을 하나의 폴더 안으로 제한",
+      "fr": "Fichiers confinés dans un seul dossier",
+      "de": "Dateien bleiben in einem Ordner",
+      "es": "Archivos dentro de una sola carpeta"
+    },
+    {
+      "en": "Needs a password or token",
+      "ja": "パスワードまたはトークンが必要",
+      "zh-CN": "需要密码或令牌",
+      "ko": "비밀번호 또는 토큰 필요",
+      "fr": "Exige un mot de passe ou un jeton",
+      "de": "Braucht Passwort oder Token",
+      "es": "Necesita contraseña o token"
+    },
+    {
+      "en": "Undo or backup",
+      "ja": "取り消しまたはバックアップ",
+      "zh-CN": "撤销或备份",
+      "ko": "실행 취소 또는 백업",
+      "fr": "Annulation ou sauvegarde",
+      "de": "Rückgängig oder Backup",
+      "es": "Deshacer o copia de seguridad"
+    },
+    {
+      "en": "yes, in Houdini's own undo list",
+      "ja": "はい、Houdini本体の取り消し履歴で",
+      "zh-CN": "是，使用 Houdini 自身的撤销列表",
+      "ko": "예, Houdini 자체의 실행 취소 목록에서",
+      "fr": "oui, dans la liste d'annulation de Houdini",
+      "de": "ja, in Houdinis eigener Rückgängig-Liste",
+      "es": "sí, en la propia lista de deshacer de Houdini"
+    },
+    {
+      "en": "Log a person can read",
+      "ja": "人間が読めるログ",
+      "zh-CN": "人可阅读的日志",
+      "ko": "사람이 읽을 수 있는 로그",
+      "fr": "Journal lisible par une personne",
+      "de": "Protokoll, das ein Mensch lesen kann",
+      "es": "Registro que una persona puede leer"
+    },
+    {
+      "en": "Has a written security policy",
+      "ja": "文書化されたセキュリティポリシーがある",
+      "zh-CN": "有书面安全策略",
+      "ko": "문서화된 보안 정책 있음",
+      "fr": "Politique de sécurité écrite",
+      "de": "Hat eine schriftliche Sicherheitsrichtlinie",
+      "es": "Tiene una política de seguridad escrita"
+    },
+    {
+      "en": "<strong>Building</strong>",
+      "ja": "<strong>構築</strong>",
+      "zh-CN": "<strong>搭建</strong>",
+      "ko": "<strong>제작</strong>",
+      "fr": "<strong>Construction</strong>",
+      "de": "<strong>Bauen</strong>",
+      "es": "<strong>Construcción</strong>"
+    },
+    {
+      "en": "Any node, any setting",
+      "ja": "任意のノード、任意の設定",
+      "zh-CN": "任意节点、任意设置",
+      "ko": "모든 노드, 모든 설정",
+      "fr": "N'importe quel nœud, n'importe quel réglage",
+      "de": "Jeder Node, jede Einstellung",
+      "es": "Cualquier nodo, cualquier ajuste"
+    },
+    {
+      "en": "left out on purpose",
+      "ja": "意図的に対象外",
+      "zh-CN": "有意不包含",
+      "ko": "의도적으로 제외",
+      "fr": "laissé de côté volontairement",
+      "de": "bewusst ausgelassen",
+      "es": "excluido a propósito"
+    },
+    {
+      "en": "Modeling",
+      "ja": "モデリング",
+      "zh-CN": "建模",
+      "ko": "모델링",
+      "fr": "Modélisation",
+      "de": "Modeling",
+      "es": "Modelado"
+    },
+    {
+      "en": "Simulations",
+      "ja": "シミュレーション",
+      "zh-CN": "模拟",
+      "ko": "시뮬레이션",
+      "fr": "Simulations",
+      "de": "Simulationen",
+      "es": "Simulaciones"
+    },
+    {
+      "en": "Terrain shaping",
+      "ja": "地形の造形",
+      "zh-CN": "地形塑造",
+      "ko": "지형 만들기",
+      "fr": "Modelage de terrain",
+      "de": "Gelände formen",
+      "es": "Modelado de terreno"
+    },
+    {
+      "en": "Materials",
+      "ja": "マテリアル",
+      "zh-CN": "材质",
+      "ko": "머티리얼",
+      "fr": "Matériaux",
+      "de": "Materialien",
+      "es": "Materiales"
+    },
+    {
+      "en": "<a>left out on purpose</a>",
+      "ja": "<a>意図的に対象外</a>",
+      "zh-CN": "<a>有意不包含</a>",
+      "ko": "<a>의도적으로 제외</a>",
+      "fr": "<a>laissé de côté volontairement</a>",
+      "de": "<a>bewusst ausgelassen</a>",
+      "es": "<a>excluido a propósito</a>"
+    },
+    {
+      "en": "Compositing / COPs",
+      "ja": "コンポジット / COP",
+      "zh-CN": "合成 / COP",
+      "ko": "합성 / COP",
+      "fr": "Compositing / COPs",
+      "de": "Compositing / COPs",
+      "es": "Composición / COPs"
+    },
+    {
+      "en": "Rigs",
+      "ja": "リグ",
+      "zh-CN": "绑定",
+      "ko": "리그",
+      "fr": "Rigs",
+      "de": "Rigs",
+      "es": "Rigs"
+    },
+    {
+      "en": "Keyframes",
+      "ja": "キーフレーム",
+      "zh-CN": "关键帧",
+      "ko": "키프레임",
+      "fr": "Images clés",
+      "de": "Keyframes",
+      "es": "Fotogramas clave"
+    },
+    {
+      "en": "Makes HDAs",
+      "ja": "HDAの作成",
+      "zh-CN": "制作 HDA",
+      "ko": "HDA 제작",
+      "fr": "Crée des HDA",
+      "de": "Erstellt HDAs",
+      "es": "Crea HDA"
+    },
+    {
+      "en": "ML nodes",
+      "ja": "MLノード",
+      "zh-CN": "ML 节点",
+      "ko": "ML 노드",
+      "fr": "Nœuds ML",
+      "de": "ML-Nodes",
+      "es": "Nodos de ML"
+    },
+    {
+      "en": "<strong>Real places and assets</strong>",
+      "ja": "<strong>実在の場所とアセット</strong>",
+      "zh-CN": "<strong>真实地点与资产</strong>",
+      "ko": "<strong>실제 장소와 에셋</strong>",
+      "fr": "<strong>Lieux réels et ressources</strong>",
+      "de": "<strong>Echte Orte und Assets</strong>",
+      "es": "<strong>Lugares reales y recursos</strong>"
+    },
+    {
+      "en": "Downloads real elevation",
+      "ja": "実際の標高データをダウンロード",
+      "zh-CN": "下载真实高程数据",
+      "ko": "실제 고도 데이터 다운로드",
+      "fr": "Télécharge l'altitude réelle",
+      "de": "Lädt echte Höhendaten herunter",
+      "es": "Descarga la elevación real"
+    },
+    {
+      "en": "Real streets and buildings",
+      "ja": "実在の道路と建物",
+      "zh-CN": "真实街道与建筑",
+      "ko": "실제 도로와 건물",
+      "fr": "Rues et bâtiments réels",
+      "de": "Echte Straßen und Gebäude",
+      "es": "Calles y edificios reales"
+    },
+    {
+      "en": "Opens laser scans",
+      "ja": "レーザースキャンを開く",
+      "zh-CN": "打开激光扫描文件",
+      "ko": "레이저 스캔 열기",
+      "fr": "Ouvre les scans laser",
+      "de": "Öffnet Laserscans",
+      "es": "Abre escaneos láser"
+    },
+    {
+      "en": "Asset libraries",
+      "ja": "アセットライブラリ",
+      "zh-CN": "资产库",
+      "ko": "에셋 라이브러리",
+      "fr": "Bibliothèques de ressources",
+      "de": "Asset-Bibliotheken",
+      "es": "Bibliotecas de recursos"
+    },
+    {
+      "en": "no",
+      "ja": "いいえ",
+      "zh-CN": "否",
+      "ko": "아니요",
+      "fr": "non",
+      "de": "nein",
+      "es": "no"
+    },
+    {
+      "en": "Links to a text-to-3D service",
+      "ja": "テキストから3Dを生成するサービスとの連携",
+      "zh-CN": "连接文本生成 3D 服务",
+      "ko": "텍스트를 3D로 만드는 서비스와 연결",
+      "fr": "Liaison avec un service texte vers 3D",
+      "de": "Anbindung an einen Text-zu-3D-Dienst",
+      "es": "Conexión con un servicio de texto a 3D"
+    },
+    {
+      "en": "<strong>Output and help</strong>",
+      "ja": "<strong>出力とヘルプ</strong>",
+      "zh-CN": "<strong>输出与帮助</strong>",
+      "ko": "<strong>출력 및 도움말</strong>",
+      "fr": "<strong>Sortie et aide</strong>",
+      "de": "<strong>Ausgabe und Hilfe</strong>",
+      "es": "<strong>Salida y ayuda</strong>"
+    },
+    {
+      "en": "AI can start a render",
+      "ja": "AIがレンダーを開始できる",
+      "zh-CN": "AI 可启动渲染",
+      "ko": "AI가 렌더를 시작할 수 있음",
+      "fr": "L'IA peut lancer un rendu",
+      "de": "KI kann ein Rendering starten",
+      "es": "La IA puede iniciar un render"
+    },
+    {
+      "en": "<a>previews</a>, a person starts <a>the final render</a>",
+      "ja": "<a>プレビュー</a>のみ。<a>最終レンダー</a>は人間が開始",
+      "zh-CN": "<a>预览</a>可以，<a>最终渲染</a>由人启动",
+      "ko": "<a>미리보기</a>만 가능하며, <a>최종 렌더</a>는 사람이 시작",
+      "fr": "<a>des aperçus</a>, une personne lance <a>le rendu final</a>",
+      "de": "<a>Vorschauen</a>, ein Mensch startet <a>das finale Rendering</a>",
+      "es": "<a>vistas previas</a>, una persona inicia <a>el render final</a>"
+    },
+    {
+      "en": "AI gets a picture back",
+      "ja": "AIが画像を受け取れる",
+      "zh-CN": "AI 可获得返回的图像",
+      "ko": "AI가 이미지를 돌려받음",
+      "fr": "L'IA reçoit une image en retour",
+      "de": "KI bekommt ein Bild zurück",
+      "es": "La IA recibe una imagen"
+    },
+    {
+      "en": "Exports files",
+      "ja": "ファイルの書き出し",
+      "zh-CN": "导出文件",
+      "ko": "파일 내보내기",
+      "fr": "Exporte des fichiers",
+      "de": "Exportiert Dateien",
+      "es": "Exporta archivos"
+    },
+    {
+      "en": "Built-in reference",
+      "ja": "内蔵リファレンス",
+      "zh-CN": "内置参考资料",
+      "ko": "내장 레퍼런스",
+      "fr": "Référence intégrée",
+      "de": "Eingebaute Referenz",
+      "es": "Referencia integrada"
+    },
+    {
+      "en": "Recipes or guides",
+      "ja": "レシピまたはガイド",
+      "zh-CN": "配方或指南",
+      "ko": "레시피 또는 가이드",
+      "fr": "Recettes ou guides",
+      "de": "Rezepte oder Anleitungen",
+      "es": "Recetas o guías"
+    },
+    {
+      "en": "Checks for errors",
+      "ja": "エラーの確認",
+      "zh-CN": "检查错误",
+      "ko": "오류 확인",
+      "fr": "Recherche les erreurs",
+      "de": "Prüft auf Fehler",
+      "es": "Busca errores"
+    },
+    {
+      "en": "Many steps in one call",
+      "ja": "1回の呼び出しで複数の手順",
+      "zh-CN": "一次调用执行多个步骤",
+      "ko": "한 번의 호출로 여러 단계 실행",
+      "fr": "Plusieurs étapes en un seul appel",
+      "de": "Viele Schritte in einem Aufruf",
+      "es": "Muchos pasos en una sola llamada"
+    },
+    {
+      "en": "Works without the Houdini window",
+      "ja": "Houdiniのウィンドウなしで動作",
+      "zh-CN": "无需 Houdini 窗口即可工作",
+      "ko": "Houdini 창 없이 작동",
+      "fr": "Fonctionne sans la fenêtre de Houdini",
+      "de": "Funktioniert ohne das Houdini-Fenster",
+      "es": "Funciona sin la ventana de Houdini"
+    },
+    {
+      "en": "Has tests",
+      "ja": "テストがある",
+      "zh-CN": "有测试",
+      "ko": "테스트 있음",
+      "fr": "Contient des tests",
+      "de": "Hat Tests",
+      "es": "Tiene pruebas"
+    },
+    {
+      "en": "4. Side by Side With Eight Well-Known Ones",
+      "ja": "4. よく知られた8プロジェクトとの比較",
+      "zh-CN": "4. 与八个知名项目并排对比",
+      "ko": "4. 잘 알려진 8개 프로젝트와 나란히 비교",
+      "fr": "4. Côte à côte avec huit projets connus",
+      "de": "4. Neben acht bekannten Projekten",
+      "es": "4. Junto a ocho proyectos conocidos"
+    },
+    {
+      "en": "The table scrolls sideways. \"No code\" means there is no code tool, so there is nothing to switch off.",
+      "ja": "表は横にスクロールできます。「コードなし」は、コードを実行するツールがなく、オフにするものがないという意味です。",
+      "zh-CN": "表格可横向滚动。“无代码”表示没有代码工具，因此没有需要关闭的东西。",
+      "ko": "표는 옆으로 스크롤할 수 있습니다. \"코드 없음\"은 코드를 실행하는 도구가 없어 끌 것이 없다는 뜻입니다.",
+      "fr": "Le tableau défile horizontalement. « Pas de code » signifie qu'il n'y a pas d'outil d'exécution de code, donc rien à désactiver.",
+      "de": "Die Tabelle lässt sich seitlich scrollen. „Kein Code“ heißt, dass es kein Code-Tool gibt und daher nichts abzuschalten ist.",
+      "es": "La tabla se desplaza hacia los lados. «Sin código» significa que no hay herramienta de código, así que no hay nada que desactivar."
+    },
+    {
+      "en": "Tools, counted in the code",
+      "ja": "ツール数（コード内で集計）",
+      "zh-CN": "工具数（在代码中统计）",
+      "ko": "도구 수(코드에서 집계)",
+      "fr": "Outils, comptés dans le code",
+      "de": "Tools, im Code gezählt",
+      "es": "Herramientas, contadas en el código"
+    },
+    {
+      "en": "Tools shown to the AI",
+      "ja": "AIに示されるツール",
+      "zh-CN": "向 AI 展示的工具",
+      "ko": "AI에 표시되는 도구",
+      "fr": "Outils présentés à l'IA",
+      "de": "Tools, die die KI sieht",
+      "es": "Herramientas que se muestran a la IA"
+    },
+    {
+      "en": "all at once",
+      "ja": "すべて一度に",
+      "zh-CN": "一次全部",
+      "ko": "한꺼번에 모두",
+      "fr": "tous à la fois",
+      "de": "alle auf einmal",
+      "es": "todas a la vez"
+    },
+    {
+      "en": "on demand",
+      "ja": "必要に応じて",
+      "zh-CN": "按需",
+      "ko": "필요할 때",
+      "fr": "à la demande",
+      "de": "bei Bedarf",
+      "es": "bajo demanda"
+    },
+    {
+      "en": "<a>partly</a>",
+      "ja": "<a>一部</a>",
+      "zh-CN": "<a>部分</a>",
+      "ko": "<a>일부</a>",
+      "fr": "<a>en partie</a>",
+      "de": "<a>teilweise</a>",
+      "es": "<a>en parte</a>"
+    },
+    {
+      "en": "not clear",
+      "ja": "不明",
+      "zh-CN": "不明确",
+      "ko": "불분명",
+      "fr": "pas clair",
+      "de": "unklar",
+      "es": "no está claro"
+    },
+    {
+      "en": "5. Every Project",
+      "ja": "5. 全プロジェクト",
+      "zh-CN": "5. 全部项目",
+      "ko": "5. 전체 프로젝트",
+      "fr": "5. Tous les projets",
+      "de": "5. Alle Projekte",
+      "es": "5. Todos los proyectos"
+    },
+    {
+      "en": "The points behind the short answer, for all 105. Click a list to open it.",
+      "ja": "結論の根拠となる項目を、105プロジェクトすべてについて示します。一覧をクリックすると開きます。",
+      "zh-CN": "简短结论所依据的各项要点，涵盖全部 105 个项目。点击列表即可展开。",
+      "ko": "간단한 답의 근거가 되는 항목을 105개 프로젝트 모두에 대해 정리했습니다. 목록을 클릭하면 열립니다.",
+      "fr": "Les points derrière la réponse courte, pour les 105 projets. Cliquez sur une liste pour l'ouvrir.",
+      "de": "Die Punkte hinter der kurzen Antwort, für alle 105. Ein Klick öffnet die jeweilige Liste.",
+      "es": "Los puntos que respaldan la respuesta corta, para los 105. Haz clic en una lista para abrirla."
+    },
+    {
+      "en": "All 68 Houdini projects",
+      "ja": "Houdini向け全68プロジェクト",
+      "zh-CN": "全部 68 个 Houdini 项目",
+      "ko": "Houdini 프로젝트 68개 전체",
+      "fr": "Les 68 projets Houdini",
+      "de": "Alle 68 Houdini-Projekte",
+      "es": "Los 68 proyectos de Houdini"
+    },
+    {
+      "en": "Project",
+      "ja": "プロジェクト",
+      "zh-CN": "项目",
+      "ko": "프로젝트",
+      "fr": "Projet",
+      "de": "Projekt",
+      "es": "Proyecto"
+    },
+    {
+      "en": "Tools",
+      "ja": "ツール数",
+      "zh-CN": "工具数",
+      "ko": "도구 수",
+      "fr": "Outils",
+      "de": "Tools",
+      "es": "Herramientas"
+    },
+    {
+      "en": "no fixed list",
+      "ja": "固定の一覧なし",
+      "zh-CN": "无固定列表",
+      "ko": "고정된 목록 없음",
+      "fr": "pas de liste fixe",
+      "de": "keine feste Liste",
+      "es": "sin lista fija"
+    },
+    {
+      "en": "All 37 Blender projects",
+      "ja": "Blender向け全37プロジェクト",
+      "zh-CN": "全部 37 个 Blender 项目",
+      "ko": "Blender 프로젝트 37개 전체",
+      "fr": "Les 37 projets Blender",
+      "de": "Alle 37 Blender-Projekte",
+      "es": "Los 37 proyectos de Blender"
+    },
+    {
+      "en": "6. How This Was Done",
+      "ja": "6. 調査方法",
+      "zh-CN": "6. 对比方法",
+      "ko": "6. 조사 방법",
+      "fr": "6. Méthode",
+      "de": "6. So wurde verglichen",
+      "es": "6. Cómo se hizo"
+    },
+    {
+      "en": "<strong>Who made it:</strong> Shashin Studio LLC, the maker of <code>houdini-bridge-mcp</code>. The code was read with Claude, Anthropic's AI model.",
+      "ja": "<strong>作成者:</strong> <code>houdini-bridge-mcp</code>の開発元であるShashin Studio LLC。コードはAnthropicのAIモデルClaudeを使って読みました。",
+      "zh-CN": "<strong>制作者：</strong>Shashin Studio LLC，即 <code>houdini-bridge-mcp</code> 的开发者。代码是借助 Anthropic 的 AI 模型 Claude 阅读的。",
+      "ko": "<strong>만든 곳:</strong> <code>houdini-bridge-mcp</code>의 개발사인 Shashin Studio LLC. 코드는 Anthropic의 AI 모델 Claude로 읽었습니다.",
+      "fr": "<strong>Qui l'a fait :</strong> Shashin Studio LLC, l'éditeur de <code>houdini-bridge-mcp</code>. Le code a été lu avec Claude, le modèle d'IA d'Anthropic.",
+      "de": "<strong>Von wem:</strong> Shashin Studio LLC, der Hersteller von <code>houdini-bridge-mcp</code>. Der Code wurde mit Claude gelesen, dem KI-Modell von Anthropic.",
+      "es": "<strong>Quién lo hizo:</strong> Shashin Studio LLC, creador de <code>houdini-bridge-mcp</code>. El código se leyó con Claude, el modelo de IA de Anthropic."
+    },
+    {
+      "en": "<strong>When:</strong> December 29, 2026. The links go to the code as it was on that day. These projects change quickly, so check the current version before you decide.",
+      "ja": "<strong>時期:</strong> 2026年12月29日。リンク先は、その日時点のコードです。これらのプロジェクトは変化が速いため、判断の前に最新版をご確認ください。",
+      "zh-CN": "<strong>时间：</strong>2026年12月29日。链接指向当天的代码版本。这些项目变化很快，做决定前请查看当前版本。",
+      "ko": "<strong>시점:</strong> 2026년 12월 29일. 링크는 그날의 코드로 연결됩니다. 이 프로젝트들은 빠르게 바뀌므로 결정하기 전에 최신 버전을 확인하세요.",
+      "fr": "<strong>Quand :</strong> le 29 décembre 2026. Les liens mènent au code tel qu'il était ce jour-là. Ces projets évoluent vite, vérifiez donc la version actuelle avant de décider.",
+      "de": "<strong>Wann:</strong> 29. Dezember 2026. Die Links führen zum Code vom selben Tag. Diese Projekte ändern sich schnell, prüfen Sie also die aktuelle Version, bevor Sie sich entscheiden.",
+      "es": "<strong>Cuándo:</strong> el 29 de diciembre de 2026. Los enlaces llevan al código tal como estaba ese día. Estos proyectos cambian rápido, así que comprueba la versión actual antes de decidir."
+    },
+    {
+      "en": "<strong>Which Houdini projects:</strong> every one we could find on GitHub, 77 in all. 68 are working tools. The other nine are sales pages, instructions without a program, or something else.",
+      "ja": "<strong>対象のHoudiniプロジェクト:</strong> GitHubで見つけられたすべて、合計77件。うち68件は動作するツールです。残りの9件は、販売ページ、プログラムのない説明書、またはその他のものです。",
+      "zh-CN": "<strong>包含哪些 Houdini 项目：</strong>我们在 GitHub 上能找到的全部项目，共 77 个。其中 68 个是可用的工具，其余 9 个是销售页面、没有程序的说明或其他内容。",
+      "ko": "<strong>대상 Houdini 프로젝트:</strong> GitHub에서 찾을 수 있었던 모든 프로젝트, 총 77개. 68개는 작동하는 도구입니다. 나머지 9개는 판매 페이지, 프로그램이 없는 설명서 또는 그 밖의 것입니다.",
+      "fr": "<strong>Quels projets Houdini :</strong> tous ceux que nous avons pu trouver sur GitHub, 77 au total. 68 sont des outils fonctionnels. Les neuf autres sont des pages de vente, des instructions sans programme ou autre chose.",
+      "de": "<strong>Welche Houdini-Projekte:</strong> alle, die wir auf GitHub finden konnten, insgesamt 77. 68 sind funktionierende Tools. Die anderen neun sind Verkaufsseiten, Anleitungen ohne Programm oder etwas anderes.",
+      "es": "<strong>Qué proyectos de Houdini:</strong> todos los que pudimos encontrar en GitHub, 77 en total. 68 son herramientas que funcionan. Los otros nueve son páginas de venta, instrucciones sin programa u otra cosa."
+    },
+    {
+      "en": "<strong>Which Blender projects:</strong> the ones with about 20 GitHub stars or more that really control Blender or bring something into it.",
+      "ja": "<strong>対象のBlenderプロジェクト:</strong> GitHubのスターが約20以上あり、実際にBlenderを操作するか、Blenderに何かを取り込むもの。",
+      "zh-CN": "<strong>包含哪些 Blender 项目：</strong>GitHub 星标约 20 个或以上，并且确实能控制 Blender 或向其中导入内容的项目。",
+      "ko": "<strong>대상 Blender 프로젝트:</strong> GitHub 스타가 약 20개 이상이고, 실제로 Blender를 제어하거나 Blender로 무언가를 가져오는 프로젝트.",
+      "fr": "<strong>Quels projets Blender :</strong> ceux qui ont environ 20 étoiles GitHub ou plus et qui contrôlent réellement Blender ou y importent quelque chose.",
+      "de": "<strong>Welche Blender-Projekte:</strong> die mit etwa 20 oder mehr GitHub-Sternen, die Blender wirklich steuern oder etwas hineinbringen.",
+      "es": "<strong>Qué proyectos de Blender:</strong> los que tienen unas 20 estrellas de GitHub o más y que de verdad controlan Blender o llevan algo a él."
+    },
+    {
+      "en": "<strong>What \"yes\" means:</strong> the tool is there in the code. We didn't run the other projects, so it says nothing about how well it works. A \"no\" under undo can be unfair, because Houdini may still record the steps itself.",
+      "ja": "<strong>「はい」の意味:</strong> そのツールがコード内に存在するということです。他のプロジェクトは実行していないため、どの程度うまく動くかは示していません。取り消しの「いいえ」は不公平な場合があります。Houdini自体が手順を記録していることがあるためです。",
+      "zh-CN": "<strong>“是”的含义：</strong>代码中存在该工具。我们没有运行其他项目，因此这不代表其效果如何。撤销一项的“否”可能有失公平，因为 Houdini 本身仍可能记录这些步骤。",
+      "ko": "<strong>\"예\"의 의미:</strong> 그 도구가 코드에 있다는 뜻입니다. 다른 프로젝트는 실행하지 않았으므로 얼마나 잘 작동하는지는 알려 주지 않습니다. 실행 취소의 \"아니요\"는 공정하지 않을 수 있습니다. Houdini가 자체적으로 단계를 기록할 수도 있기 때문입니다.",
+      "fr": "<strong>Ce que « oui » signifie :</strong> l'outil existe dans le code. Nous n'avons pas exécuté les autres projets, cela ne dit donc rien de leur bon fonctionnement. Un « non » à la ligne annulation peut être injuste, car Houdini peut tout de même enregistrer les étapes lui-même.",
+      "de": "<strong>Was „ja“ bedeutet:</strong> Das Tool ist im Code vorhanden. Wir haben die anderen Projekte nicht ausgeführt, es sagt also nichts darüber aus, wie gut es funktioniert. Ein „nein“ bei Rückgängig kann ungerecht sein, weil Houdini die Schritte womöglich trotzdem selbst aufzeichnet.",
+      "es": "<strong>Qué significa «sí»:</strong> la herramienta está en el código. No ejecutamos los demás proyectos, así que no dice nada sobre lo bien que funciona. Un «no» en deshacer puede ser injusto, porque Houdini puede registrar los pasos por su cuenta."
+    },
+    {
+      "en": "<strong>What is missing:</strong> products whose code isn't public, because there is nothing to check.",
+      "ja": "<strong>含まれないもの:</strong> コードが公開されていない製品。確認できるものがないためです。",
+      "zh-CN": "<strong>未包含的内容：</strong>代码未公开的产品，因为没有可核对的内容。",
+      "ko": "<strong>빠진 것:</strong> 코드가 공개되지 않은 제품. 확인할 수 있는 것이 없기 때문입니다.",
+      "fr": "<strong>Ce qui manque :</strong> les produits dont le code n'est pas public, car il n'y a rien à vérifier.",
+      "de": "<strong>Was fehlt:</strong> Produkte, deren Code nicht öffentlich ist, weil es dort nichts zu prüfen gibt.",
+      "es": "<strong>Qué falta:</strong> los productos cuyo código no es público, porque no hay nada que comprobar."
+    },
+    {
+      "en": "Is something about your project wrong or out of date?",
+      "ja": "あなたのプロジェクトについて、誤りや古い情報がありますか？",
+      "zh-CN": "关于您的项目，有内容不正确或已过时吗？",
+      "ko": "프로젝트에 대해 잘못되었거나 오래된 내용이 있나요?",
+      "fr": "Une information sur votre projet est-elle fausse ou dépassée ?",
+      "de": "Ist etwas zu Ihrem Projekt falsch oder veraltet?",
+      "es": "¿Hay algo incorrecto o desactualizado sobre tu proyecto?"
+    },
+    {
+      "en": "Write to <a>contact@shashin.studio</a> with a link to the code, and we'll correct it.",
+      "ja": "コードへのリンクを添えて<a>contact@shashin.studio</a>までお知らせください。訂正します。",
+      "zh-CN": "请写信至 <a>contact@shashin.studio</a> 并附上代码链接，我们会更正。",
+      "ko": "코드 링크와 함께 <a>contact@shashin.studio</a>로 보내 주시면 바로잡겠습니다.",
+      "fr": "Écrivez à <a>contact@shashin.studio</a> avec un lien vers le code, et nous la corrigerons.",
+      "de": "Schreiben Sie mit einem Link zum Code an <a>contact@shashin.studio</a>, dann korrigieren wir es.",
+      "es": "Escribe a <a>contact@shashin.studio</a> con un enlace al código y lo corregiremos."
+    },
+    {
+      "en": "See <a>what the Houdini bridge does and how it is licensed</a>, or read <a>its source code on GitHub ↗</a>.",
+      "ja": "<a>Houdiniブリッジの機能とライセンス</a>をご覧いただくか、<a>GitHubのソースコード ↗</a>をお読みください。",
+      "zh-CN": "查看 <a>Houdini 桥接的功能与授权方式</a>，或阅读 <a>GitHub 上的源代码 ↗</a>。",
+      "ko": "<a>Houdini 브리지의 기능과 라이선스</a>를 확인하거나 <a>GitHub의 소스 코드 ↗</a>를 읽어 보세요.",
+      "fr": "Voir <a>ce que fait le pont Houdini et comment il est licencié</a>, ou lire <a>son code source sur GitHub ↗</a>.",
+      "de": "Siehe <a>was die Houdini-Brücke kann und wie sie lizenziert ist</a>, oder lesen Sie <a>ihren Quellcode auf GitHub ↗</a>.",
+      "es": "Mira <a>qué hace el puente de Houdini y cómo se licencia</a>, o lee <a>su código fuente en GitHub ↗</a>."
+    },
+    {
+      "en": "← Back to the Houdini Bridge",
+      "ja": "← Houdiniブリッジに戻る",
+      "zh-CN": "← 返回 Houdini 桥接",
+      "ko": "← Houdini 브리지로 돌아가기",
+      "fr": "← Retour au pont Houdini",
+      "de": "← Zurück zur Houdini Bridge",
+      "es": "← Volver al puente de Houdini"
     }
   ]
 }
