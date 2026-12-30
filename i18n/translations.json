@@ -218,6 +218,15 @@
       "es": "Leer la ficha técnica y de licencias →"
     },
     {
+      "en": "Compare with 105 Other Tools →",
+      "ja": "他の105のツールと比較する →",
+      "zh-CN": "与另外 105 个工具对比 →",
+      "ko": "다른 도구 105개와 비교하기 →",
+      "fr": "Comparer avec 105 autres outils →",
+      "de": "Mit 105 anderen Tools vergleichen →",
+      "es": "Comparar con otras 105 herramientas →"
+    },
+    {
       "en": "RUST · REAL-TIME DCC · ZERO-RCE",
       "ja": "RUST · リアルタイムDCC · ゼロRCE",
       "zh-CN": "RUST · 实时 DCC · 零 RCE",
