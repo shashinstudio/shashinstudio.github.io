@@ -389,13 +389,13 @@
       "es": "Ficha técnica y de licencias · v0.1.0"
     },
     {
-      "en": "Houdini 21 Rust Automation Bridge (<code>houdini-bridge-mcp</code>)",
-      "ja": "Houdini 21 Rustオートメーションブリッジ（<code>houdini-bridge-mcp</code>）",
-      "zh-CN": "Houdini 21 Rust 自动化桥接（<code>houdini-bridge-mcp</code>）",
-      "ko": "Houdini 21 Rust 자동화 브리지(<code>houdini-bridge-mcp</code>)",
-      "fr": "Pont d'automatisation Rust pour Houdini 21 (<code>houdini-bridge-mcp</code>)",
-      "de": "Rust-Automatisierungs-Bridge für Houdini 21 (<code>houdini-bridge-mcp</code>)",
-      "es": "Puente de automatización en Rust para Houdini 21 (<code>houdini-bridge-mcp</code>)"
+      "en": "Houdini MCP Server: Rust Automation Bridge for Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "ja": "Houdini MCPサーバー：Houdini 21 Rustオートメーションブリッジ（<code>houdini-bridge-mcp</code>）",
+      "zh-CN": "Houdini MCP 服务器：Houdini 21 Rust 自动化桥接（<code>houdini-bridge-mcp</code>）",
+      "ko": "Houdini MCP 서버: Houdini 21 Rust 자동화 브리지(<code>houdini-bridge-mcp</code>)",
+      "fr": "Serveur MCP Houdini : pont d'automatisation Rust pour Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "de": "Houdini-MCP-Server: Rust-Automatisierungs-Bridge für Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "es": "Servidor MCP de Houdini: puente de automatización en Rust para Houdini 21 (<code>houdini-bridge-mcp</code>)"
     },
     {
       "en": "A sole-authored, memory-safe Rust MCP gateway that drives SideFX Houdini 21 and Solaris/USD through <strong>1,467 strictly typed, schema-validated operations</strong>—eliminating arbitrary code execution by construction.",
@@ -2474,13 +2474,13 @@
       "es": "58 de 68"
     },
     {
-      "en": "1. The Short Answer",
-      "ja": "1. 結論",
-      "zh-CN": "1. 简短结论",
-      "ko": "1. 간단한 답",
-      "fr": "1. La réponse courte",
-      "de": "1. Die kurze Antwort",
-      "es": "1. La respuesta corta"
+      "en": "1. The Short Answer: Which Houdini MCP Is Best for a Studio?",
+      "ja": "1. 結論：スタジオに最適なHoudini MCPは？",
+      "zh-CN": "1. 简短结论：哪个 Houdini MCP 最适合工作室？",
+      "ko": "1. 간단한 답: 스튜디오에 가장 알맞은 Houdini MCP는?",
+      "fr": "1. La réponse courte : quel est le meilleur MCP Houdini pour un studio ?",
+      "de": "1. Die kurze Antwort: Welcher Houdini-MCP ist der beste für ein Studio?",
+      "es": "1. La respuesta corta: ¿cuál es el mejor MCP de Houdini para un estudio?"
     },
     {
       "en": "Three things in <code>houdini-bridge-mcp</code> that none of the other 105 projects has:",
