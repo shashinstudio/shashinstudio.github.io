@@ -28,7 +28,7 @@ TEXT_TAGS = {"title", "h1", "h2", "h3", "p", "li", "th", "td", "figcaption"}
 TEXT_CLASSES = {"eyebrow", "card-tags", "spec-label", "spec-val"}
 ATTRS = ("alt", "title", "aria-label")
 META = {"description", "og:title", "og:description", "twitter:title", "twitter:description"}
-LINK = re.compile(r"<a\s[^>]*>")
+LINK = re.compile(r"<a(?:\s[^>]*)?>")
 
 
 def norm(s):
@@ -106,6 +106,8 @@ class Page(HTMLParser):
 
 
 def is_text(n):  # the elements whose content is translated as one piece
+    if any(p.attrs.get("translate") == "no" for p in [n, *n.parents()]):
+        return False  # names, such as the projects in a table
     inside = lambda c: any(c in p.classes() for p in n.parents())
     in_footer = any(p.tag == "footer" for p in n.parents())
     return (n.tag in TEXT_TAGS or bool(TEXT_CLASSES & set(n.classes()))
@@ -147,7 +149,7 @@ def untranslated(pages):
     have, need = known_keys(), {}
     for name, source in pages.items():
         for t in texts(source):
-            if t and key(t) not in have and key(esc(t)) not in have:
+            if re.search(r"[^\W\d_]", html.unescape(re.sub(r"<[^>]*>", "", t))) and key(t) not in have and key(esc(t)) not in have:
                 need.setdefault(t, name)
     return need
 
