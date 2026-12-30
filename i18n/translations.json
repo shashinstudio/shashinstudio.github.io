@@ -476,13 +476,13 @@
       "es": "<strong><code>houdini-bridge-mcp</code> permite que cualquier cliente de IA compatible con MCP (Claude, Codex, LLM locales) construya, inspeccione, simule, sombree y renderice proyectos completos de Houdini 21 desde cero</strong>, sin escribir código repetitivo y frágil ni exponer un shell de Python sin restricciones."
     },
     {
-      "en": "<strong>Full Operator Surface Coverage:</strong> 1,467 dedicated tools spanning SOP geometry modeling, DOP simulations (FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD stage authoring, Copernicus COP image/texture networks, VOP/MaterialX shading, KineFX rigging, Crowd, Muscle, CHOP, TOP/PDG, and SideFX Labs.",
-      "ja": "<strong>オペレーターサーフェスを完全に網羅:</strong> SOPジオメトリモデリング、DOPシミュレーション（FLIP、Pyro、Vellum、RBD、MPM）、LOP/SolarisのUSDステージ構築、Copernicus COPの画像・テクスチャネットワーク、VOP/MaterialXシェーディング、KineFXリギング、Crowd、Muscle、CHOP、TOP/PDG、SideFX Labsにわたる1,467の専用ツール。",
-      "zh-CN": "<strong>全面覆盖各类操作符：</strong>1,467 个专用工具，涵盖 SOP 几何建模、DOP 模拟（FLIP、Pyro、Vellum、RBD、MPM）、LOP/Solaris USD 场景搭建、Copernicus COP 图像/纹理网络、VOP/MaterialX 着色、KineFX 绑定、Crowd、Muscle、CHOP、TOP/PDG 以及 SideFX Labs。",
-      "ko": "<strong>오퍼레이터 전 영역 지원:</strong> SOP 지오메트리 모델링, DOP 시뮬레이션(FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD 스테이지 제작, Copernicus COP 이미지/텍스처 네트워크, VOP/MaterialX 셰이딩, KineFX 리깅, Crowd, Muscle, CHOP, TOP/PDG, SideFX Labs를 아우르는 1,467개의 전용 도구.",
-      "fr": "<strong>Couverture complète des opérateurs :</strong> 1 467 outils dédiés couvrant la modélisation géométrique SOP, les simulations DOP (FLIP, Pyro, Vellum, RBD, MPM), la création de stages USD LOP/Solaris, les réseaux d'images/textures Copernicus COP, le shading VOP/MaterialX, le rigging KineFX, Crowd, Muscle, CHOP, TOP/PDG et SideFX Labs.",
-      "de": "<strong>Vollständige Abdeckung der Operatoren:</strong> 1.467 dedizierte Tools für SOP-Geometriemodellierung, DOP-Simulationen (FLIP, Pyro, Vellum, RBD, MPM), USD-Stages in LOP/Solaris, Bild- und Texturnetzwerke in Copernicus COP, VOP/MaterialX-Shading, KineFX-Rigging, Crowd, Muscle, CHOP, TOP/PDG und SideFX Labs.",
-      "es": "<strong>Cobertura completa de operadores:</strong> 1467 herramientas dedicadas que abarcan modelado de geometría SOP, simulaciones DOP (FLIP, Pyro, Vellum, RBD, MPM), creación de escenas USD en LOP/Solaris, redes de imagen y textura Copernicus COP, sombreado VOP/MaterialX, rigging KineFX, Crowd, Muscle, CHOP, TOP/PDG y SideFX Labs."
+      "en": "<strong>Full Operator Surface Coverage:</strong> 1,467 dedicated tools spanning SOP geometry modeling, DOP simulations (FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD stage authoring, Copernicus COP image/texture networks, VOP/MaterialX shading, KineFX rigging, Crowd, Muscle, CHOP, and SideFX Labs.",
+      "ja": "<strong>オペレーターサーフェスを完全に網羅:</strong> SOPジオメトリモデリング、DOPシミュレーション（FLIP、Pyro、Vellum、RBD、MPM）、LOP/SolarisのUSDステージ構築、Copernicus COPの画像・テクスチャネットワーク、VOP/MaterialXシェーディング、KineFXリギング、Crowd、Muscle、CHOP、SideFX Labsにわたる1,467の専用ツール。",
+      "zh-CN": "<strong>全面覆盖各类操作符：</strong>1,467 个专用工具，涵盖 SOP 几何建模、DOP 模拟（FLIP、Pyro、Vellum、RBD、MPM）、LOP/Solaris USD 场景搭建、Copernicus COP 图像/纹理网络、VOP/MaterialX 着色、KineFX 绑定、Crowd、Muscle、CHOP 以及 SideFX Labs。",
+      "ko": "<strong>오퍼레이터 전 영역 지원:</strong> SOP 지오메트리 모델링, DOP 시뮬레이션(FLIP, Pyro, Vellum, RBD, MPM), LOP/Solaris USD 스테이지 제작, Copernicus COP 이미지/텍스처 네트워크, VOP/MaterialX 셰이딩, KineFX 리깅, Crowd, Muscle, CHOP, SideFX Labs를 아우르는 1,467개의 전용 도구.",
+      "fr": "<strong>Couverture complète des opérateurs :</strong> 1 467 outils dédiés couvrant la modélisation géométrique SOP, les simulations DOP (FLIP, Pyro, Vellum, RBD, MPM), la création de stages USD LOP/Solaris, les réseaux d'images/textures Copernicus COP, le shading VOP/MaterialX, le rigging KineFX, Crowd, Muscle, CHOP et SideFX Labs.",
+      "de": "<strong>Vollständige Abdeckung der Operatoren:</strong> 1.467 dedizierte Tools für SOP-Geometriemodellierung, DOP-Simulationen (FLIP, Pyro, Vellum, RBD, MPM), USD-Stages in LOP/Solaris, Bild- und Texturnetzwerke in Copernicus COP, VOP/MaterialX-Shading, KineFX-Rigging, Crowd, Muscle, CHOP und SideFX Labs.",
+      "es": "<strong>Cobertura completa de operadores:</strong> 1467 herramientas dedicadas que abarcan modelado de geometría SOP, simulaciones DOP (FLIP, Pyro, Vellum, RBD, MPM), creación de escenas USD en LOP/Solaris, redes de imagen y textura Copernicus COP, sombreado VOP/MaterialX, rigging KineFX, Crowd, Muscle, CHOP y SideFX Labs."
     },
     {
       "en": "<strong>True-Scale Geospatial Terrain Pipeline:</strong> Integrated, allowlisted real-world terrain acquisition (USGS 3DEP and Copernicus DEM) that builds metric heightfields and meshes at true world scale.",
@@ -1664,13 +1664,13 @@
       "es": "<strong>Sin RCE por construcción.</strong> 1467 esquemas <code>ToolDef</code> fijos en Rust; sin <code>eval()</code>, sin <code>exec()</code> y sin cadenas de Python/HScript en bruto."
     },
     {
-      "en": "<strong>1,467 dedicated typed tools</strong> across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP, and SideFX Labs.",
-      "ja": "SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFX、Crowd、CHOP、TOP、SideFX Labsにわたる<strong>1,467の型付き専用ツール</strong>。",
-      "zh-CN": "<strong>1,467 个专用类型化工具</strong>，涵盖 SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFX、Crowd、CHOP、TOP 和 SideFX Labs。",
-      "ko": "SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP, SideFX Labs를 아우르는 <strong>타입이 지정된 전용 도구 1,467개</strong>.",
-      "fr": "<strong>1 467 outils typés dédiés</strong> couvrant SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP et SideFX Labs.",
-      "de": "<strong>1.467 dedizierte typisierte Tools</strong> für SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP und SideFX Labs.",
-      "es": "<strong>1467 herramientas tipadas específicas</strong> para SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, TOP y SideFX Labs."
+      "en": "<strong>1,467 dedicated typed tools</strong> across SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, and SideFX Labs.",
+      "ja": "SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFX、Crowd、CHOP、SideFX Labsにわたる<strong>1,467の型付き専用ツール</strong>。",
+      "zh-CN": "<strong>1,467 个专用类型化工具</strong>，涵盖 SOP、DOP、LOP/Solaris、Copernicus COP、MaterialX、KineFX、Crowd、CHOP 和 SideFX Labs。",
+      "ko": "SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP, SideFX Labs를 아우르는 <strong>타입이 지정된 전용 도구 1,467개</strong>.",
+      "fr": "<strong>1 467 outils typés dédiés</strong> couvrant SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP et SideFX Labs.",
+      "de": "<strong>1.467 dedizierte typisierte Tools</strong> für SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP und SideFX Labs.",
+      "es": "<strong>1467 herramientas tipadas específicas</strong> para SOP, DOP, LOP/Solaris, Copernicus COP, MaterialX, KineFX, Crowd, CHOP y SideFX Labs."
     },
     {
       "en": "10–40 generic CRUD wrappers; forces raw Python scripting for complex simulations and USD graphs.",
