@@ -2474,13 +2474,13 @@
       "es": "58 de 68"
     },
     {
-      "en": "1. The Short Answer: Which Houdini MCP Is Best for a Studio?",
-      "ja": "1. 結論：スタジオに最適なHoudini MCPは？",
-      "zh-CN": "1. 简短结论：哪个 Houdini MCP 最适合工作室？",
-      "ko": "1. 간단한 답: 스튜디오에 가장 알맞은 Houdini MCP는?",
-      "fr": "1. La réponse courte : quel est le meilleur MCP Houdini pour un studio ?",
-      "de": "1. Die kurze Antwort: Welcher Houdini-MCP ist der beste für ein Studio?",
-      "es": "1. La respuesta corta: ¿cuál es el mejor MCP de Houdini para un estudio?"
+      "en": "1. The Short Answer: Which Houdini MCP Fits a Studio?",
+      "ja": "1. 結論：スタジオに合うHoudini MCPは？",
+      "zh-CN": "1. 简短结论：哪个 Houdini MCP 适合工作室？",
+      "ko": "1. 간단한 답: 스튜디오에 맞는 Houdini MCP는?",
+      "fr": "1. La réponse courte : quel MCP Houdini convient à un studio ?",
+      "de": "1. Die kurze Antwort: Welcher Houdini-MCP passt zu einem Studio?",
+      "es": "1. La respuesta corta: ¿qué MCP de Houdini encaja en un estudio?"
     },
     {
       "en": "Three things in <code>houdini-bridge-mcp</code> that none of the other 105 projects has:",
