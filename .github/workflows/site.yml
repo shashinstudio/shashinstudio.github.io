@@ -54,3 +54,24 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v5
+
+  # Tells Bing and other IndexNow search engines about the pages. No account needed.
+  # The key is public on purpose: it only shows that the message comes from this site.
+  # If it fails, the site is still published.
+  search-engines:
+    needs: publish
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions: {}
+    env:
+      SITE: shashin.studio
+      KEY: bd8836622972e33b11a09c65f3af46c7
+    steps:
+      - name: Send the page list from sitemap.xml
+        run: |
+          curl -fsS --retry 3 --max-time 30 "https://$SITE/sitemap.xml" -o sitemap.xml
+          grep -o '<loc>[^<]*' sitemap.xml | sed 's/<loc>//' | sort -u |
+            jq -Rn --arg host "$SITE" --arg key "$KEY" '{host: $host, key: $key, urlList: [inputs]}' > pages.json
+          echo "Pages: $(jq '.urlList | length' pages.json)"
+          curl -fsS --retry 3 --max-time 30 -o /dev/null -w 'Answer: %{http_code}\n' \
+            -H 'Content-Type: application/json; charset=utf-8' --data @pages.json https://api.indexnow.org/indexnow
