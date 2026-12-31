@@ -605,3 +605,10 @@ h1 code {
   border: 1px solid var(--border);
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.75);
 }
+
+/* Links in running text get a line under them, so they don't depend on color alone */
+p a, li a, td a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
