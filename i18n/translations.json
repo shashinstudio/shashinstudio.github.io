@@ -429,14 +429,14 @@
       "uk": "Технічний огляд і умови ліцензії · v0.1.0"
     },
     {
-      "en": "Houdini 21 Rust Automation Bridge (<code>houdini-bridge-mcp</code>)",
-      "ja": "Houdini 21 Rustオートメーションブリッジ（<code>houdini-bridge-mcp</code>）",
-      "zh-CN": "Houdini 21 Rust 自动化桥接（<code>houdini-bridge-mcp</code>）",
-      "ko": "Houdini 21 Rust 자동화 브리지(<code>houdini-bridge-mcp</code>)",
-      "fr": "Pont d'automatisation Rust pour Houdini 21 (<code>houdini-bridge-mcp</code>)",
-      "de": "Rust-Automatisierungs-Bridge für Houdini 21 (<code>houdini-bridge-mcp</code>)",
-      "es": "Puente de automatización en Rust para Houdini 21 (<code>houdini-bridge-mcp</code>)",
-      "uk": "Міст автоматизації для Houdini 21 на Rust (<code>houdini-bridge-mcp</code>)"
+      "en": "Houdini MCP Server: Rust Automation Bridge for Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "ja": "Houdini MCPサーバー：Houdini 21 Rustオートメーションブリッジ（<code>houdini-bridge-mcp</code>）",
+      "zh-CN": "Houdini MCP 服务器：Houdini 21 Rust 自动化桥接（<code>houdini-bridge-mcp</code>）",
+      "ko": "Houdini MCP 서버: Houdini 21 Rust 자동화 브리지(<code>houdini-bridge-mcp</code>)",
+      "fr": "Serveur MCP Houdini : pont d'automatisation Rust pour Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "de": "Houdini-MCP-Server: Rust-Automatisierungs-Bridge für Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "es": "Servidor MCP de Houdini: puente de automatización en Rust para Houdini 21 (<code>houdini-bridge-mcp</code>)",
+      "uk": "MCP-сервер для Houdini: міст автоматизації на Rust для Houdini 21 (<code>houdini-bridge-mcp</code>)"
     },
     {
       "en": "A sole-authored, memory-safe Rust MCP gateway that drives SideFX Houdini 21 and Solaris/USD through <strong>1,467 strictly typed, schema-validated operations</strong>—eliminating arbitrary code execution by construction.",
@@ -2746,14 +2746,14 @@
       "uk": "58 із 68"
     },
     {
-      "en": "1. The Short Answer",
-      "ja": "1. 結論",
-      "zh-CN": "1. 简短结论",
-      "ko": "1. 간단한 답",
-      "fr": "1. La réponse courte",
-      "de": "1. Die kurze Antwort",
-      "es": "1. La respuesta corta",
-      "uk": "1. Коротка відповідь"
+      "en": "1. The Short Answer: Which Houdini MCP Fits a Studio?",
+      "ja": "1. 結論：スタジオに合うHoudini MCPは？",
+      "zh-CN": "1. 简短结论：哪个 Houdini MCP 适合工作室？",
+      "ko": "1. 간단한 답: 스튜디오에 맞는 Houdini MCP는?",
+      "fr": "1. La réponse courte : quel MCP Houdini convient à un studio ?",
+      "de": "1. Die kurze Antwort: Welcher Houdini-MCP passt zu einem Studio?",
+      "es": "1. La respuesta corta: ¿qué MCP de Houdini encaja en un estudio?",
+      "uk": "1. Коротка відповідь: який MCP для Houdini підходить студії?"
     },
     {
       "en": "Three things in <code>houdini-bridge-mcp</code> that none of the other 105 projects has:",
@@ -3724,6 +3724,216 @@
       "de": "← Zurück zur Houdini Bridge",
       "es": "← Volver al puente de Houdini",
       "uk": "← Назад до моста для Houdini"
+    },
+    {
+      "en": "Technical &amp; Licensing Brief · v0.1.1",
+      "ja": "技術・ライセンス概要 · v0.1.1",
+      "zh-CN": "技术与授权简介 · v0.1.1",
+      "ko": "기술 및 라이선스 개요 · v0.1.1",
+      "fr": "Fiche technique &amp; licence · v0.1.1",
+      "de": "Technik- &amp; Lizenzübersicht · v0.1.1",
+      "es": "Ficha técnica y de licencias · v0.1.1",
+      "uk": "Технічний огляд і умови ліцензії · v0.1.1"
+    },
+    {
+      "en": "Checked against the <a>film studios' own AI security rules</a>: a fixed tool list, one working folder, and a connection to Houdini that stays on the workstation.",
+      "ja": "<a>映画スタジオ自身のAIセキュリティ規則</a>に照らして確認済み。ツールは固定リストのみ、作業フォルダーは1つ、Houdiniへの接続はワークステーション内にとどまります。",
+      "zh-CN": "已对照<a>电影公司自己的 AI 安全规则</a>逐项核查：固定的工具列表、单一工作文件夹，与 Houdini 的连接始终留在工作站内。",
+      "ko": "<a>영화 스튜디오의 자체 AI 보안 규칙</a>에 맞춰 점검했습니다. 도구 목록은 고정되어 있고, 작업 폴더는 하나이며, Houdini 연결은 워크스테이션 안에만 머뭅니다.",
+      "fr": "Vérifié au regard des <a>règles de sécurité IA des studios de cinéma</a> : une liste d'outils fixe, un seul dossier de travail et une connexion à Houdini qui ne quitte pas la station de travail.",
+      "de": "Geprüft anhand der <a>KI-Sicherheitsregeln der Filmstudios</a>: eine feste Tool-Liste, ein einziger Arbeitsordner und eine Verbindung zu Houdini, die auf der Workstation bleibt.",
+      "es": "Contrastado con las <a>normas de seguridad para IA de los propios estudios de cine</a>: una lista fija de herramientas, una sola carpeta de trabajo y una conexión con Houdini que no sale de la estación de trabajo.",
+      "uk": "Перевірено за <a>власними правилами кіностудій щодо безпеки ШІ</a>: фіксований список інструментів, одна робоча папка і з’єднання з Houdini, яке не виходить за межі робочої станції."
+    },
+    {
+      "en": "Against the Film Studios' AI Security Rules",
+      "ja": "映画スタジオのAIセキュリティ規則との対応",
+      "zh-CN": "对照电影公司的 AI 安全规则",
+      "ko": "영화 스튜디오의 AI 보안 규칙과 비교",
+      "fr": "Face aux règles de sécurité IA des studios de cinéma",
+      "de": "Im Vergleich mit den KI-Sicherheitsregeln der Filmstudios",
+      "es": "Frente a las normas de seguridad para IA de los estudios de cine",
+      "uk": "Відповідність правилам кіностудій щодо безпеки ШІ"
+    },
+    {
+      "en": "The film studios publish <a>content security rules</a> (MPA Best Practices v5.3.2, September 2026), with a part for AI that acts on its own. This is what the bridge does for each one.",
+      "ja": "映画スタジオは<a>コンテンツセキュリティ規則</a>（MPA Best Practices v5.3.2、2026年9月）を公開しており、自律的に動作するAIに関する項目も含まれています。各項目に対するブリッジの対応は次のとおりです。",
+      "zh-CN": "电影公司公布了<a>内容安全规则</a>（MPA Best Practices v5.3.2，2026 年 9 月），其中有一部分专门针对自主行动的 AI。以下是本桥接对各项要求的做法。",
+      "ko": "영화 스튜디오들은 <a>콘텐츠 보안 규칙</a>(MPA Best Practices v5.3.2, 2026년 9월)을 공개하고 있으며, 여기에는 스스로 동작하는 AI에 관한 항목도 있습니다. 각 항목에 대해 브리지가 하는 일은 다음과 같습니다.",
+      "fr": "Les studios de cinéma publient des <a>règles de sécurité des contenus</a> (MPA Best Practices v5.3.2, septembre 2026), dont une partie porte sur l'IA qui agit de manière autonome. Voici ce que fait la passerelle pour chacune.",
+      "de": "Die Filmstudios veröffentlichen <a>Regeln zur Inhaltssicherheit</a> (MPA Best Practices v5.3.2, September 2026), darunter einen Teil zu KI, die selbstständig handelt. Das leistet die Bridge zu jedem Punkt.",
+      "es": "Los estudios de cine publican <a>normas de seguridad de contenidos</a> (MPA Best Practices v5.3.2, septiembre de 2026), con una parte dedicada a la IA que actúa por sí sola. Esto es lo que hace el puente en cada punto.",
+      "uk": "Кіностудії публікують <a>правила безпеки контенту</a> (MPA Best Practices v5.3.2, вересень 2026 року) з розділом про ШІ, який діє самостійно. Ось що робить міст за кожним пунктом."
+    },
+    {
+      "en": "What the Rules Ask For",
+      "ja": "規則が求めること",
+      "zh-CN": "规则要求",
+      "ko": "규칙이 요구하는 것",
+      "fr": "Ce que demandent les règles",
+      "de": "Was die Regeln verlangen",
+      "es": "Qué piden las normas",
+      "uk": "Чого вимагають правила"
+    },
+    {
+      "en": "What the Bridge Does",
+      "ja": "ブリッジの対応",
+      "zh-CN": "本桥接的做法",
+      "ko": "브리지가 하는 일",
+      "fr": "Ce que fait la passerelle",
+      "de": "Was die Bridge leistet",
+      "es": "Qué hace el puente",
+      "uk": "Що робить міст"
+    },
+    {
+      "en": "<strong>A list of allowed tools</strong> (TS-7.5)",
+      "ja": "<strong>許可されたツールのリスト</strong>（TS-7.5）",
+      "zh-CN": "<strong>允许使用的工具列表</strong>（TS-7.5）",
+      "ko": "<strong>허용된 도구 목록</strong>(TS-7.5)",
+      "fr": "<strong>Une liste d'outils autorisés</strong> (TS-7.5)",
+      "de": "<strong>Eine Liste erlaubter Tools</strong> (TS-7.5)",
+      "es": "<strong>Una lista de herramientas permitidas</strong> (TS-7.5)",
+      "uk": "<strong>Список дозволених інструментів</strong> (TS-7.5)"
+    },
+    {
+      "en": "A fixed list of 1,467 typed tools. None of them runs free-form Python or HScript.",
+      "ja": "型付けされた1,467のツールからなる固定リスト。自由記述のPythonやHScriptを実行するツールはありません。",
+      "zh-CN": "由 1,467 个类型化工具组成的固定列表，其中没有任何工具会执行自由编写的 Python 或 HScript。",
+      "ko": "타입이 지정된 도구 1,467개의 고정 목록입니다. 자유 형식의 Python이나 HScript를 실행하는 도구는 없습니다.",
+      "fr": "Une liste fixe de 1 467 outils typés. Aucun n'exécute de Python ou de HScript libre.",
+      "de": "Eine feste Liste aus 1.467 typisierten Tools. Keines davon führt frei geschriebenes Python oder HScript aus.",
+      "es": "Una lista fija de 1467 herramientas tipadas. Ninguna ejecuta Python ni HScript libre.",
+      "uk": "Фіксований список із 1467 типізованих інструментів. Жоден із них не запускає довільний Python чи HScript."
+    },
+    {
+      "en": "<strong>Least access</strong> (TS-7.5)",
+      "ja": "<strong>最小限のアクセス権</strong>（TS-7.5）",
+      "zh-CN": "<strong>最小访问权限</strong>（TS-7.5）",
+      "ko": "<strong>최소 접근 권한</strong>(TS-7.5)",
+      "fr": "<strong>Un accès minimal</strong> (TS-7.5)",
+      "de": "<strong>Minimaler Zugriff</strong> (TS-7.5)",
+      "es": "<strong>Acceso mínimo</strong> (TS-7.5)",
+      "uk": "<strong>Найменший доступ</strong> (TS-7.5)"
+    },
+    {
+      "en": "All files stay inside one working folder. The one tool that takes code, for VEX snippets, checks each snippet and is off until a person turns it on.",
+      "ja": "すべてのファイルは1つの作業フォルダー内にとどまります。コードを受け付ける唯一のツール（VEXスニペット用）はスニペットを毎回検査し、人が有効にするまでオフです。",
+      "zh-CN": "所有文件都留在一个工作文件夹内。唯一接受代码的工具（用于 VEX 片段）会检查每个片段，并且在有人手动开启之前保持关闭。",
+      "ko": "모든 파일은 하나의 작업 폴더 안에 머뭅니다. 코드를 받는 유일한 도구(VEX 스니펫용)는 스니펫을 매번 검사하며, 사람이 켜기 전까지 꺼져 있습니다.",
+      "fr": "Tous les fichiers restent dans un seul dossier de travail. Le seul outil qui accepte du code, pour les extraits VEX, vérifie chaque extrait et reste désactivé tant qu'une personne ne l'active pas.",
+      "de": "Alle Dateien bleiben in einem einzigen Arbeitsordner. Das einzige Tool, das Code annimmt (für VEX-Snippets), prüft jedes Snippet und ist ausgeschaltet, bis ein Mensch es einschaltet.",
+      "es": "Todos los archivos permanecen en una sola carpeta de trabajo. La única herramienta que acepta código, para fragmentos VEX, comprueba cada fragmento y está desactivada hasta que una persona la activa.",
+      "uk": "Усі файли залишаються в одній робочій папці. Єдиний інструмент, який приймає код, для фрагментів VEX, перевіряє кожен фрагмент і вимкнений, доки його не ввімкне людина."
+    },
+    {
+      "en": "<strong>Limits on the network</strong> (TS-7.5)",
+      "ja": "<strong>ネットワークの制限</strong>（TS-7.5）",
+      "zh-CN": "<strong>网络限制</strong>（TS-7.5）",
+      "ko": "<strong>네트워크 제한</strong>(TS-7.5)",
+      "fr": "<strong>Des limites réseau</strong> (TS-7.5)",
+      "de": "<strong>Netzwerkbeschränkungen</strong> (TS-7.5)",
+      "es": "<strong>Límites en la red</strong> (TS-7.5)",
+      "uk": "<strong>Обмеження мережі</strong> (TS-7.5)"
+    },
+    {
+      "en": "The connection to Houdini stays on the workstation and needs a secret token. Terrain and model downloads go only to a fixed list of sites.",
+      "ja": "Houdiniへの接続はワークステーション内にとどまり、秘密トークンが必要です。地形とモデルのダウンロード先は、固定リストのサイトに限られます。",
+      "zh-CN": "与 Houdini 的连接留在工作站内，并且需要密钥令牌。地形和模型只会从固定列表中的网站下载。",
+      "ko": "Houdini 연결은 워크스테이션 안에만 머물며 비밀 토큰이 필요합니다. 지형과 모델은 고정 목록에 있는 사이트에서만 다운로드합니다.",
+      "fr": "La connexion à Houdini ne quitte pas la station de travail et exige un jeton secret. Les téléchargements de terrains et de modèles se limitent à une liste fixe de sites.",
+      "de": "Die Verbindung zu Houdini bleibt auf der Workstation und erfordert ein geheimes Token. Gelände und Modelle werden nur von einer festen Liste von Websites geladen.",
+      "es": "La conexión con Houdini no sale de la estación de trabajo y exige un token secreto. Los terrenos y modelos solo se descargan de una lista fija de sitios.",
+      "uk": "З’єднання з Houdini не виходить за межі робочої станції та потребує секретного токена. Рельєф і моделі завантажуються лише з фіксованого списку сайтів."
+    },
+    {
+      "en": "<strong>A way to stop the AI at once</strong> (TS-7.5)",
+      "ja": "<strong>AIを即座に停止する手段</strong>（TS-7.5）",
+      "zh-CN": "<strong>立即停止 AI 的方法</strong>（TS-7.5）",
+      "ko": "<strong>AI를 즉시 중지하는 방법</strong>(TS-7.5)",
+      "fr": "<strong>Un moyen d'arrêter l'IA immédiatement</strong> (TS-7.5)",
+      "de": "<strong>Eine Möglichkeit, die KI sofort zu stoppen</strong> (TS-7.5)",
+      "es": "<strong>Una forma de detener la IA al instante</strong> (TS-7.5)",
+      "uk": "<strong>Спосіб негайно зупинити ШІ</strong> (TS-7.5)"
+    },
+    {
+      "en": "The Tear down button in the console cuts the AI off, and the AI can't reach that button. Work Houdini has already started runs to its end.",
+      "ja": "コンソールのTear downボタンでAIを切断できます。AIはこのボタンを操作できません。Houdiniがすでに開始した処理は最後まで実行されます。",
+      "zh-CN": "控制台中的 Tear down 按钮会切断 AI，而 AI 无法操作该按钮。Houdini 已经开始的工作会运行到结束。",
+      "ko": "콘솔의 Tear down 버튼을 누르면 AI 연결이 끊기며, AI는 이 버튼을 조작할 수 없습니다. Houdini가 이미 시작한 작업은 끝까지 실행됩니다.",
+      "fr": "Le bouton Tear down de la console déconnecte l'IA, qui n'a pas accès à ce bouton. Les calculs déjà lancés dans Houdini vont jusqu'à leur terme.",
+      "de": "Die Schaltfläche Tear down in der Konsole trennt die KI, und die KI hat keinen Zugriff darauf. Was Houdini bereits begonnen hat, läuft bis zum Ende.",
+      "es": "El botón Tear down de la consola desconecta la IA, que no puede acceder a ese botón. El trabajo que Houdini ya ha empezado continúa hasta terminar.",
+      "uk": "Кнопка Tear down у консолі від’єднує ШІ, і сам ШІ до цієї кнопки не дістане. Робота, яку Houdini вже почала, доходить до кінця."
+    },
+    {
+      "en": "<strong>A person approves important actions</strong> (TS-7.5)",
+      "ja": "<strong>重要な操作に対する人の承認</strong>（TS-7.5）",
+      "zh-CN": "<strong>重要操作由人批准</strong>（TS-7.5）",
+      "ko": "<strong>중요한 작업에 대한 사람의 승인</strong>(TS-7.5)",
+      "fr": "<strong>Une personne approuve les actions importantes</strong> (TS-7.5)",
+      "de": "<strong>Ein Mensch genehmigt wichtige Aktionen</strong> (TS-7.5)",
+      "es": "<strong>Una persona aprueba las acciones importantes</strong> (TS-7.5)",
+      "uk": "<strong>Важливі дії схвалює людина</strong> (TS-7.5)"
+    },
+    {
+      "en": "Renders are started by a person. Deleting nodes, clearing the scene and saving can be slowed down with a setting.",
+      "ja": "レンダリングは人が開始します。ノードの削除、シーンのクリア、保存は、設定で実行間隔を空けることができます。",
+      "zh-CN": "渲染由人启动。删除节点、清空场景和保存可以通过设置放慢执行。",
+      "ko": "렌더는 사람이 시작합니다. 노드 삭제, 씬 비우기, 저장은 설정으로 실행 속도를 늦출 수 있습니다.",
+      "fr": "Les rendus sont lancés par une personne. La suppression de nœuds, l'effacement de la scène et l'enregistrement peuvent être ralentis par un réglage.",
+      "de": "Renderings werden von einem Menschen gestartet. Das Löschen von Nodes, das Leeren der Szene und das Speichern lassen sich per Einstellung verlangsamen.",
+      "es": "Los renders los inicia una persona. El borrado de nodos, el vaciado de la escena y el guardado se pueden ralentizar con un ajuste.",
+      "uk": "Рендери запускає людина. Видалення вузлів, очищення сцени та збереження можна сповільнити налаштуванням."
+    },
+    {
+      "en": "<strong>A record of what the AI did</strong> (TS-7.2)",
+      "ja": "<strong>AIの操作の記録</strong>（TS-7.2）",
+      "zh-CN": "<strong>AI 操作记录</strong>（TS-7.2）",
+      "ko": "<strong>AI가 한 작업의 기록</strong>(TS-7.2)",
+      "fr": "<strong>Une trace de ce que l'IA a fait</strong> (TS-7.2)",
+      "de": "<strong>Ein Protokoll der KI-Aktionen</strong> (TS-7.2)",
+      "es": "<strong>Un registro de lo que hizo la IA</strong> (TS-7.2)",
+      "uk": "<strong>Запис того, що робив ШІ</strong> (TS-7.2)"
+    },
+    {
+      "en": "Every run writes its own log file, with the time, the tool and the result.",
+      "ja": "実行ごとに専用のログファイルを書き出し、時刻、ツール、結果を記録します。",
+      "zh-CN": "每次运行都会写入单独的日志文件，记录时间、工具和结果。",
+      "ko": "실행할 때마다 시간, 도구, 결과를 담은 별도의 로그 파일을 기록합니다.",
+      "fr": "Chaque session écrit son propre fichier journal, avec l'heure, l'outil et le résultat.",
+      "de": "Jeder Lauf schreibt eine eigene Logdatei mit Uhrzeit, Tool und Ergebnis.",
+      "es": "Cada ejecución escribe su propio archivo de registro, con la hora, la herramienta y el resultado.",
+      "uk": "Кожен запуск пише власний файл журналу з часом, інструментом і результатом."
+    },
+    {
+      "en": "<strong>An approved AI service</strong> (TS-7.4)",
+      "ja": "<strong>承認済みのAIサービス</strong>（TS-7.4）",
+      "zh-CN": "<strong>经批准的 AI 服务</strong>（TS-7.4）",
+      "ko": "<strong>승인된 AI 서비스</strong>(TS-7.4)",
+      "fr": "<strong>Un service d'IA approuvé</strong> (TS-7.4)",
+      "de": "<strong>Ein genehmigter KI-Dienst</strong> (TS-7.4)",
+      "es": "<strong>Un servicio de IA aprobado</strong> (TS-7.4)",
+      "uk": "<strong>Схвалений сервіс ШІ</strong> (TS-7.4)"
+    },
+    {
+      "en": "The studio picks and approves its own. What the AI reads from the scene goes to that service.",
+      "ja": "スタジオが自ら選び、承認します。AIがシーンから読み取った内容は、そのサービスに送られます。",
+      "zh-CN": "由工作室自行选择和批准。AI 从场景中读取的内容会发送到该服务。",
+      "ko": "스튜디오가 직접 선택하고 승인합니다. AI가 씬에서 읽은 내용은 해당 서비스로 전송됩니다.",
+      "fr": "Le studio choisit et approuve le sien. Ce que l'IA lit dans la scène est transmis à ce service.",
+      "de": "Das Studio wählt und genehmigt seinen eigenen. Was die KI aus der Szene liest, geht an diesen Dienst.",
+      "es": "El estudio elige y aprueba el suyo. Lo que la IA lee de la escena va a ese servicio.",
+      "uk": "Студія сама вибирає та схвалює свій. Те, що ШІ читає зі сцени, надходить до цього сервісу."
+    },
+    {
+      "en": "This is our own check. It isn't a TPN assessment, and <a>TPN doesn't issue certifications</a>.",
+      "ja": "これは当スタジオ自身による確認です。TPNの評価ではなく、<a>TPNは認証を発行していません</a>。",
+      "zh-CN": "这是我们自己的核查，不是 TPN 评估，而且 <a>TPN 不颁发认证</a>。",
+      "ko": "이 내용은 자체 점검 결과입니다. TPN 평가가 아니며, <a>TPN은 인증을 발급하지 않습니다</a>.",
+      "fr": "Il s'agit de notre propre vérification. Ce n'est pas une évaluation TPN, et <a>TPN ne délivre pas de certification</a>.",
+      "de": "Dies ist unsere eigene Prüfung. Sie ist kein TPN-Assessment, und <a>TPN stellt keine Zertifizierungen aus</a>.",
+      "es": "Es nuestra propia comprobación. No es una evaluación de TPN, y <a>TPN no emite certificaciones</a>.",
+      "uk": "Це наша власна перевірка. Вона не є оцінкою TPN, а <a>TPN не видає сертифікатів</a>."
     }
   ]
 }

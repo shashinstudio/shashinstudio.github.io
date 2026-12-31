@@ -52,10 +52,13 @@
 
     <header>
       <img src="/assets/logo-640.webp" alt="写真スタジオ — Shashin Studio LLC" width="640" height="353" fetchpriority="high" style="max-width: 320px; width: 100%; height: auto; display: block; margin-bottom: 1.25rem; filter: drop-shadow(0 0 14px rgba(167, 139, 250, 0.25));" />
-      <div class="eyebrow">Technical &amp; Licensing Brief · v0.1.0</div>
-      <h1>Houdini 21 Rust Automation Bridge (<code>houdini-bridge-mcp</code>)</h1>
+      <div class="eyebrow">Technical &amp; Licensing Brief · v0.1.1</div>
+      <h1>Houdini MCP Server: Rust Automation Bridge for Houdini 21 (<code>houdini-bridge-mcp</code>)</h1>
       <p class="lead">
         A sole-authored, memory-safe Rust MCP gateway that drives SideFX Houdini 21 and Solaris/USD through <strong>1,467 strictly typed, schema-validated operations</strong>—eliminating arbitrary code execution by construction.
+      </p>
+      <p class="lead">
+        Checked against the <a href="#film-rules">film studios' own AI security rules</a>: a fixed tool list, one working folder, and a connection to Houdini that stays on the workstation.
       </p>
       <div class="spec-grid">
         <div class="spec-box">
@@ -145,6 +148,54 @@
       </div>
       <p>
         See <a href="/houdini-bridge/comparison/">how it compares with 105 other MCP servers and AI bridges for Houdini and Blender</a>, with links to the code.
+      </p>
+
+      <h3 id="film-rules" style="margin-top: 2.25rem;">Against the Film Studios' AI Security Rules</h3>
+      <p>
+        The film studios publish <a href="https://trustedpartnernetwork.org/uploads/documents/mpa-content-security-best-practices-v5.3.2-ai-supplemental-v1.0_september-23-2026_english.xlsx">content security rules</a> (MPA Best Practices v5.3.2, September 2026), with a part for AI that acts on its own. This is what the bridge does for each one.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>What the Rules Ask For</th>
+              <th>What the Bridge Does</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>A list of allowed tools</strong> (TS-7.5)</td>
+              <td>A fixed list of 1,467 typed tools. None of them runs free-form Python or HScript.</td>
+            </tr>
+            <tr>
+              <td><strong>Least access</strong> (TS-7.5)</td>
+              <td>All files stay inside one working folder. The one tool that takes code, for VEX snippets, checks each snippet and is off until a person turns it on.</td>
+            </tr>
+            <tr>
+              <td><strong>Limits on the network</strong> (TS-7.5)</td>
+              <td>The connection to Houdini stays on the workstation and needs a secret token. Terrain and model downloads go only to a fixed list of sites.</td>
+            </tr>
+            <tr>
+              <td><strong>A way to stop the AI at once</strong> (TS-7.5)</td>
+              <td>The Tear down button in the console cuts the AI off, and the AI can't reach that button. Work Houdini has already started runs to its end.</td>
+            </tr>
+            <tr>
+              <td><strong>A person approves important actions</strong> (TS-7.5)</td>
+              <td>Renders are started by a person. Deleting nodes, clearing the scene and saving can be slowed down with a setting.</td>
+            </tr>
+            <tr>
+              <td><strong>A record of what the AI did</strong> (TS-7.2)</td>
+              <td>Every run writes its own log file, with the time, the tool and the result.</td>
+            </tr>
+            <tr>
+              <td><strong>An approved AI service</strong> (TS-7.4)</td>
+              <td>The studio picks and approves its own. What the AI reads from the scene goes to that service.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        This is our own check. It isn't a TPN assessment, and <a href="https://trustedpartnernetwork.org/faqs/">TPN doesn't issue certifications</a>.
       </p>
     </section>
 
