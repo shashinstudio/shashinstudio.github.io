@@ -2766,14 +2766,14 @@
       "uk": "Три речі в <code>houdini-bridge-mcp</code>, яких немає в жодному з інших 105 проєктів:"
     },
     {
-      "en": "<strong>All three safety walls at once.</strong> No tool that runs whatever code the AI writes, every file kept inside one working folder, and a session token on every request. 58 of the 68 Houdini projects let the AI run any code, and 8 of the 68 have a written security policy.",
-      "ja": "<strong>3つの安全の壁をすべて備えています。</strong>AIが書いたコードを何でも実行するツールはなく、すべてのファイルは1つの作業フォルダー内に収まり、すべてのリクエストにセッショントークンが必要です。Houdini向け68プロジェクトのうち58はAIに任意のコードの実行を許し、文書化されたセキュリティポリシーがあるのは68のうち8です。",
-      "zh-CN": "<strong>同时具备全部三道安全墙。</strong>没有可运行 AI 所写任意代码的工具，所有文件都限制在一个工作文件夹内，每个请求都需要会话令牌。68 个 Houdini 项目中有 58 个允许 AI 运行任意代码，有书面安全策略的为 68 个中的 8 个。",
-      "ko": "<strong>세 가지 안전장치를 모두 갖췄습니다.</strong> AI가 작성한 코드를 무엇이든 실행하는 도구가 없고, 모든 파일은 하나의 작업 폴더 안에만 있으며, 모든 요청에 세션 토큰이 필요합니다. Houdini 프로젝트 68개 중 58개는 AI가 임의 코드를 실행할 수 있게 하고, 문서화된 보안 정책이 있는 것은 68개 중 8개입니다.",
-      "fr": "<strong>Les trois barrières de sécurité à la fois.</strong> Aucun outil qui exécute n'importe quel code écrit par l'IA, tous les fichiers confinés dans un seul dossier de travail et un jeton de session exigé à chaque requête. 58 des 68 projets Houdini laissent l'IA exécuter n'importe quel code, et 8 sur 68 ont une politique de sécurité écrite.",
-      "de": "<strong>Alle drei Schutzmauern zugleich.</strong> Kein Tool, das jeden von der KI geschriebenen Code ausführt, alle Dateien in einem einzigen Arbeitsordner und ein Sitzungstoken bei jeder Anfrage. 58 der 68 Houdini-Projekte lassen die KI beliebigen Code ausführen, und 8 der 68 haben eine schriftliche Sicherheitsrichtlinie.",
-      "es": "<strong>Las tres barreras de seguridad a la vez.</strong> Ninguna herramienta que ejecute cualquier código que escriba la IA, todos los archivos dentro de una sola carpeta de trabajo y un token de sesión en cada petición. 58 de los 68 proyectos de Houdini dejan que la IA ejecute cualquier código, y 8 de los 68 tienen una política de seguridad escrita.",
-      "uk": "<strong>Усі три стіни безпеки разом.</strong> Немає інструмента, який запускає будь-що, що напише ШІ; усі файли залишаються в одній робочій папці; кожен запит має токен сеансу. 58 із 68 проєктів для Houdini дозволяють ШІ запускати будь-який код, і 8 із 68 мають письмову політику безпеки."
+      "en": "<strong>All three safety walls at once.</strong> No tool that runs whatever code the AI writes, every file kept inside one working folder, and a session token on every request. 58 of the 68 Houdini projects let the AI run any code, and 9 of the 68 have a written security policy.",
+      "ja": "<strong>3つの安全の壁をすべて備えています。</strong>AIが書いたコードを何でも実行するツールはなく、すべてのファイルは1つの作業フォルダー内に収まり、すべてのリクエストにセッショントークンが必要です。Houdini向け68プロジェクトのうち58はAIに任意のコードの実行を許し、文書化されたセキュリティポリシーがあるのは68のうち9です。",
+      "zh-CN": "<strong>同时具备全部三道安全墙。</strong>没有可运行 AI 所写任意代码的工具，所有文件都限制在一个工作文件夹内，每个请求都需要会话令牌。68 个 Houdini 项目中有 58 个允许 AI 运行任意代码，有书面安全策略的为 68 个中的 9 个。",
+      "ko": "<strong>세 가지 안전장치를 모두 갖췄습니다.</strong> AI가 작성한 코드를 무엇이든 실행하는 도구가 없고, 모든 파일은 하나의 작업 폴더 안에만 있으며, 모든 요청에 세션 토큰이 필요합니다. Houdini 프로젝트 68개 중 58개는 AI가 임의 코드를 실행할 수 있게 하고, 문서화된 보안 정책이 있는 것은 68개 중 9개입니다.",
+      "fr": "<strong>Les trois barrières de sécurité à la fois.</strong> Aucun outil qui exécute n'importe quel code écrit par l'IA, tous les fichiers confinés dans un seul dossier de travail et un jeton de session exigé à chaque requête. 58 des 68 projets Houdini laissent l'IA exécuter n'importe quel code, et 9 sur 68 ont une politique de sécurité écrite.",
+      "de": "<strong>Alle drei Schutzmauern zugleich.</strong> Kein Tool, das jeden von der KI geschriebenen Code ausführt, alle Dateien in einem einzigen Arbeitsordner und ein Sitzungstoken bei jeder Anfrage. 58 der 68 Houdini-Projekte lassen die KI beliebigen Code ausführen, und 9 der 68 haben eine schriftliche Sicherheitsrichtlinie.",
+      "es": "<strong>Las tres barreras de seguridad a la vez.</strong> Ninguna herramienta que ejecute cualquier código que escriba la IA, todos los archivos dentro de una sola carpeta de trabajo y un token de sesión en cada petición. 58 de los 68 proyectos de Houdini dejan que la IA ejecute cualquier código, y 9 de los 68 tienen una política de seguridad escrita.",
+      "uk": "<strong>Усі три стіни безпеки разом.</strong> Немає інструмента, який запускає будь-що, що напише ШІ; усі файли залишаються в одній робочій папці; кожен запит має токен сеансу. 58 із 68 проєктів для Houdini дозволяють ШІ запускати будь-який код, і 9 із 68 мають письмову політику безпеки."
     },
     {
       "en": "<strong>Real places, built in.</strong> It downloads real elevation for the coordinates you give it, and opens LAS, LAZ and E57 laser scans. Up to 1 m lidar in the United States, 0.5 m in the Netherlands and parts of France, 1 m in England, 5 m in Spain and parts of Australia, and 30 m worldwide.",
@@ -3636,14 +3636,14 @@
       "uk": "<strong>Хто зробив:</strong> Shashin Studio LLC, розробник <code>houdini-bridge-mcp</code>. Код прочитано за допомогою Claude, моделі ШІ від Anthropic."
     },
     {
-      "en": "<strong>When:</strong> December 29, 2026. The links go to the code as it was on that day. These projects change quickly, so check the current version before you decide.",
-      "ja": "<strong>時期:</strong> 2026年12月29日。リンク先は、その日時点のコードです。これらのプロジェクトは変化が速いため、判断の前に最新版をご確認ください。",
-      "zh-CN": "<strong>时间：</strong>2026年12月29日。链接指向当天的代码版本。这些项目变化很快，做决定前请查看当前版本。",
-      "ko": "<strong>시점:</strong> 2026년 12월 29일. 링크는 그날의 코드로 연결됩니다. 이 프로젝트들은 빠르게 바뀌므로 결정하기 전에 최신 버전을 확인하세요.",
-      "fr": "<strong>Quand :</strong> le 29 décembre 2026. Les liens mènent au code tel qu'il était ce jour-là. Ces projets évoluent vite, vérifiez donc la version actuelle avant de décider.",
-      "de": "<strong>Wann:</strong> 29. Dezember 2026. Die Links führen zum Code vom selben Tag. Diese Projekte ändern sich schnell, prüfen Sie also die aktuelle Version, bevor Sie sich entscheiden.",
-      "es": "<strong>Cuándo:</strong> el 29 de diciembre de 2026. Los enlaces llevan al código tal como estaba ese día. Estos proyectos cambian rápido, así que comprueba la versión actual antes de decidir.",
-      "uk": "<strong>Коли:</strong> 29 грудня 2026 року. Посилання ведуть до коду, яким він був того дня. Ці проєкти швидко змінюються, тож перш ніж вирішувати, перевірте поточну версію."
+      "en": "<strong>When:</strong> December 29, 2026. The links go to the code as it was on that day. <code>KlawsFX/houdini-copilot</code> was read again on December 31, 2026, because its older code is no longer online. These projects change quickly, so check the current version before you decide.",
+      "ja": "<strong>時期:</strong> 2026年12月29日。リンク先は、その日時点のコードです。<code>KlawsFX/houdini-copilot</code>は、以前のコードが公開されなくなったため、2026年12月31日に改めて確認しました。これらのプロジェクトは変化が速いため、判断の前に最新版をご確認ください。",
+      "zh-CN": "<strong>时间：</strong>2026年12月29日。链接指向当天的代码版本。<code>KlawsFX/houdini-copilot</code> 的旧代码已不在线，因此于2026年12月31日重新阅读。这些项目变化很快，做决定前请查看当前版本。",
+      "ko": "<strong>시점:</strong> 2026년 12월 29일. 링크는 그날의 코드로 연결됩니다. <code>KlawsFX/houdini-copilot</code>은 이전 코드가 더 이상 공개되어 있지 않아 2026년 12월 31일에 다시 확인했습니다. 이 프로젝트들은 빠르게 바뀌므로 결정하기 전에 최신 버전을 확인하세요.",
+      "fr": "<strong>Quand :</strong> le 29 décembre 2026. Les liens mènent au code tel qu'il était ce jour-là. <code>KlawsFX/houdini-copilot</code> a été relu le 31 décembre 2026, car son ancien code n'est plus en ligne. Ces projets évoluent vite, vérifiez donc la version actuelle avant de décider.",
+      "de": "<strong>Wann:</strong> 29. Dezember 2026. Die Links führen zum Code vom selben Tag. <code>KlawsFX/houdini-copilot</code> wurde am 31. Dezember 2026 erneut gelesen, weil der ältere Code nicht mehr online ist. Diese Projekte ändern sich schnell, prüfen Sie also die aktuelle Version, bevor Sie sich entscheiden.",
+      "es": "<strong>Cuándo:</strong> el 29 de diciembre de 2026. Los enlaces llevan al código tal como estaba ese día. <code>KlawsFX/houdini-copilot</code> se volvió a leer el 31 de diciembre de 2026, porque su código anterior ya no está en línea. Estos proyectos cambian rápido, así que comprueba la versión actual antes de decidir.",
+      "uk": "<strong>Коли:</strong> 29 грудня 2026 року. Посилання ведуть до коду, яким він був того дня. <code>KlawsFX/houdini-copilot</code> прочитано ще раз 31 грудня 2026 року, бо його старішого коду вже немає в мережі. Ці проєкти швидко змінюються, тож перш ніж вирішувати, перевірте поточну версію."
     },
     {
       "en": "<strong>Which Houdini projects:</strong> every one we could find on GitHub, 77 in all. 68 are working tools. The other nine are sales pages, instructions without a program, or something else.",
