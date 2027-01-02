@@ -105,7 +105,7 @@
         <tr>
           <td>Prior to 04:55</td>
           <td><code>v0.1.1</code> Tagged &amp; Refactor Merged</td>
-          <td><code>houdini-bridge-mcp</code> <code>v0.1.1</code> is tagged on GitHub (PR #5). Subsequent PRs merged to <code>main</code> —including splitting the 28,000-line <code>tools.rs</code> into modular folders (PR #4), adding Japanese and Ukrainian documentation (PRs #10, #12, #13), adding glama.json/package.json metadata (PR #14), and clearing compiler warnings (PR #15)—make zero changes to tool schemas, names, or behavior.</td>
+          <td><code>houdini-bridge-mcp</code> <code>v0.1.1</code> is tagged on GitHub (PR #5). Subsequent PRs merged to <code>main</code> —including adding Japanese and Ukrainian documentation (PRs #10, #12, #13), adding glama.json/package.json metadata (PR #14), and clearing compiler warnings (PR #15)—make zero changes to tool schemas, names, or behavior, while a separate refactoring branch splitting <code>tools.rs</code> into modular folders remained in draft status (PR #4, merged Jan 1).</td>
         </tr>
         <tr>
           <td>04:55</td>
@@ -130,7 +130,7 @@
         <tr>
           <td>15:09</td>
           <td>Repository Scrubbed (PR <code>#20</code>)</td>
-          <td><code>glama.json</code> and all Glama badges are removed from <code>README.md</code>, <code>README.ja.md</code>, and <code>README.uk.md</code> (<code>eviscerations/houdini-bridge-mcp#20</code>), severing all references to Glama from the repository.</td>
+          <td><code>glama.json</code> and all Glama badges are removed from <code><a href="https://github.com/eviscerations/houdini-bridge-mcp/blob/main/README.md" rel="noopener">README.md</a></code>, <code><a href="https://github.com/eviscerations/houdini-bridge-mcp/blob/main/README.ja.md" rel="noopener">README.ja.md</a></code>, and <code><a href="https://github.com/eviscerations/houdini-bridge-mcp/blob/main/README.uk.md" rel="noopener">README.uk.md</a></code> (<code><a href="https://github.com/eviscerations/houdini-bridge-mcp/pull/20" rel="noopener">eviscerations/houdini-bridge-mcp#20</a></code>), severing all references to Glama from the repository.</td>
         </tr>
       </tbody>
     </table>
@@ -194,7 +194,7 @@
 
     <h3>Defect 1: Unauthorized Semantic Version Fabrication</h3>
     <p>
-      Tagging <code>v0.1.1</code> was an intentional release action. Merging a subsequent refactoring PR that split a 2.5 MB Rust source file (<code>tools.rs</code>) into categorized modules under <code>gateway/src/tools/</code> was not. Glama’s ingestion pipeline inferred a version bump from commit/PR activity on <code>main</code> and published <code>v0.1.2</code> as an official release version—creating a phantom version string that exists nowhere in Git tags, GitHub Releases, or the official MCP Registry.
+      Tagging <code>v0.1.1</code> was an intentional release action. Neither the routine maintenance PRs merged to <code>main</code> (#5–#17) nor the in-progress <code>tools.rs</code> modularization branch (#4, held in draft until Jan 1) constituted a <code>v0.1.2</code> release. Glama’s ingestion pipeline inferred a version bump from commit/PR activity on <code>main</code> and published <code>v0.1.2</code> as an official release version—creating a phantom version string that exists nowhere in Git tags, GitHub Releases, or the official MCP Registry.
     </p>
 
     <h3>Defect 2: Self-Contradictory Macro Scoring (5/5 Completeness vs. 1/5 Tool Count)</h3>
@@ -285,7 +285,7 @@
       Deleting a customer’s listing and banning them from Discord when presented with a reproducible bug report does not fix a broken grading rubric—it simply confirms that the rubric cannot survive technical scrutiny.
     </p>
     <div class="callout">
-      <strong>Verification &amp; Source Artifacts:</strong> The complete architecture documentation, Ukrainian and Japanese localizations, security threat model, and 105-repository comparison matrix for <code>houdini-bridge-mcp</code> remain publicly auditable at <a href="https://shashin.studio">shashin.studio/houdini-bridge/</a> and on <a href="https://github.com" rel="noopener">GitHub</a>.
+      <strong>Verification &amp; Source Artifacts:</strong> Audit the complete <a href="https://github.com/eviscerations/houdini-bridge-mcp/blob/main/ARCHITECTURE.md" rel="noopener">architecture documentation</a>, <a href="https://github.com/eviscerations/houdini-bridge-mcp/blob/main/SECURITY.md" rel="noopener">security threat model</a>, Ukrainian and Japanese localizations, and 105-repository comparison matrix for <code>houdini-bridge-mcp</code> at <a href="https://shashin.studio/houdini-bridge/comparison">shashin.studio/houdini-bridge/comparison/</a> and on <a href="https://github.com/eviscerations/houdini-bridge-mcp/" rel="noopener">GitHub</a>.
     </div>
   </section>
 
