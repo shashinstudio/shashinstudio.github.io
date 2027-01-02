@@ -1,1 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Post-Mortem: Automated MCP Grading, Paid Priority Queues, and Glama's TDQS — Shashin Studio</title>
+  <meta name="description" content="A technical audit of Glama.ai's Tool Description Quality Score (TDQS) methodology, unauthorized version fabrication, and retaliatory delisting of houdini-bridge-mcp." />
+  <style>
+    :root {
+      --bg: #0c0e12;
+      --surface: #13171f;
+      --border: #242b38;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --ok: #22c55e;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem 6rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .kicker {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      font-size: 2.1rem;
+      line-height: 1.2;
+      margin: 0 0 1rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+    h2 {
+      font-size: 1.45rem;
+      margin: 3rem 0 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 1.12rem;
+      margin: 1.75rem 0 0.6rem;
+      color: #f8fafc;
+    }
+    p { margin: 0 0 1.15rem; }
+    ul, ol { margin: 0 0 1.25rem; padding-left: 1.4rem; }
+    li { margin-bottom: 0.55rem; }
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.12em 0.38em;
+      border-radius: 4px;
+    }
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1rem 1.15rem;
+      border-radius: 6px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      line-height: 1.5;
+      margin: 1.25rem 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.75rem 0.85rem;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    blockquote {
+      margin: 1.5rem 0;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      color: var(--text);
+    }
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--warn);
+      padding: 1rem 1.25rem;
+      border-radius: 4px;
+      margin: 1.5rem 0;
+    }
+    .tag-bad { color: var(--danger); font-family: var(--mono); font-weight: 600; }
+    .tag-good { color: var(--ok); font-family: var(--mono); font-weight: 600; }
+    figure {
+      margin: 1.75rem 0;
+      padding: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    figcaption {
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.65rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="kicker">Engineering Post-Mortem &amp; Benchmark Audit</div>
+    <h1>When a Paid Directory Grades Compliance as a Defect: A Vivisection of Glama’s TDQS</h1>
+    <div class="meta">
+      <span>Author: Eric (Shashin Studio LLC)</span>
+      <span>Subject: houdini-bridge-mcp (v0.1.1) vs. Glama.ai TDQS v1.3</span>
+      <span>Date: December 31, 2026</span>
+    </div>
+  </header>
 
+  <section id="executive-summary">
+    <h2>1. Executive Summary</h2>
+    <p>
+      For six months, Shashin Studio LLC was a user of <a href="https://glama.ai" rel="noopener">Glama.ai</a>, an MCP server directory operated by Frank Fiegel that monetizes developer visibility through paid priority inspection and indexing queues. On December 31, 2026, following a series of routine post-v0.1.1 maintenance pull requests on <code>main</code>, (spanning documentation updates, localization files, metadata/CI additions, and internal code refactoring), Glama’s automated indexing pipeline fabricated a semantic version release (<code>v0.1.2</code>) that was never tagged or authorized, and published an automated <strong>Tool Description Quality Score (TDQS)</strong> grading all 1,467 typed tools with an overall score of <strong>B (3.0 / 5.0)</strong>.
+    </p>
+    <p>
+      When a studio Technical Director, InfoSec engineer, or procurement lead vets third-party software for production pipelines—particularly under Trusted Partner Network (TPN) and Motion Picture Association (MPA) security requirements—public quality badges and per-tool critiques carry real commercial weight. A substandard grade accompanied by 1,467 automated criticisms creates measurable friction for software engineered specifically to eliminate remote code execution (RCE).
+    </p>
+    <p>
+      After auditing all 1,467 tool evaluations against Glama’s own published TDQS v1.3 specification, I sent a documented, receipts-backed bug report to Frank Fiegel detailing eight structural defects in his grading pipeline. Rather than addressing a single technical finding or correcting the unauthorized version number, he deleted the listing and banned my account from the Glama Discord server within 30 seconds.
+    </p>
+  </section>
+
+  <section id="timeline">
+    <h2>2. Chronology &amp; Primary Artifacts</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Timestamp (Dec 31, 2026)</th>
+          <th>Event</th>
+          <th>Technical / Operational Detail</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Prior to 04:55</td>
+          <td><code>v0.1.1</code> Tagged &amp; Refactor Merged</td>
+          <td><code>houdini-bridge-mcp</code> <code>v0.1.1</code> is tagged on GitHub (PR #5). Subsequent PRs merged to <code>main</code> —including splitting the 28,000-line <code>tools.rs</code> into modular folders (PR #4), adding Japanese and Ukrainian documentation (PRs #10, #12, #13), adding glama.json/package.json metadata (PR #14), and clearing compiler warnings (PR #15)—make zero changes to tool schemas, names, or behavior.</td>
+        </tr>
+        <tr>
+          <td>04:55</td>
+          <td>Unauthorized <code>v0.1.2</code> Minted &amp; Graded</td>
+          <td>Glama’s crawler ingests recent post- <code>v0.1.1</code> commit activity on <code>main</code> , synthesizes a nonexistent <code>v0.1.2</code> release without a Git tag or MCP Registry publication, and runs TDQS v1.3 across all 1,467 tools.</td>
+        </tr>
+        <tr>
+          <td>09:49 AM</td>
+          <td>Technical Audit Submitted</td>
+          <td>A formal 8-point technical report with saved page captures, schema comparisons, and rubric citations is emailed to <code>frank@glama.ai</code>.</td>
+        </tr>
+        <tr>
+          <td>~10:30 AM</td>
+          <td>Listing Deleted &amp; *Refunded</td>
+          <td>Frank Fiegel replies with a single sentence: <em>"Your listing was removed and you were refunded."</em> Zero technical points are answered; the fabricated version bug is unacknowledged.</td>
+        </tr>
+        <tr>
+          <td>10:46 AM</td>
+          <td>Discord Ban</td>
+          <td>A Glama server moderator removes my account from the Glama Discord server without warning or explanation.</td>
+        </tr>
+        <tr>
+          <td>15:09</td>
+          <td>Repository Scrubbed (PR <code>#20</code>)</td>
+          <td><code>glama.json</code> and all Glama badges are removed from <code>README.md</code>, <code>README.ja.md</code>, and <code>README.uk.md</code> (<code>eviscerations/houdini-bridge-mcp#20</code>), severing all references to Glama from the repository.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Optional: drop your saved screenshots into /blog/assets/ and uncomment -->
+    <!--
+    <figure>
+      <img src="./assets/frank-email-response.png" alt="Email from Frank Fiegel deleting listing and issuing refund" style="max-width:100%;height:auto;" />
+      <figcaption>Artifact A: Full email response from Frank Fiegel upon receiving a documented bug report on Glama's paid grading queue.</figcaption>
+    </figure>
+    <figure>
+      <img src="./assets/glama-discord-ban.png" alt="Discord moderation notice removing account from Glama" style="max-width:100%;height:auto;" />
+      <figcaption>Artifact B: Discord removal notice issued 16 minutes after the listing deletion email.</figcaption>
+    </figure>
+    -->
+  </section>
+
+  <section id="security-inversion">
+    <h2>3. The Core Perversion: Rewarding RCE Shells, Penalizing Compliance</h2>
+    <p>
+      Across 105 Houdini and Blender MCP implementations benchmarked on <a href="/houdini-bridge/comparison/">Shashin Studio’s comparison matrix</a>, the overwhelming majority follow a shortcut architecture: expose one or two generic endpoints (such as <code>execute_python</code> or <code>run_code</code>) that pass arbitrary strings directly into the host application’s embedded Python interpreter.
+    </p>
+    <p>
+      In any professional VFX, animation, or AAA game studio operating under TPN/MPA content security guidelines, an unguarded arbitrary code execution bridge is an immediate InfoSec disqualification. <code>houdini-bridge-mcp</code> was built from the ground up to solve that exact compliance blocker:
+    </p>
+    <ul>
+      <li><strong>Zero Arbitrary Code Execution:</strong> No <code>eval()</code>, no <code>exec()</code>, no arbitrary Python or HScript endpoints exist anywhere in the Rust gateway or Houdini 21.0.671 executor.</li>
+      <li><strong>Compile-Time Typed Surface:</strong> Every operation is one of 1,467 explicitly typed, schema-clamped handlers in Rust with strict numeric bounds, enum allowlists, and canonical <code>realpath</code> single-folder filesystem confinement.</li>
+      <li><strong>Human-Gated Execution:</strong> Heavy renders, disk exports, and Safe-VEX wrangles are wire-only or default-OFF until explicitly consented by the human operator.</li>
+    </ul>
+    <p>
+      Glama’s TDQS rubric inverts real-world engineering safety. Because TDQS penalizes any server with more than 50 tools on a raw count curve—while evaluating isolated tool descriptions without inspecting security architecture—it hands <strong>A</strong> grades to single-endpoint Python RCE shells and marks down a sandboxed, schema-validated DCC bridge for the crime of actually modeling the application’s surface safely.
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Architecture Pattern</th>
+          <th>Studio InfoSec / TPN Reality</th>
+          <th>Glama TDQS Treatment</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Single-tool RCE wrapper</strong><br><code>execute_python(code: str)</code></td>
+          <td><span class="tag-bad">FAIL / BANNED</span><br>Unrestricted CPython execution, filesystem traversal, network access, zero parameter validation.</td>
+          <td><span class="tag-good">Grade: A</span><br>Passes "Tool Count" (1 tool &le; 15) and "Disambiguation" (nothing to disambiguate when one tool runs arbitrary code).</td>
+        </tr>
+        <tr>
+          <td><strong>Schema-clamped DCC bridge</strong><br><code>1,467 typed tools + progressive discovery</code></td>
+          <td><span class="tag-good">COMPLIANT</span><br>Zero RCE surface, compile-time parameter clamping, <code>realpath</code> confinement, auditable calls.</td>
+          <td><span class="tag-bad">Grade: B (3.0 / 5.0)</span><br>Slapped with <code>1/5</code> on Tool Count ("extreme mismatch") and <code>2/5</code> on Disambiguation despite receiving <code>5/5</code> on Completeness.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="forensic-defects">
+    <h2>4. Forensic Audit of TDQS v1.3 Defects</h2>
+
+    <h3>Defect 1: Unauthorized Semantic Version Fabrication</h3>
+    <p>
+      Tagging <code>v0.1.1</code> was an intentional release action. Merging a subsequent refactoring PR that split a 2.5 MB Rust source file (<code>tools.rs</code>) into categorized modules under <code>gateway/src/tools/</code> was not. Glama’s ingestion pipeline inferred a version bump from commit/PR activity on <code>main</code> and published <code>v0.1.2</code> as an official release version—creating a phantom version string that exists nowhere in Git tags, GitHub Releases, or the official MCP Registry.
+    </p>
+
+    <h3>Defect 2: Self-Contradictory Macro Scoring (5/5 Completeness vs. 1/5 Tool Count)</h3>
+    <p>
+      In its own summary card for <code>houdini-bridge-mcp</code>, TDQS wrote:
+    </p>
+    <blockquote>
+      "Coverage of the Houdini domain is essentially exhaustive: full SOP/OBJ/LOP/DOP/COP/CHOP/VOP lanes, modelling, rigging/KineFX, crowds, all sim families (FLIP, pyro, RBD, MPM, Vellum, FEM, POP), terrain/heightfields, grooming, USDA/Solaris, import/export bridges, and ML/CV tools... no obvious gaps." — <strong>Completeness: 5/5</strong>
+    </blockquote>
+    <p>
+      Directly beside that <code>5/5</code> assessment, TDQS assigned <strong>Tool Count: 1/5</strong>, asserting as an empirical fact that <em>"the catalog is far too large for reliable tool selection and planning"</em> without ever executing a single benchmark run or measuring task completion. SideFX Houdini 21 ships thousands of distinct operators across multiple contexts; covering that domain exhaustively without an arbitrary code-execution backdoor mathematically requires more than 50 typed tools. A rubric that awards <code>5/5</code> for exhaustive domain coverage while awarding <code>1/5</code> for the tool count required to achieve it is internally incoherent.
+    </p>
+
+    <h3>Defect 3: Penalizing Security Boundaries as "Cryptic Jargon"</h3>
+    <p>
+      To prevent an LLM from attempting file writes or code injection through data-only nodes, <code>catalog.json</code> explicitly annotates pure-data handlers with clear boundary statements such as <code>"Data-only: no file/code/expression surface."</code> Across dozens of tools (including <code>chop_attribute</code>, <code>chop_blend</code>, <code>crowd_assign_layers</code>, <code>motion_clip_blend</code>, and <code>usd_prune</code>), Glama’s LLM grader repeatedly docked Conciseness and Behavior scores by labeling those security notices <em>"opaque internal jargon"</em> and <em>"cryptic to the point of opacity."</em>
+    </p>
+
+    <h3>Defect 4: Contradicting Glama’s Own Published Author Specification</h3>
+    <p>
+      Glama’s published TDQS v1.3 author guide explicitly states that documenting parameter constraints inside the JSON Schema input properties earns full credit alongside prose descriptions (<em>"Either channel earns the credit"</em>). In <code>houdini-bridge-mcp</code>, all 16,570 parameters are rigorously typed and bounded in the schema (<code>min</code>, <code>max</code>, <code>choices</code>, <code>len</code>, <code>kind</code>). Yet the grader prompt docked 1,118 of 1,467 tools to <code>3/5</code> on parameter documentation for not duplicating those schema bounds verbatim in prose—while simultaneously priming the grader LLM with an adversarial bias instruction telling it upfront that <em>"Most descriptions are mediocre."</em>
+    </p>
+
+    <h3>Defect 5: Non-Deterministic Grading on Identical Strings</h3>
+    <p>
+      Reproducibility is a baseline requirement for any automated software benchmark. Across symmetric tool pairs in the catalog—such as left/right or front/back rigging components sharing identical parameter structures and parallel descriptions—TDQS assigned divergent letter grades and conflicting critiques. An unseeded, temperature-drifting LLM prompt passing judgment over isolated strings is not a reproducible audit.
+    </p>
+
+    <h3>Defect 6: Impossible Catch-22 Token Demands</h3>
+    <p>
+      On individual nodes such as <code>cop_blur</code> or <code>usd_prim_sphere</code>, TDQS penalized descriptions for not enumerating and contrasting every sibling tool in the catalog (e.g., demanding <code>cop_blur</code> contrast itself against <code>cop_streak_blur</code> and <code>attribute_blur</code>). Had those cross-references been stuffed into all 1,467 tool descriptions, the upfront context token footprint would have exploded—triggering automatic penalties under TDQS’s own Conciseness rubric.
+    </p>
+  </section>
+
+  <section id="progressive-discovery">
+    <h2>5. What TDQS Completely Missed: The Four-Tier Progressive Discovery Stack</h2>
+    <p>
+      TDQS’s entire critique rests on a naive architectural assumption: that an agent connects to an MCP server, dumps all 1,467 tool descriptions into its context window at once, and blindly guesses between similarly named endpoints.
+    </p>
+    <p>
+      In reality, <code>houdini-bridge-mcp</code> implements a <strong>four-tier progressive discovery architecture</strong> backed by offline, headless-verified Houdini 21.0.671 reference files so the agent never guesses and never pays upfront token bloat:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Layer</th>
+          <th>Artifact / Tool</th>
+          <th>Engineering Function</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Tier 1: Entry &amp; Intent Routing</strong></td>
+          <td><code>capabilities</code> &rarr; <code>recipe_reference</code><br>(<code>reference/recipes.json</code>)</td>
+          <td>Routes user intent across 32 classification rules (split into <code>image-element</code> nouns and <code>task-intent</code> verbs) into 35+ ordered multi-step workflows across 15 Houdini domains, complete with curated <code>tool_manifest</code> lists, <code>OUT_</code> landmark conventions, cheap <code>read_geo_stats</code> verification gates, and known Houdini 21 cook traps.</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 2: Live-Probed Node Truth</strong></td>
+          <td><code>node_reference</code><br>(<code>reference/tool_nodes.json</code> &amp; <code>HOUDINI_NODES.md</code>)</td>
+          <td>Serves exact parameter names, types, menus, defaults, and ranges probed directly from a live Houdini 21.0.671 instance (covering SOP, OBJ, LOP, Driver, and all 246 Copernicus <code>COP</code> nodes) on demand—eliminating parameter hallucination without inflating base tool schemas.</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 3: Human-Gated VEX Cookbook</strong></td>
+          <td><code>vex_reference</code><br>(<code>reference/vex_functions.json</code> &amp; <code>VEX_REFERENCE.md</code>)</td>
+          <td>Indexes all 1,073 Houdini 21.0.671 VEX function signatures across 41 categories alongside 20 domains of headless-verified VEX idioms. When a workflow needs custom VEX (flagged via <code>wrangle_opportunity</code>), the server serves verified code as text for the human to paste, keeping execution human-gated.</td>
+        </tr>
+        <tr>
+          <td><strong>Tier 4: Clamped Rust Execution</strong></td>
+          <td><code>catalog.json</code> / <code>gateway/src/tools/</code></td>
+          <td>Executes validated, range-clamped, <code>realpath</code>-confined calls (or atomic <code>batch</code> chains of up to 64 ops) over loopback HTTP to a single-threaded, data-only Python executor inside Houdini 21.0.671.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Glama’s automated pipeline never called <code>capabilities</code>, never inspected <code>recipes.json</code>, never read <code>tool_nodes.json</code>, and never evaluated <code>vex_functions.json</code>. It scraped raw tool strings, fed them into a biased LLM prompt, and published the resulting hallucinations as an authoritative quality grade.
+    </p>
+  </section>
+
+  <section id="conclusion">
+    <h2>6. Conclusion: Why Paid Priority Queues Require Accountability</h2>
+    <p>
+      Directory operators are free to run whatever experimental heuristics they want on hobbyist indexes. The line is crossed when a platform <strong>charges developers money for priority indexing</strong>, fabricates unauthorized version numbers from refactoring commits, and attaches misleading, self-contradictory quality grades that misrepresent security-critical engineering to enterprise evaluators.
+    </p>
+    <p>
+      Deleting a customer’s listing and banning them from Discord when presented with a reproducible bug report does not fix a broken grading rubric—it simply confirms that the rubric cannot survive technical scrutiny.
+    </p>
+    <div class="callout">
+      <strong>Verification &amp; Source Artifacts:</strong> The complete architecture documentation, Ukrainian and Japanese localizations, security threat model, and 105-repository comparison matrix for <code>houdini-bridge-mcp</code> remain publicly auditable at <a href="https://shashin.studio">shashin.studio/houdini-bridge/</a> and on <a href="https://github.com" rel="noopener">GitHub</a>.
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Shashin Studio LLC &middot; <a href="https://shashin.studio">shashin.studio</a> &middot; <a href="mailto:contact@shashin.studio">contact@shashin.studio</a>
+  </footer>
+</main>
+</body>
+</html>
